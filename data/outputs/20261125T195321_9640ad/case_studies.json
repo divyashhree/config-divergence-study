@@ -1,0 +1,157 @@
+[
+  {
+    "repo_id": "stefanprodan/podinfo",
+    "repo_url": "",
+    "n_divergences": 3450,
+    "n_snapshots": 23,
+    "categories": {
+      "unknown": 3036,
+      "security": 276,
+      "persistence": 138
+    },
+    "research_categories": {
+      "copy_paste_inconsistency": 3174,
+      "structural_differences": 276
+    },
+    "env_pairs": {
+      "development::production": 1150,
+      "development::staging": 1150,
+      "production::staging": 1150
+    },
+    "evidence_levels": {
+      "L1": 3450
+    },
+    "from_default_rate": 0.0,
+    "exemplar_divergences": [
+      {
+        "divergence_id": "c8d5be8e-2487-5bad-b726-c2718ec5c91b",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "development::production",
+        "config_path": "resource:ConfigMap/dev/backup-script",
+        "category": "unknown",
+        "research_category": "copy_paste_inconsistency",
+        "evidence_level": "L1",
+        "heuristic_rationale": "Near-duplicate sibling key(s) present: resource:ConfigMap/dev/rollup-script, resource:ConfigMap/production/backup-script, resource:ConfigMap/staging/backup-script; Path diverges across multi-environment consensus",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "f62c6afe-e771-5e3a-aa7f-4d5ac2dc6719",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "development::production",
+        "config_path": "resource:ConfigMap/dev/redis-config-bd2fcfgt6k",
+        "category": "unknown",
+        "research_category": "copy_paste_inconsistency",
+        "evidence_level": "L1",
+        "heuristic_rationale": "Near-duplicate sibling key(s) present: resource:ConfigMap/production/redis-config-bd2fcfgt6k, resource:ConfigMap/staging/redis-config-bd2fcfgt6k; Path diverges across multi-environment consensus",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "aa23fca6-fe29-5001-9d77-2808e2b5ea7c",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "development::production",
+        "config_path": "resource:ConfigMap/dev/rollup-script",
+        "category": "unknown",
+        "research_category": "copy_paste_inconsistency",
+        "evidence_level": "L1",
+        "heuristic_rationale": "Near-duplicate sibling key(s) present: resource:ConfigMap/dev/backup-script, resource:ConfigMap/production/rollup-script, resource:ConfigMap/staging/rollup-script; Path diverges across multi-environment consensus",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "900efe8b-2236-5f8e-9dd0-f1fa9aa0cf1e",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "development::production",
+        "config_path": "resource:ConfigMap/dev/warm-cache-script",
+        "category": "unknown",
+        "research_category": "copy_paste_inconsistency",
+        "evidence_level": "L1",
+        "heuristic_rationale": "Near-duplicate sibling key(s) present: resource:ConfigMap/production/warm-cache-script, resource:ConfigMap/staging/warm-cache-script; Path diverges across multi-environment consensus",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "c86e0b4b-3cbc-5d4b-88a7-75189a6ea751",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "development::production",
+        "config_path": "resource:ConfigMap/production/backup-script",
+        "category": "unknown",
+        "research_category": "copy_paste_inconsistency",
+        "evidence_level": "L1",
+        "heuristic_rationale": "Near-duplicate sibling key(s) present: resource:ConfigMap/dev/backup-script, resource:ConfigMap/production/rollup-script, resource:ConfigMap/production/warm-cache-script, resource:ConfigMap/staging/backup-script; Path diverges across multi-environment consensus",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "d5e1b24f-6a7a-5862-a534-06c6ce427cb7",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "development::production",
+        "config_path": "resource:ConfigMap/production/redis-config-bd2fcfgt6k",
+        "category": "unknown",
+        "research_category": "copy_paste_inconsistency",
+        "evidence_level": "L1",
+        "heuristic_rationale": "Near-duplicate sibling key(s) present: resource:ConfigMap/dev/redis-config-bd2fcfgt6k, resource:ConfigMap/staging/redis-config-bd2fcfgt6k; Path diverges across multi-environment consensus",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "a33af544-c2cc-5005-abaa-368d77f98cda",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "development::production",
+        "config_path": "resource:ConfigMap/production/rollup-script",
+        "category": "unknown",
+        "research_category": "copy_paste_inconsistency",
+        "evidence_level": "L1",
+        "heuristic_rationale": "Near-duplicate sibling key(s) present: resource:ConfigMap/dev/rollup-script, resource:ConfigMap/production/backup-script, resource:ConfigMap/production/warm-cache-script, resource:ConfigMap/staging/rollup-script; Path diverges across multi-environment consensus",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "71fb5dc6-abe7-5dff-9fd7-64c8af051821",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "development::production",
+        "config_path": "resource:ConfigMap/production/warm-cache-script",
+        "category": "unknown",
+        "research_category": "copy_paste_inconsistency",
+        "evidence_level": "L1",
+        "heuristic_rationale": "Near-duplicate sibling key(s) present: resource:ConfigMap/dev/warm-cache-script, resource:ConfigMap/production/backup-script, resource:ConfigMap/production/rollup-script, resource:ConfigMap/staging/warm-cache-script; Path diverges across multi-environment consensus",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "a3b855eb-44f5-5892-be77-d14469ddbac9",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "development::production",
+        "config_path": "resource:CronJob/dev/backup-daily",
+        "category": "unknown",
+        "research_category": "copy_paste_inconsistency",
+        "evidence_level": "L1",
+        "heuristic_rationale": "Near-duplicate sibling key(s) present: resource:CronJob/dev/rollup-daily, resource:CronJob/staging/backup-daily; Path diverges across multi-environment consensus",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "8f325609-c6bd-58d7-afd0-42e8d50eefa7",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "development::production",
+        "config_path": "resource:CronJob/dev/rollup-daily",
+        "category": "unknown",
+        "research_category": "copy_paste_inconsistency",
+        "evidence_level": "L1",
+        "heuristic_rationale": "Near-duplicate sibling key(s) present: resource:CronJob/dev/backup-daily, resource:CronJob/dev/rollup-weekly, resource:CronJob/staging/rollup-daily; Path diverges across multi-environment consensus",
+        "linked_events": ""
+      }
+    ],
+    "maintenance_events": 44,
+    "maintenance_episodes": 35,
+    "maintenance_categories": {
+      "routine": 39,
+      "corrective_fix": 2,
+      "unrelated": 2,
+      "resource_tune": 1
+    },
+    "corrective_events": 2
+  }
+]

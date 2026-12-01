@@ -1,0 +1,46 @@
+{
+  "status": "estimated",
+  "n_items": 164,
+  "n_resolved_events": 0,
+  "n_censored": 164,
+  "median_survival_days": null,
+  "km_curve": [
+    {
+      "days": 0.0,
+      "survival_prob": 1.0
+    },
+    {
+      "days": 389.0,
+      "survival_prob": 1.0
+    },
+    {
+      "days": 858.0,
+      "survival_prob": 1.0
+    }
+  ],
+  "strata_summaries": {
+    "evidence_level": {
+      "L0": {
+        "n": 11,
+        "n_resolved": 0,
+        "median_survival_days": null
+      },
+      "L1": {
+        "n": 153,
+        "n_resolved": 0,
+        "median_survival_days": null
+      }
+    }
+  },
+  "H5": {
+    "hypothesis": "H5",
+    "statement": "Accidental divergence is resolved sooner than intentional divergence.",
+    "null_hypothesis": "Survival distributions of resolution time are equal for accidental and intentional divergences.",
+    "alternative_hypothesis": "Time-to-resolution differs (shorter for accidental) between accidental and intentional divergences.",
+    "statistical_test": "Log-rank test + Cox proportional hazards model",
+    "status": "not_estimable",
+    "reason": "Requires >= 3 human-labeled accidental and >= 3 intentional divergences with >= 3 resolution events (observed: accidental=0, intentional=0, events=0)."
+  },
+  "h5_status": "not_estimable",
+  "scientific_note": "Zero resolution events observed (100% right-censored at 858 days). Survival curve S(t)=1.0 provides no empirical estimate of the resolution-time distribution."
+}

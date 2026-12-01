@@ -1,24 +1,99 @@
 [
   {
-    "repo_id": "github/airflow-helm-charts",
-    "assessed_at": "2026-11-22T19:34:18.419291+00:00",
+    "repo_id": "argoproj/argocd-example-apps",
+    "url": "",
+    "assessed_at": "2026-11-26T02:09:51.959483+00:00",
     "eligible": false,
+    "criteria_results": [
+      {
+        "criterion": "not_fork",
+        "observed_value": false,
+        "required_threshold": false,
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "not_archived",
+        "observed_value": false,
+        "required_threshold": false,
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "not_template_or_tutorial",
+        "observed_value": true,
+        "required_threshold": false,
+        "passed": false,
+        "detail": "Repository name matches tutorial/example pattern 'example'"
+      },
+      {
+        "criterion": "min_stars",
+        "observed_value": 4200,
+        "required_threshold": ">= 5",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "has_k8s_config",
+        "observed_value": [
+          "helm"
+        ],
+        "required_threshold": "helm and/or kustomize",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "min_environments",
+        "observed_value": 1,
+        "required_threshold": ">= 2",
+        "passed": false,
+        "detail": "Detected environments: ['production']"
+      },
+      {
+        "criterion": "min_contributors",
+        "observed_value": 23,
+        "required_threshold": ">= 3",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "min_config_commits",
+        "observed_value": 45,
+        "required_threshold": ">= 50",
+        "passed": false,
+        "detail": ""
+      },
+      {
+        "criterion": "min_history_days_post_multi_env",
+        "observed_value": 0,
+        "required_threshold": ">= 365",
+        "passed": false,
+        "detail": "Days from first multi-environment commit to latest commit"
+      },
+      {
+        "criterion": "min_follow_up_observation_days",
+        "observed_value": 0,
+        "required_threshold": ">= 90",
+        "passed": false,
+        "detail": ""
+      }
+    ],
     "exclusion_reasons": [
-      "Insufficient environments: 0 < 1 (found: {})"
+      "not_template_or_tutorial: observed True (required False) [Repository name matches tutorial/example pattern 'example']",
+      "min_environments: observed 1 (required >= 2) [Detected environments: ['production']]",
+      "min_config_commits: observed 45 (required >= 50)",
+      "min_history_days_post_multi_env: observed 0 (required >= 365) [Days from first multi-environment commit to latest commit]",
+      "min_follow_up_observation_days: observed 0 (required >= 90)"
     ],
-    "environment_evidence": {},
-    "charts_found": [
-      "charts/airflow"
+    "config_types": [
+      "helm"
     ],
-    "warnings": []
-  },
-  {
-    "repo_id": "github/argocd-examples",
-    "assessed_at": "2026-11-22T19:34:18.487451+00:00",
-    "eligible": true,
-    "exclusion_reasons": [],
+    "environments_detected": [
+      "production"
+    ],
     "environment_evidence": {
-      "helm-guestbook": {
+      "helm:helm-guestbook": {
+        "type": "helm",
         "environments": [
           "production"
         ],
@@ -34,139 +109,253 @@
       "helm-guestbook",
       "plugins/kustomized-helm"
     ],
-    "warnings": [],
-    "total_environments": 1,
+    "kustomize_overlays_found": [],
+    "head_sha": "8088f4c0d970abb09e250248cc97e35623447cb5",
+    "first_multi_env_commit_sha": null,
+    "first_multi_env_commit_date": null,
+    "last_commit_date": "2026-05-19T15:14:20+00:00",
+    "config_commit_count": 45,
+    "contributor_count": 23,
+    "config_file_count": 71,
     "total_charts": 5,
-    "total_files": 129
-  },
-  {
-    "repo_id": "github/flux2-example",
-    "assessed_at": "2026-11-22T19:34:18.526681+00:00",
-    "eligible": false,
-    "exclusion_reasons": [
-      "No Helm charts (Chart.yaml) found"
-    ],
-    "environment_evidence": {},
-    "charts_found": [],
+    "total_environments": 1,
     "warnings": []
   },
   {
-    "repo_id": "github/forecastle",
-    "assessed_at": "2026-11-22T19:34:18.563182+00:00",
+    "repo_id": "GoogleCloudPlatform/microservices-demo",
+    "url": "",
+    "assessed_at": "2026-11-26T02:09:52.016699+00:00",
     "eligible": false,
-    "exclusion_reasons": [
-      "Insufficient environments: 0 < 1 (found: {})"
+    "criteria_results": [
+      {
+        "criterion": "not_fork",
+        "observed_value": false,
+        "required_threshold": false,
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "not_archived",
+        "observed_value": false,
+        "required_threshold": false,
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "not_template_or_tutorial",
+        "observed_value": true,
+        "required_threshold": false,
+        "passed": false,
+        "detail": "Repository name matches tutorial/example pattern 'demo'"
+      },
+      {
+        "criterion": "min_stars",
+        "observed_value": 16000,
+        "required_threshold": ">= 5",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "has_k8s_config",
+        "observed_value": [
+          "helm"
+        ],
+        "required_threshold": "helm and/or kustomize",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "min_environments",
+        "observed_value": 0,
+        "required_threshold": ">= 2",
+        "passed": false,
+        "detail": "Detected environments: []"
+      },
+      {
+        "criterion": "min_contributors",
+        "observed_value": 8,
+        "required_threshold": ">= 3",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "min_config_commits",
+        "observed_value": 54,
+        "required_threshold": ">= 50",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "min_history_days_post_multi_env",
+        "observed_value": 0,
+        "required_threshold": ">= 365",
+        "passed": false,
+        "detail": "Days from first multi-environment commit to latest commit"
+      },
+      {
+        "criterion": "min_follow_up_observation_days",
+        "observed_value": 0,
+        "required_threshold": ">= 90",
+        "passed": false,
+        "detail": ""
+      }
     ],
+    "exclusion_reasons": [
+      "not_template_or_tutorial: observed True (required False) [Repository name matches tutorial/example pattern 'demo']",
+      "min_environments: observed 0 (required >= 2) [Detected environments: []]",
+      "min_history_days_post_multi_env: observed 0 (required >= 365) [Days from first multi-environment commit to latest commit]",
+      "min_follow_up_observation_days: observed 0 (required >= 90)"
+    ],
+    "config_types": [
+      "helm"
+    ],
+    "environments_detected": [],
     "environment_evidence": {},
     "charts_found": [
-      "deployments/kubernetes/chart/forecastle"
+      "helm-chart"
     ],
+    "kustomize_overlays_found": [],
+    "head_sha": "c7cb6d5bfd6ea3aed768634ebbcb98cb7a523712",
+    "first_multi_env_commit_sha": null,
+    "first_multi_env_commit_date": null,
+    "last_commit_date": "2026-10-27T20:18:40+00:00",
+    "config_commit_count": 54,
+    "contributor_count": 8,
+    "config_file_count": 103,
+    "total_charts": 1,
+    "total_environments": 0,
     "warnings": []
   },
   {
-    "repo_id": "github/gitops-cert",
-    "assessed_at": "2026-11-22T19:34:18.657992+00:00",
-    "eligible": false,
-    "exclusion_reasons": [
-      "Insufficient environments: 0 < 1 (found: {})"
-    ],
-    "environment_evidence": {},
-    "charts_found": [
-      "helm-apps/many-envs-chart",
-      "helm-apps/simple-chart"
-    ],
-    "warnings": []
-  },
-  {
-    "repo_id": "github/gitops-promo",
-    "assessed_at": "2026-11-22T19:34:18.706474+00:00",
-    "eligible": false,
-    "exclusion_reasons": [
-      "No Helm charts (Chart.yaml) found"
-    ],
-    "environment_evidence": {},
-    "charts_found": [],
-    "warnings": []
-  },
-  {
-    "repo_id": "github/podinfo",
-    "assessed_at": "2026-11-22T19:34:18.737120+00:00",
+    "repo_id": "stefanprodan/podinfo",
+    "url": "",
+    "assessed_at": "2026-11-26T02:09:52.074796+00:00",
     "eligible": true,
+    "criteria_results": [
+      {
+        "criterion": "not_fork",
+        "observed_value": false,
+        "required_threshold": false,
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "not_archived",
+        "observed_value": false,
+        "required_threshold": false,
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "not_template_or_tutorial",
+        "observed_value": false,
+        "required_threshold": false,
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "min_stars",
+        "observed_value": 5500,
+        "required_threshold": ">= 5",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "has_k8s_config",
+        "observed_value": [
+          "helm",
+          "kustomize"
+        ],
+        "required_threshold": "helm and/or kustomize",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "min_environments",
+        "observed_value": 3,
+        "required_threshold": ">= 2",
+        "passed": true,
+        "detail": "Detected environments: ['development', 'production', 'staging']"
+      },
+      {
+        "criterion": "min_contributors",
+        "observed_value": 16,
+        "required_threshold": ">= 3",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "min_config_commits",
+        "observed_value": 94,
+        "required_threshold": ">= 50",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "min_history_days_post_multi_env",
+        "observed_value": 771,
+        "required_threshold": ">= 365",
+        "passed": true,
+        "detail": "Days from first multi-environment commit to latest commit"
+      },
+      {
+        "criterion": "min_follow_up_observation_days",
+        "observed_value": 771,
+        "required_threshold": ">= 90",
+        "passed": true,
+        "detail": ""
+      }
+    ],
     "exclusion_reasons": [],
+    "config_types": [
+      "helm",
+      "kustomize"
+    ],
+    "environments_detected": [
+      "development",
+      "production",
+      "staging"
+    ],
     "environment_evidence": {
-      "charts/podinfo": {
+      "helm:charts/podinfo": {
+        "type": "helm",
         "environments": [
           "production"
         ],
         "files": {
           "production": "charts/podinfo/values-prod.yaml"
         }
+      },
+      "kustomize:deploy": {
+        "type": "kustomize",
+        "environments": [
+          "development",
+          "production",
+          "staging"
+        ],
+        "files": {
+          "development": "deploy/overlays/dev/kustomization.yaml",
+          "production": "deploy/overlays/production/kustomization.yaml",
+          "staging": "deploy/overlays/staging/kustomization.yaml"
+        },
+        "base_dir": null
       }
     },
     "charts_found": [
       "charts/podinfo"
     ],
-    "warnings": [],
-    "total_environments": 1,
+    "kustomize_overlays_found": [
+      "deploy"
+    ],
+    "head_sha": "f72ffd4ae4a46714908911d9c56f0e5f04be8b4a",
+    "first_multi_env_commit_sha": "4af7854aa262a4b17e4a0dfbb2a26d1dcbe87815",
+    "first_multi_env_commit_date": "2024-10-07T12:56:05+00:00",
+    "last_commit_date": "2026-11-17T14:31:25+00:00",
+    "config_commit_count": 94,
+    "contributor_count": 16,
+    "config_file_count": 94,
     "total_charts": 1,
-    "total_files": 445
-  },
-  {
-    "repo_id": "github/prom-charts",
-    "assessed_at": "2026-11-22T19:34:18.879289+00:00",
-    "eligible": false,
-    "exclusion_reasons": [
-      "Insufficient environments: 0 < 1 (found: {})"
-    ],
-    "environment_evidence": {},
-    "charts_found": [
-      "charts/alertmanager",
-      "charts/alertmanager-snmp-notifier",
-      "charts/jiralert",
-      "charts/kube-prometheus-stack",
-      "charts/kube-prometheus-stack/charts/crds",
-      "charts/kube-state-metrics",
-      "charts/prom-label-proxy",
-      "charts/prometheus",
-      "charts/prometheus-adapter",
-      "charts/prometheus-blackbox-exporter",
-      "charts/prometheus-cloudwatch-exporter",
-      "charts/prometheus-conntrack-stats-exporter",
-      "charts/prometheus-consul-exporter",
-      "charts/prometheus-couchdb-exporter",
-      "charts/prometheus-druid-exporter",
-      "charts/prometheus-elasticsearch-exporter",
-      "charts/prometheus-fastly-exporter",
-      "charts/prometheus-ipmi-exporter",
-      "charts/prometheus-json-exporter",
-      "charts/prometheus-kafka-exporter",
-      "charts/prometheus-memcached-exporter",
-      "charts/prometheus-modbus-exporter",
-      "charts/prometheus-mongodb-exporter",
-      "charts/prometheus-mysql-exporter",
-      "charts/prometheus-nats-exporter",
-      "charts/prometheus-nginx-exporter",
-      "charts/prometheus-node-exporter",
-      "charts/prometheus-operator-admission-webhook",
-      "charts/prometheus-operator-crds",
-      "charts/prometheus-operator-crds/charts/crds",
-      "charts/prometheus-pgbouncer-exporter",
-      "charts/prometheus-pingdom-exporter",
-      "charts/prometheus-pingmesh-exporter",
-      "charts/prometheus-postgres-exporter",
-      "charts/prometheus-pushgateway",
-      "charts/prometheus-rabbitmq-exporter",
-      "charts/prometheus-redis-exporter",
-      "charts/prometheus-smartctl-exporter",
-      "charts/prometheus-snmp-exporter",
-      "charts/prometheus-sql-exporter",
-      "charts/prometheus-stackdriver-exporter",
-      "charts/prometheus-statsd-exporter",
-      "charts/prometheus-systemd-exporter",
-      "charts/prometheus-to-sd",
-      "charts/prometheus-windows-exporter",
-      "charts/prometheus-yet-another-cloudwatch-exporter"
-    ],
+    "total_environments": 3,
     "warnings": []
   }
 ]

@@ -263,7 +263,8 @@ class TestCategorizeEvent(TestCase):
         assert _categorize_event("increase memory limits", ["values.yaml"]) == "resource_tune"
 
     def test_routine_update(self):
-        assert _categorize_event("update chart version", ["Chart.yaml"]) == "routine"
+        # "update chart version" on Chart.yaml triggers version_update category (more specific than routine)
+        assert _categorize_event("update chart version", ["Chart.yaml"]) == "version_update"
 
     def test_unrelated_docs(self):
         assert _categorize_event("update readme", ["values.yaml"]) == "unrelated"

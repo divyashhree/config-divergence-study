@@ -1,0 +1,269 @@
+{
+  "descriptive": {
+    "n_divergences": 23,
+    "n_repositories": 1,
+    "category_distribution": {
+      "replica_scaling": 5,
+      "env_variable": 4,
+      "security": 4,
+      "resource_limits": 4,
+      "image_version": 2,
+      "persistence": 2,
+      "networking": 1,
+      "feature_flag": 1
+    },
+    "category_proportions": {
+      "replica_scaling": 0.2174,
+      "env_variable": 0.1739,
+      "security": 0.1739,
+      "resource_limits": 0.1739,
+      "image_version": 0.087,
+      "persistence": 0.087,
+      "networking": 0.0435,
+      "feature_flag": 0.0435
+    },
+    "category_bootstrap_ci_95": {
+      "replica_scaling": {
+        "ci_lower": 0.0435,
+        "ci_upper": 0.3913
+      },
+      "env_variable": {
+        "ci_lower": 0.0435,
+        "ci_upper": 0.3478
+      },
+      "security": {
+        "ci_lower": 0.0435,
+        "ci_upper": 0.3478
+      },
+      "resource_limits": {
+        "ci_lower": 0.0435,
+        "ci_upper": 0.3478
+      },
+      "image_version": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.2174
+      },
+      "persistence": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.2174
+      },
+      "networking": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.1304
+      },
+      "feature_flag": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.1304
+      }
+    },
+    "n_categories": 8,
+    "most_common_category": "replica_scaling",
+    "research_category_distribution": {
+      "resources": 6,
+      "scaling": 5,
+      "env_feature_flags": 5,
+      "security": 4,
+      "image_version": 2,
+      "endpoints_hosts": 1
+    },
+    "research_category_proportions": {
+      "resources": 0.2609,
+      "scaling": 0.2174,
+      "env_feature_flags": 0.2174,
+      "security": 0.1739,
+      "image_version": 0.087,
+      "endpoints_hosts": 0.0435
+    },
+    "env_pair_distribution": {
+      "development::production": 23
+    },
+    "env_pair_proportions": {
+      "development::production": 1.0
+    },
+    "evidence_level_distribution": {
+      "L0": 19,
+      "L1": 4
+    },
+    "diff_type_distribution": {
+      "value_changed": 18,
+      "key_missing_in_a": 3,
+      "key_missing_in_b": 2
+    },
+    "confidence_distribution": {
+      "high": 14,
+      "medium": 9
+    },
+    "from_default_count": 8,
+    "from_default_proportion": 0.3478,
+    "per_repo_summary": {
+      "mean_divergences": 23.0,
+      "median_divergences": 23.0,
+      "median_ci_95": [
+        23.0,
+        23.0
+      ],
+      "iqr_divergences": 0.0,
+      "q25": 23.0,
+      "q75": 23.0,
+      "std_divergences": 0.0,
+      "min_divergences": 23,
+      "max_divergences": 23,
+      "mean_categories": 8.0
+    }
+  },
+  "descriptive_dataset": {
+    "n_observations": 1,
+    "raw_divergence_density_stats": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "iqr": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "q25": 0.0,
+      "q75": 0.0,
+      "skewness": null
+    },
+    "suspicious_divergence_density_stats": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "iqr": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "q25": 0.0,
+      "q75": 0.0,
+      "skewness": null
+    },
+    "raw_divergence_count_stats": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "iqr": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "q25": 0.0,
+      "q75": 0.0,
+      "skewness": null
+    },
+    "maintenance_event_count_stats": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "iqr": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "q25": 0.0,
+      "q75": 0.0,
+      "skewness": null
+    },
+    "corrective_event_count_stats": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "iqr": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "q25": 0.0,
+      "q75": 0.0,
+      "skewness": null
+    }
+  },
+  "summary_table": {
+    "error": "unhashable type: 'DataFrame'"
+  },
+  "h4_test": {
+    "hypothesis": "H4",
+    "statement": "Staging-production divergence on non-scaling keys is more frequently accidental than development-production divergence.",
+    "null_hypothesis": "Proportion of accidental divergence on non-scaling keys is equal between staging::production and development::production.",
+    "alternative_hypothesis": "Proportion of accidental divergence on non-scaling keys differs (higher in staging::production) vs development::production.",
+    "statistical_test": "Fisher's exact test (two-sided, odds ratio)",
+    "status": "not_estimable",
+    "reason": "Genuine human annotations (L2) are required to classify accidental intent; human annotation is pending.",
+    "n_staging_prod_non_scaling": 0,
+    "n_dev_prod_non_scaling": 18
+  },
+  "inferential": {
+    "H1": {
+      "hypothesis": "H1",
+      "statement": "Higher accidental-divergence density is associated with more subsequent configuration fix episodes.",
+      "null_hypothesis": "IRR = 1.0 for accidental_divergence_density predicting corrective_event_count.",
+      "alternative_hypothesis": "IRR != 1.0 (expected > 1.0) for accidental_divergence_density.",
+      "variables": {
+        "predictor": "accidental_divergence_density",
+        "outcome": "corrective_event_count",
+        "controls": [
+          "baseline_maintenance_rate",
+          "repo_age_days",
+          "repo_stars",
+          "repo_contributors",
+          "num_environments",
+          "total_comparable_paths"
+        ]
+      },
+      "status": "not_estimable",
+      "reason": "Human-annotated accidental_divergence_density requires >= 5 annotated repository-month observations.",
+      "n_observations": 1
+    },
+    "H2": {
+      "hypothesis": "H2",
+      "statement": "Increasing accidental divergence (delta from prior snapshot) predicts a higher subsequent fix rate.",
+      "null_hypothesis": "IRR = 1.0 for delta_accidental_density predicting corrective_event_count.",
+      "alternative_hypothesis": "IRR > 1.0 for delta_accidental_density.",
+      "variables": {
+        "predictor": "delta_accidental_density",
+        "outcome": "corrective_event_count",
+        "controls": [
+          "baseline_maintenance_rate",
+          "repo_age_days",
+          "repo_stars",
+          "repo_contributors",
+          "num_environments",
+          "total_comparable_paths"
+        ]
+      },
+      "status": "not_estimable",
+      "reason": "Requires >= 5 annotated sequential monthly deltas (delta_accidental_density).",
+      "n_observations": 1
+    },
+    "H3": {
+      "hypothesis": "H3",
+      "statement": "The association between divergence and subsequent fix episodes varies across divergence taxonomy categories.",
+      "null_hypothesis": "Category-specific IRRs do not differ across divergence categories.",
+      "alternative_hypothesis": "At least one category-specific divergence count exhibits a distinct IRR.",
+      "status": "not_estimable",
+      "reason": "Insufficient multi-repository longitudinal variance across category counts for category-stratified count regression.",
+      "n_observations": 1
+    }
+  },
+  "robustness": [
+    {
+      "status": "not_estimable",
+      "error": "Insufficient observations: 1 (minimum 5 required)",
+      "n_observations": 1,
+      "check_name": "base_model"
+    },
+    {
+      "status": "not_estimable",
+      "error": "Insufficient observations: 1 (minimum 5 required)",
+      "n_observations": 1,
+      "check_name": "corrective_outcome_only"
+    },
+    {
+      "status": "not_estimable",
+      "error": "Insufficient observations: 1 (minimum 5 required)",
+      "n_observations": 1,
+      "check_name": "raw_count_predictor"
+    }
+  ],
+  "survival": {
+    "status": "not_estimable",
+    "reason": "Insufficient longitudinal lifecycle observations (requires >= 2 consecutive snapshots per repo).",
+    "n_items": 0
+  }
+}

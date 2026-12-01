@@ -1,72 +1,203 @@
 {
-  "research_question": "RQ1: What types of configuration divergence occur across environments?",
+  "research_question": "RQ1: What types and frequencies of configuration divergence occur across environments?",
   "distribution_stats": {
-    "n_divergences": 10,
-    "n_repositories": 2,
+    "n_divergences": 3762,
+    "n_repositories": 1,
     "category_distribution": {
-      "resource_limits": 4,
-      "replica_scaling": 3,
-      "networking": 1,
-      "feature_flag": 1,
-      "image_version": 1
+      "unknown": 3059,
+      "security": 345,
+      "persistence": 138,
+      "replica_scaling": 115,
+      "resource_limits": 69,
+      "feature_flag": 23,
+      "image_version": 13
     },
     "category_proportions": {
-      "resource_limits": 0.4,
-      "replica_scaling": 0.3,
-      "networking": 0.1,
-      "feature_flag": 0.1,
-      "image_version": 0.1
+      "unknown": 0.8131,
+      "security": 0.0917,
+      "persistence": 0.0367,
+      "replica_scaling": 0.0306,
+      "resource_limits": 0.0183,
+      "feature_flag": 0.0061,
+      "image_version": 0.0035
     },
-    "n_categories": 5,
-    "most_common_category": "resource_limits",
+    "category_bootstrap_ci_95": {
+      "unknown": {
+        "ci_lower": 0.8004,
+        "ci_upper": 0.8256
+      },
+      "security": {
+        "ci_lower": 0.0821,
+        "ci_upper": 0.101
+      },
+      "persistence": {
+        "ci_lower": 0.0308,
+        "ci_upper": 0.0425
+      },
+      "replica_scaling": {
+        "ci_lower": 0.0252,
+        "ci_upper": 0.0362
+      },
+      "resource_limits": {
+        "ci_lower": 0.0143,
+        "ci_upper": 0.0229
+      },
+      "feature_flag": {
+        "ci_lower": 0.004,
+        "ci_upper": 0.0085
+      },
+      "image_version": {
+        "ci_lower": 0.0019,
+        "ci_upper": 0.0053
+      }
+    },
+    "n_categories": 7,
+    "most_common_category": "unknown",
+    "research_category_distribution": {
+      "copy_paste_inconsistency": 3174,
+      "structural_differences": 276,
+      "scaling": 115,
+      "resources": 69,
+      "security": 69,
+      "missing_extra_keys": 23,
+      "env_feature_flags": 23,
+      "image_version": 13
+    },
+    "research_category_proportions": {
+      "copy_paste_inconsistency": 0.8437,
+      "structural_differences": 0.0734,
+      "scaling": 0.0306,
+      "resources": 0.0183,
+      "security": 0.0183,
+      "missing_extra_keys": 0.0061,
+      "env_feature_flags": 0.0061,
+      "image_version": 0.0035
+    },
+    "env_pair_distribution": {
+      "development::production": 1150,
+      "development::staging": 1150,
+      "production::staging": 1150,
+      "defaults::production": 312
+    },
+    "env_pair_proportions": {
+      "development::production": 0.3057,
+      "development::staging": 0.3057,
+      "production::staging": 0.3057,
+      "defaults::production": 0.0829
+    },
+    "evidence_level_distribution": {
+      "L1": 3519,
+      "L0": 243
+    },
     "diff_type_distribution": {
-      "value_changed": 7,
-      "null_vs_value": 1,
-      "key_missing_in_b": 1,
-      "key_missing_in_a": 1
+      "key_missing_in_b": 1863,
+      "key_missing_in_a": 1748,
+      "value_changed": 128,
+      "null_vs_value": 23
     },
     "confidence_distribution": {
-      "high": 10
+      "high": 3762
     },
     "from_default_count": 0,
     "from_default_proportion": 0.0,
     "per_repo_summary": {
-      "mean_divergences": 5.0,
-      "median_divergences": 5.0,
-      "std_divergences": 5.66,
-      "min_divergences": 1,
-      "max_divergences": 9,
-      "mean_categories": 2.5
+      "mean_divergences": 3762.0,
+      "median_divergences": 3762.0,
+      "median_ci_95": [
+        3762.0,
+        3762.0
+      ],
+      "iqr_divergences": 0.0,
+      "q25": 3762.0,
+      "q75": 3762.0,
+      "std_divergences": 0.0,
+      "min_divergences": 3762,
+      "max_divergences": 3762,
+      "mean_categories": 7.0
     }
   },
+  "unique_signatures_count": 164,
+  "total_snapshot_observations": 3762,
   "category_table": {
     "Count": {
-      "resource_limits": 4,
-      "replica_scaling": 3,
-      "feature_flag": 1,
-      "image_version": 1,
-      "networking": 1
+      "unknown": 3059,
+      "security": 345,
+      "persistence": 138,
+      "replica_scaling": 115,
+      "resource_limits": 69,
+      "feature_flag": 23,
+      "image_version": 13
     },
     "High Confidence": {
-      "resource_limits": 4,
-      "replica_scaling": 3,
-      "feature_flag": 1,
-      "image_version": 1,
-      "networking": 1
+      "unknown": 3059,
+      "security": 345,
+      "persistence": 138,
+      "replica_scaling": 115,
+      "resource_limits": 69,
+      "feature_flag": 23,
+      "image_version": 13
     },
     "From Default": {
-      "resource_limits": 0,
+      "unknown": 0,
+      "security": 0,
+      "persistence": 0,
       "replica_scaling": 0,
+      "resource_limits": 0,
       "feature_flag": 0,
-      "image_version": 0,
-      "networking": 0
+      "image_version": 0
     },
     "Proportion": {
-      "resource_limits": 0.4,
-      "replica_scaling": 0.3,
-      "feature_flag": 0.1,
-      "image_version": 0.1,
-      "networking": 0.1
+      "unknown": 0.8131,
+      "security": 0.0917,
+      "persistence": 0.0367,
+      "replica_scaling": 0.0306,
+      "resource_limits": 0.0183,
+      "feature_flag": 0.0061,
+      "image_version": 0.0035
+    },
+    "Prop CI95 Low": {
+      "unknown": 0.7985,
+      "security": 0.0827,
+      "persistence": 0.0306,
+      "replica_scaling": 0.025,
+      "resource_limits": 0.0141,
+      "feature_flag": 0.0037,
+      "image_version": 0.0019
+    },
+    "Prop CI95 High": {
+      "unknown": 0.826,
+      "security": 0.1016,
+      "persistence": 0.0433,
+      "replica_scaling": 0.0362,
+      "resource_limits": 0.0231,
+      "feature_flag": 0.0088,
+      "image_version": 0.0053
     }
+  },
+  "h1_status": "not_supported",
+  "h2_status": "not_supported",
+  "observation_period": {
+    "snapshots": 23,
+    "elapsed_days": 858,
+    "calendar_months_span": 29,
+    "calendar_range": [
+      "2024-07",
+      "2026-11"
+    ],
+    "missing_months": [
+      "2024-08",
+      "2024-09",
+      "2024-12",
+      "2025-02",
+      "2025-04",
+      "2026-01"
+    ]
+  },
+  "persistence_finding": {
+    "unique_signatures": 164,
+    "persisted_all_snapshots": 163,
+    "newly_introduced": 1,
+    "resolved": 0,
+    "note": "Persistence indicates temporal stability, not intentionality. Intentionality remains undetermined pending L2 human annotation."
   }
 }

@@ -1,0 +1,19 @@
+% Table 1: Related Work Comparison
+\begin{table*}[t]
+\centering
+\caption{Comparison of Related Configuration & Kubernetes Empirical Studies vs. ConfigDrift}
+\label{tab:related}
+\begin{tabular}{@{}llllll@{}}
+\toprule
+\textbf{Study} & \textbf{Target Artifact} & \textbf{Cross-Env Diff} & \textbf{Longitudinal} & \textbf{Intent ($L_2$)} & \textbf{Maint. Linkage} \\
+\midrule
+Yin et al. (2011) \cite{yin2011empirical} & System configs & No & No & Post-hoc & Bug reports \\
+Xu et al. (2015) \cite{xu2015knobs} & System knobs & No & No & Usage-based & No \\
+Rahman et al. (2019) \cite{rahman2019seven} & Puppet/Chef/Ansible & No & Partial & Security smells & Defect commits \\
+Rahman et al. (2023) \cite{rahman2023security} & K8s manifests & No & No & Security rules & No \\
+Zhang et al. (2026) \cite{zhang2026configuration} & K8s scripts & No & No & Defect taxonomy & Bug commits \\
+\textbf{ConfigDrift (This Work)} & \textbf{Helm \& Kustomize} & \textbf{Yes (AST)} & \textbf{Yes (23 mos.)} & \textbf{L0--L3 Protocol} & \textbf{Temporal + AST} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+

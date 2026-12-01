@@ -1,0 +1,28 @@
+{
+  "candidates": [
+    {
+      "repo_id": "stefanprodan/podinfo",
+      "full_name": "stefanprodan/podinfo",
+      "stargazers_count": 5500,
+      "fork": false,
+      "archived": false,
+      "description": "Go microservice template for Kubernetes"
+    },
+    {
+      "repo_id": "argoproj/argocd-example-apps",
+      "full_name": "argoproj/argocd-example-apps",
+      "stargazers_count": 4200,
+      "fork": false,
+      "archived": false,
+      "description": "Example Argo CD applications"
+    },
+    {
+      "repo_id": "GoogleCloudPlatform/microservices-demo",
+      "full_name": "GoogleCloudPlatform/microservices-demo",
+      "stargazers_count": 16000,
+      "fork": false,
+      "archived": false,
+      "description": "Sample cloud-native application with 10 microservices"
+    }
+  ]
+}

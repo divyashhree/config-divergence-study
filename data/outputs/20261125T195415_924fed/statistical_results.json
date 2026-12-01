@@ -1,0 +1,525 @@
+{
+  "descriptive": {
+    "n_divergences": 3762,
+    "n_repositories": 1,
+    "category_distribution": {
+      "unknown": 3059,
+      "security": 345,
+      "persistence": 138,
+      "replica_scaling": 115,
+      "resource_limits": 69,
+      "feature_flag": 23,
+      "image_version": 13
+    },
+    "category_proportions": {
+      "unknown": 0.8131,
+      "security": 0.0917,
+      "persistence": 0.0367,
+      "replica_scaling": 0.0306,
+      "resource_limits": 0.0183,
+      "feature_flag": 0.0061,
+      "image_version": 0.0035
+    },
+    "category_bootstrap_ci_95": {
+      "unknown": {
+        "ci_lower": 0.8004,
+        "ci_upper": 0.8256
+      },
+      "security": {
+        "ci_lower": 0.0821,
+        "ci_upper": 0.101
+      },
+      "persistence": {
+        "ci_lower": 0.0308,
+        "ci_upper": 0.0425
+      },
+      "replica_scaling": {
+        "ci_lower": 0.0252,
+        "ci_upper": 0.0362
+      },
+      "resource_limits": {
+        "ci_lower": 0.0143,
+        "ci_upper": 0.0229
+      },
+      "feature_flag": {
+        "ci_lower": 0.004,
+        "ci_upper": 0.0085
+      },
+      "image_version": {
+        "ci_lower": 0.0019,
+        "ci_upper": 0.0053
+      }
+    },
+    "n_categories": 7,
+    "most_common_category": "unknown",
+    "research_category_distribution": {
+      "copy_paste_inconsistency": 3174,
+      "structural_differences": 276,
+      "scaling": 115,
+      "resources": 69,
+      "security": 69,
+      "missing_extra_keys": 23,
+      "env_feature_flags": 23,
+      "image_version": 13
+    },
+    "research_category_proportions": {
+      "copy_paste_inconsistency": 0.8437,
+      "structural_differences": 0.0734,
+      "scaling": 0.0306,
+      "resources": 0.0183,
+      "security": 0.0183,
+      "missing_extra_keys": 0.0061,
+      "env_feature_flags": 0.0061,
+      "image_version": 0.0035
+    },
+    "env_pair_distribution": {
+      "development::production": 1150,
+      "development::staging": 1150,
+      "production::staging": 1150,
+      "defaults::production": 312
+    },
+    "env_pair_proportions": {
+      "development::production": 0.3057,
+      "development::staging": 0.3057,
+      "production::staging": 0.3057,
+      "defaults::production": 0.0829
+    },
+    "evidence_level_distribution": {
+      "L1": 3519,
+      "L0": 243
+    },
+    "diff_type_distribution": {
+      "key_missing_in_b": 1863,
+      "key_missing_in_a": 1748,
+      "value_changed": 128,
+      "null_vs_value": 23
+    },
+    "confidence_distribution": {
+      "high": 3762
+    },
+    "from_default_count": 0,
+    "from_default_proportion": 0.0,
+    "per_repo_summary": {
+      "mean_divergences": 3762.0,
+      "median_divergences": 3762.0,
+      "median_ci_95": [
+        3762.0,
+        3762.0
+      ],
+      "iqr_divergences": 0.0,
+      "q25": 3762.0,
+      "q75": 3762.0,
+      "std_divergences": 0.0,
+      "min_divergences": 3762,
+      "max_divergences": 3762,
+      "mean_categories": 7.0
+    }
+  },
+  "descriptive_dataset": {
+    "n_observations": 21,
+    "raw_divergence_density_stats": {
+      "n": 21,
+      "mean": 1.4856,
+      "median": 1.6078,
+      "iqr": 0.6928,
+      "std": 0.33,
+      "min": 1.0719,
+      "max": 1.7912,
+      "q25": 1.0789,
+      "q75": 1.7717,
+      "skewness": -0.4274
+    },
+    "suspicious_divergence_density_stats": {
+      "n": 21,
+      "mean": 1.3908,
+      "median": 1.5,
+      "iqr": 0.6565,
+      "std": 0.3124,
+      "min": 1.0,
+      "max": 1.6813,
+      "q25": 1.0066,
+      "q75": 1.663,
+      "skewness": -0.4186
+    },
+    "raw_divergence_count_stats": {
+      "n": 21,
+      "mean": 163.5238,
+      "median": 164.0,
+      "iqr": 1.0,
+      "std": 0.5118,
+      "min": 163.0,
+      "max": 164.0,
+      "q25": 163.0,
+      "q75": 164.0,
+      "skewness": -0.1028
+    },
+    "maintenance_event_count_stats": {
+      "n": 21,
+      "mean": 3.2857,
+      "median": 2.0,
+      "iqr": 4.0,
+      "std": 2.7229,
+      "min": 0.0,
+      "max": 9.0,
+      "q25": 1.0,
+      "q75": 5.0,
+      "skewness": 0.9318
+    },
+    "corrective_event_count_stats": {
+      "n": 21,
+      "mean": 0.2381,
+      "median": 0.0,
+      "iqr": 0.0,
+      "std": 0.4364,
+      "min": 0.0,
+      "max": 1.0,
+      "q25": 0.0,
+      "q75": 0.0,
+      "skewness": 1.3265
+    }
+  },
+  "summary_table": [
+    {
+      "category": "unknown",
+      "Count": 3059,
+      "High Confidence": 3059,
+      "From Default": 0,
+      "Proportion": 0.8131,
+      "Prop CI95 Low": 0.7985,
+      "Prop CI95 High": 0.826
+    },
+    {
+      "category": "security",
+      "Count": 345,
+      "High Confidence": 345,
+      "From Default": 0,
+      "Proportion": 0.0917,
+      "Prop CI95 Low": 0.0827,
+      "Prop CI95 High": 0.1016
+    },
+    {
+      "category": "persistence",
+      "Count": 138,
+      "High Confidence": 138,
+      "From Default": 0,
+      "Proportion": 0.0367,
+      "Prop CI95 Low": 0.0306,
+      "Prop CI95 High": 0.0433
+    },
+    {
+      "category": "replica_scaling",
+      "Count": 115,
+      "High Confidence": 115,
+      "From Default": 0,
+      "Proportion": 0.0306,
+      "Prop CI95 Low": 0.025,
+      "Prop CI95 High": 0.0362
+    },
+    {
+      "category": "resource_limits",
+      "Count": 69,
+      "High Confidence": 69,
+      "From Default": 0,
+      "Proportion": 0.0183,
+      "Prop CI95 Low": 0.0141,
+      "Prop CI95 High": 0.0231
+    },
+    {
+      "category": "feature_flag",
+      "Count": 23,
+      "High Confidence": 23,
+      "From Default": 0,
+      "Proportion": 0.0061,
+      "Prop CI95 Low": 0.0037,
+      "Prop CI95 High": 0.0088
+    },
+    {
+      "category": "image_version",
+      "Count": 13,
+      "High Confidence": 13,
+      "From Default": 0,
+      "Proportion": 0.0035,
+      "Prop CI95 Low": 0.0019,
+      "Prop CI95 High": 0.0053
+    }
+  ],
+  "h4_test": {
+    "hypothesis": "H4",
+    "statement": "Staging-production divergence on non-scaling keys is more frequently accidental than development-production divergence.",
+    "null_hypothesis": "Proportion of accidental divergence on non-scaling keys is equal between staging::production and development::production.",
+    "alternative_hypothesis": "Proportion of accidental divergence on non-scaling keys differs (higher in staging::production) vs development::production.",
+    "statistical_test": "Fisher's exact test (two-sided, odds ratio)",
+    "status": "not_estimable",
+    "reason": "Genuine human annotations (L2) are required to classify accidental intent; human annotation is pending.",
+    "n_staging_prod_non_scaling": 1150,
+    "n_dev_prod_non_scaling": 1150
+  },
+  "inferential": {
+    "H1": {
+      "hypothesis": "H1",
+      "statement": "Higher accidental-divergence density is associated with more subsequent configuration fix episodes.",
+      "null_hypothesis": "IRR = 1.0 for accidental_divergence_density predicting corrective_event_count.",
+      "alternative_hypothesis": "IRR != 1.0 (expected > 1.0) for accidental_divergence_density.",
+      "variables": {
+        "predictor": "accidental_divergence_density",
+        "outcome": "corrective_event_count",
+        "controls": [
+          "baseline_maintenance_rate",
+          "repo_age_days",
+          "repo_stars",
+          "repo_contributors",
+          "num_environments",
+          "total_comparable_paths"
+        ]
+      },
+      "status": "not_estimable",
+      "reason": "Human-annotated accidental_divergence_density requires >= 5 annotated repository-month observations.",
+      "n_observations": 21
+    },
+    "H2": {
+      "hypothesis": "H2",
+      "statement": "Increasing accidental divergence (delta from prior snapshot) predicts a higher subsequent fix rate.",
+      "null_hypothesis": "IRR = 1.0 for delta_accidental_density predicting corrective_event_count.",
+      "alternative_hypothesis": "IRR > 1.0 for delta_accidental_density.",
+      "variables": {
+        "predictor": "delta_accidental_density",
+        "outcome": "corrective_event_count",
+        "controls": [
+          "baseline_maintenance_rate",
+          "repo_age_days",
+          "repo_stars",
+          "repo_contributors",
+          "num_environments",
+          "total_comparable_paths"
+        ]
+      },
+      "status": "not_estimable",
+      "reason": "Requires >= 5 annotated sequential monthly deltas (delta_accidental_density).",
+      "n_observations": 21
+    },
+    "H3": {
+      "hypothesis": "H3",
+      "statement": "The association between divergence and subsequent fix episodes varies across divergence taxonomy categories.",
+      "null_hypothesis": "Category-specific IRRs do not differ across divergence categories.",
+      "alternative_hypothesis": "At least one category-specific divergence count exhibits a distinct IRR.",
+      "status": "not_estimable",
+      "reason": "Insufficient multi-repository longitudinal variance across category counts for category-stratified count regression.",
+      "n_observations": 21
+    }
+  },
+  "robustness": [
+    {
+      "status": "estimated",
+      "model_type": "negbin",
+      "covariance_type": "non_robust",
+      "n_clusters": 1,
+      "n_observations": 21,
+      "predictor": "raw_divergence_density",
+      "outcome": "maintenance_event_count",
+      "controls": [],
+      "coefficients": {
+        "const": {
+          "coefficient": 1.9207,
+          "std_error": 0.846,
+          "p_value": 0.023183,
+          "ci_lower": 0.2626,
+          "ci_upper": 3.5787,
+          "irr": 6.8255,
+          "irr_ci_lower": 1.3003,
+          "irr_ci_upper": 35.8277
+        },
+        "raw_divergence_density": {
+          "coefficient": -0.4824,
+          "std_error": 0.5623,
+          "p_value": 0.390924,
+          "ci_lower": -1.5846,
+          "ci_upper": 0.6197,
+          "irr": 0.6173,
+          "irr_ci_lower": 0.205,
+          "irr_ci_upper": 1.8583
+        }
+      },
+      "aic": 96.53,
+      "bic": 98.62,
+      "log_likelihood": -46.26,
+      "overdispersion_ratio": 2.2565,
+      "pearson_dispersion": 1.0211,
+      "mean_outcome": 3.2857,
+      "var_outcome": 7.4143,
+      "converged": true,
+      "interpretation": "The negbin model indicates a not statistically significant (p = 0.3909) negatively association between raw_divergence_density and maintenance_event_count. IRR = 0.617 (95% CI: 0.205\u20131.858). This is an observational association, not evidence of causality.",
+      "check_name": "base_model"
+    },
+    {
+      "status": "estimated",
+      "model_type": "poisson",
+      "covariance_type": "non_robust",
+      "n_clusters": 1,
+      "n_observations": 21,
+      "predictor": "raw_divergence_density",
+      "outcome": "corrective_event_count",
+      "controls": [],
+      "coefficients": {
+        "const": {
+          "coefficient": -1.3505,
+          "std_error": 2.1309,
+          "p_value": 0.526251,
+          "ci_lower": -5.527,
+          "ci_upper": 2.8261,
+          "irr": 0.2591,
+          "irr_ci_lower": 0.004,
+          "irr_ci_upper": 16.8796
+        },
+        "raw_divergence_density": {
+          "coefficient": -0.0402,
+          "std_error": 1.3966,
+          "p_value": 0.977064,
+          "ci_lower": -2.7775,
+          "ci_upper": 2.6972,
+          "irr": 0.9606,
+          "irr_ci_lower": 0.0622,
+          "irr_ci_upper": 14.8378
+        }
+      },
+      "aic": 29.33,
+      "bic": 31.42,
+      "log_likelihood": -12.66,
+      "overdispersion_ratio": 0.8,
+      "pearson_dispersion": 0.9738,
+      "mean_outcome": 0.2381,
+      "var_outcome": 0.1905,
+      "converged": true,
+      "interpretation": "The poisson model indicates a not statistically significant (p = 0.9771) negatively association between raw_divergence_density and corrective_event_count. IRR = 0.961 (95% CI: 0.062\u201314.838). This is an observational association, not evidence of causality.",
+      "check_name": "corrective_outcome_only"
+    },
+    {
+      "status": "estimated",
+      "model_type": "negbin",
+      "covariance_type": "non_robust",
+      "n_clusters": 1,
+      "n_observations": 20,
+      "predictor": "raw_divergence_density",
+      "outcome": "maintenance_event_count",
+      "controls": [],
+      "coefficients": {
+        "const": {
+          "coefficient": 1.9593,
+          "std_error": 0.8249,
+          "p_value": 0.017547,
+          "ci_lower": 0.3424,
+          "ci_upper": 3.5761,
+          "irr": 7.0941,
+          "irr_ci_lower": 1.4083,
+          "irr_ci_upper": 35.7346
+        },
+        "raw_divergence_density": {
+          "coefficient": -0.573,
+          "std_error": 0.552,
+          "p_value": 0.299291,
+          "ci_lower": -1.655,
+          "ci_upper": 0.509,
+          "irr": 0.5638,
+          "irr_ci_lower": 0.1911,
+          "irr_ci_upper": 1.6636
+        }
+      },
+      "aic": 87.9,
+      "bic": 89.89,
+      "log_likelihood": -41.95,
+      "overdispersion_ratio": 2.0,
+      "pearson_dispersion": 1.0231,
+      "mean_outcome": 3.0,
+      "var_outcome": 6.0,
+      "converged": true,
+      "interpretation": "The negbin model indicates a not statistically significant (p = 0.2993) negatively association between raw_divergence_density and maintenance_event_count. IRR = 0.564 (95% CI: 0.191\u20131.664). This is an observational association, not evidence of causality.",
+      "check_name": "exclude_high_activity",
+      "n_excluded": 1
+    },
+    {
+      "status": "estimated",
+      "model_type": "negbin",
+      "covariance_type": "non_robust",
+      "n_clusters": 1,
+      "n_observations": 21,
+      "predictor": "raw_divergence_count",
+      "outcome": "maintenance_event_count",
+      "controls": [],
+      "coefficients": {
+        "const": {
+          "coefficient": -136.2903,
+          "std_error": 56.0354,
+          "p_value": 0.015007,
+          "ci_lower": -246.1176,
+          "ci_upper": -26.463,
+          "irr": 0.0,
+          "irr_ci_lower": 0.0,
+          "irr_ci_upper": 0.0
+        },
+        "raw_divergence_count": {
+          "coefficient": 0.8404,
+          "std_error": 0.3424,
+          "p_value": 0.014123,
+          "ci_lower": 0.1692,
+          "ci_upper": 1.5116,
+          "irr": 2.3173,
+          "irr_ci_lower": 1.1844,
+          "irr_ci_upper": 4.5338
+        }
+      },
+      "aic": 91.13,
+      "bic": 93.22,
+      "log_likelihood": -43.57,
+      "overdispersion_ratio": 2.2565,
+      "pearson_dispersion": 1.0552,
+      "mean_outcome": 3.2857,
+      "var_outcome": 7.4143,
+      "converged": true,
+      "interpretation": "The negbin model indicates a statistically significant (p = 0.0141) positively association between raw_divergence_count and maintenance_event_count. IRR = 2.317 (95% CI: 1.184\u20134.534). This is an observational association, not evidence of causality.",
+      "check_name": "raw_count_predictor"
+    }
+  ],
+  "survival": {
+    "status": "estimated",
+    "n_items": 164,
+    "n_resolved_events": 0,
+    "n_censored": 164,
+    "median_survival_days": null,
+    "km_curve": [
+      {
+        "days": 0.0,
+        "survival_prob": 1.0
+      },
+      {
+        "days": 389.0,
+        "survival_prob": 1.0
+      },
+      {
+        "days": 858.0,
+        "survival_prob": 1.0
+      }
+    ],
+    "strata_summaries": {
+      "evidence_level": {
+        "L0": {
+          "n": 11,
+          "n_resolved": 0,
+          "median_survival_days": null
+        },
+        "L1": {
+          "n": 153,
+          "n_resolved": 0,
+          "median_survival_days": null
+        }
+      }
+    },
+    "H5": {
+      "hypothesis": "H5",
+      "statement": "Accidental divergence is resolved sooner than intentional divergence.",
+      "null_hypothesis": "Survival distributions of resolution time are equal for accidental and intentional divergences.",
+      "alternative_hypothesis": "Time-to-resolution differs (shorter for accidental) between accidental and intentional divergences.",
+      "statistical_test": "Log-rank test + Cox proportional hazards model",
+      "status": "not_estimable",
+      "reason": "Requires >= 3 human-labeled accidental and >= 3 intentional divergences with >= 3 resolution events (observed: accidental=0, intentional=0, events=0)."
+    }
+  }
+}

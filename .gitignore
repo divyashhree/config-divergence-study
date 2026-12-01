@@ -3,6 +3,12 @@ data/repos/
 
 # Raw data (intermediate)
 data/raw/
+data/checkpoints/
+data/duckdb/
+
+# Virtual environments
+.venv/
+venv/
 
 # Python
 __pycache__/

@@ -1,0 +1,92 @@
+{
+  "run_id": "20261125T195415_924fed",
+  "finished_at": "2026-11-25T19:54:36.426639+00:00",
+  "stage_results": {
+    "1": {
+      "status": "ok",
+      "message": "Single-repo mode \u2014 discovery bypassed",
+      "candidates": 1
+    },
+    "2": {
+      "status": "skipped",
+      "reason": "Fixture/single-repo mode \u2014 eligibility bypassed"
+    },
+    "3": {
+      "status": "skipped",
+      "reason": "Fixture/single-repo mode \u2014 no cloning needed"
+    },
+    "4": {
+      "status": "ok",
+      "message": "Snapshots generated",
+      "snapshots": 23,
+      "repos": 1
+    },
+    "5": {
+      "status": "ok",
+      "message": "Helm extraction complete",
+      "divergences": 312
+    },
+    "6": {
+      "status": "ok",
+      "message": "Kustomize extraction complete",
+      "divergences": 3450
+    },
+    "7": {
+      "status": "ok",
+      "message": "Heuristic classification complete",
+      "total": 3762,
+      "l1": 3519
+    },
+    "8": {
+      "status": "ok",
+      "message": "Divergences saved",
+      "rows": 3762
+    },
+    "9": {
+      "status": "ok",
+      "message": "Annotation tasks generated",
+      "tasks": 3762
+    },
+    "10": {
+      "status": "skipped",
+      "reason": "No --annotations-csv provided"
+    },
+    "11": {
+      "status": "skipped",
+      "reason": "No annotations available \u2014 skipping agreement analysis"
+    },
+    "12": {
+      "status": "ok",
+      "message": "Maintenance event mining complete",
+      "events": 44
+    },
+    "13": {
+      "status": "ok",
+      "message": "Deduplication complete",
+      "events": 44,
+      "episodes": 35
+    },
+    "14": {
+      "status": "ok",
+      "message": "Linkage complete",
+      "linked_records": 3762,
+      "with_events": 0
+    },
+    "15": {
+      "status": "ok",
+      "message": "Analysis dataset built",
+      "rows": 23
+    },
+    "16": {
+      "status": "ok",
+      "message": "Statistical analysis complete"
+    }
+  },
+  "summary": {
+    "n_candidates": 1,
+    "n_snapshots": 23,
+    "n_divergences": 3762,
+    "n_maintenance_events": 44,
+    "n_case_studies": 1
+  }
+}

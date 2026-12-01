@@ -1,10 +1,25 @@
 # =============================================================================
-# Environment Configuration Divergence Study — Master Configuration
+# ConfigDrift: Environment Configuration Divergence Study — Master Configuration
 # =============================================================================
 
 study:
-  name: "Environment Configuration Divergence in Cloud-Native Projects"
-  version: "0.1.0"
+  name: "ConfigDrift: Same App, Different Configs"
+  subtitle: "Environment Configuration Divergence and Maintenance in Kubernetes Projects"
+  version: "0.2.0"
+
+# --- Storage & Reproducibility ---
+storage:
+  data_dir: "data"
+  raw_dir: "data/raw"
+  repos_dir: "data/repos"
+  processed_dir: "data/processed"
+  outputs_dir: "data/outputs"
+  results_dir: "data/results"
+  checkpoints_dir: "data/checkpoints"
+  duckdb_path: "data/duckdb/configdrift.duckdb"
+  parquet_dir: "data/processed/parquet"
+  use_duckdb: true
+  use_parquet: true
 
 # --- Repository Discovery ---
 discovery:
@@ -13,27 +28,46 @@ discovery:
     - "filename:values-production.yaml language:YAML"
     - "filename:values-staging.yaml language:YAML"
     - "filename:values.prod.yaml language:YAML"
+    - "filename:kustomization.yaml path:overlays"
+    - "filename:kustomization.yaml path:environments"
   max_candidates: 200
   min_stars: 5
-  min_commits: 50
-  min_environments: 2
-  min_history_days: 180
-  min_observation_days: 90
-  excluded_repos: []
-  # GitHub API rate-limit safety
   requests_per_second: 1.0
   retry_max: 3
   retry_backoff_seconds: 60
 
+# --- Eligibility Criteria (Approved Research Design — Do Not Relax Silently) ---
+eligibility:
+  min_environments: 2
+  min_history_days: 365           # >= 12 months after first multi-environment commit
+  min_observation_days: 90        # >= 90 days follow-up history
+  min_config_commits: 50          # >= 50 commits touching configuration files
+  min_contributors: 3             # >= 3 distinct contributors
+  min_stars: 5
+  exclude_forks: true
+  exclude_archived: true
+  exclude_templates_tutorials: true
+  allow_single_env_with_defaults: false
+  tutorial_name_patterns:
+    - "example"
+    - "examples"
+    - "tutorial"
+    - "demo"
+    - "sample"
+    - "starter"
+    - "template"
+    - "workshop"
+    - "playground"
+    - "bootcamp"
+    - "learning"
+
 # --- Environment Identification ---
 environments:
-  # Patterns used to identify environment-specific values files
   name_patterns:
-    production: ["prod", "production", "prd"]
+    production: ["prod", "production", "prd", "live"]
     staging: ["staging", "stg", "stage", "preprod", "pre-prod"]
     development: ["dev", "development", "local"]
     testing: ["test", "testing", "qa", "uat"]
-  # File patterns for environment values
   file_patterns:
     - "values-{env}.yaml"
     - "values-{env}.yml"
@@ -44,118 +78,184 @@ environments:
     - "environments/{env}/values.yaml"
     - "envs/{env}/values.yaml"
     - "deploy/{env}/values.yaml"
+  kustomize_overlay_patterns:
+    - "overlays/{env}/kustomization.yaml"
+    - "overlays/{env}/kustomization.yml"
+    - "environments/{env}/kustomization.yaml"
+    - "envs/{env}/kustomization.yaml"
+    - "deploy/overlays/{env}/kustomization.yaml"
+    - "k8s/overlays/{env}/kustomization.yaml"
+    - "{env}/kustomization.yaml"
 
-# --- Configuration Parsing ---
+# --- Configuration Parsing & Semantic Rendering ---
 parsing:
-  # Helm-specific
   helm:
     default_values_file: "values.yaml"
     chart_file: "Chart.yaml"
     max_file_size_bytes: 1048576  # 1MB
-  # Normalization
+    enable_helm_template: true
+  kustomize:
+    enable_kustomize_build: true
+    prefer_kustomize_binary: true  # Falls back to `kubectl kustomize` if available
   normalize_key_order: true
   normalize_whitespace: true
-  treat_null_as_missing: true
+  treat_null_as_missing: true     # Helm unsets keys set to null
   string_numeric_equivalence: false  # "3" != 3
-
-# --- Divergence Taxonomy ---
-taxonomy:
-  categories:
-    replica_scaling:
-      paths: ["replicaCount", "replicas", "autoscaling.*", "hpa.*"]
-      description: "Replica count and autoscaling configuration"
-    resource_limits:
-      paths: ["resources.*", "*.resources.*"]
-      description: "CPU and memory requests/limits"
-    image_version:
-      paths: ["image.*", "*.image.*"]
-      description: "Container image repository, tag, or pull policy"
-    health_check:
-      paths: ["*probe*", "livenessProbe.*", "readinessProbe.*", "startupProbe.*"]
-      description: "Health check and probe configuration"
-    env_variable:
-      paths: ["env", "env.*", "envFrom.*", "extraEnv.*", "extraEnvVars.*"]
-      description: "Environment variables and config injection"
-    security:
-      paths: ["*security*", "*tls*", "*ssl*", "*rbac*", "*serviceAccount*", "*networkPolicy*"]
-      description: "Security, TLS, RBAC, network policy"
-    networking:
-      paths: ["service.*", "ingress.*", "*port*", "*host*"]
-      description: "Service, ingress, and networking"
-    feature_flag:
-      paths: ["*.enabled", "enabled", "*.enable"]
-      description: "Feature toggles and component enablement"
-    persistence:
-      paths: ["persistence.*", "*storage*", "*pvc*", "*volume*"]
-      description: "Storage and persistence configuration"
-    unknown:
-      paths: []
-      description: "Differences not matching any known category"
+  normalize_quantities: true      # 512Mi == 0.5Gi, 1000m == 1
+  match_named_list_elements: true # Match list-of-dicts by 'name' when unique
 
 # --- Secret Redaction ---
 secrets:
+  redaction_mode: "salted_hash"   # Preserves equality/inequality without revealing plaintext
+  hash_prefix_length: 12
+  default_salt: "configdrift-study-v1"  # Overridden by CONFIGDRIFT_REDACT_SALT env var
   redaction_patterns:
     - "password"
     - "secret"
     - "token"
-    - "key"
     - "apikey"
     - "api_key"
     - "api-key"
     - "credential"
-    - "private"
+    - "private_key"
+    - "private-key"
     - "auth"
     - "connectionstring"
     - "connection_string"
+    - "access_key"
+    - "client_secret"
+    - "signing_key"
   redaction_value: "[REDACTED]"
+
+# --- Historical Snapshots ---
+snapshots:
+  cadence: "monthly"
+  commit_selection: "last_of_month"
+  max_months_per_repo: 60
+
+# --- Divergence Taxonomy ---
+taxonomy:
+  research_categories:
+    - "scaling"
+    - "resources"
+    - "endpoints_hosts"
+    - "image_version"
+    - "health_checks"
+    - "env_feature_flags"
+    - "security"
+    - "networking"
+    - "persistence"
+    - "structural_differences"
+    - "missing_extra_keys"
+    - "default_override"
+    - "copy_paste_inconsistency"
+    - "unknown"
+
+# --- Classification & Evidence Ladder ---
+classification:
+  labels: ["intentional", "accidental", "suspicious", "undetermined"]
+  evidence_levels: ["L0", "L1", "L2", "L3"]
+  require_evidence: true
+  min_reviewers: 2
+  sample_size: 200
+  random_seed: 42
 
 # --- Observation Windows ---
 longitudinal:
   default_window_days: 90
   alternative_windows: [30, 180]
   min_post_snapshot_days: 30
-  snapshot_interval_days: 30  # How often to sample snapshots
-
-# --- Classification ---
-classification:
-  labels: ["intentional", "accidental", "suspicious", "undetermined"]
-  require_evidence: true
-  min_reviewers: 2
+  snapshot_interval_days: 30
+  rework_window_days: 7
 
 # --- Maintenance Events ---
 maintenance:
   config_file_patterns:
     - "*.yaml"
     - "*.yml"
-    - "values*.yaml"
-    - "Chart.yaml"
-    - "kustomization.yaml"
+  exclude_non_k8s_files:
+    - ".goreleaser.yml"
+    - ".goreleaser.yaml"
+    - "cloudbuild.yaml"
+    - "cloudbuild.yml"
+    - "docker-compose.yaml"
+    - "docker-compose.yml"
+    - ".pre-commit-config.yaml"
+    - "mkdocs.yml"
+    - "renovate.yaml"
+    - "dependabot.yml"
+    - "dependabot.yaml"
+  exclude_dirs:
+    - "test"
+    - "tests"
+    - "spec"
+    - "docs"
+    - "doc"
+    - ".github"
+    - ".circleci"
+    - ".gitlab"
+  dedup_window_hours: 4
+  rework_window_days: 7
+  validation_sample_size: 200
   corrective_keywords:
     - "fix"
     - "bug"
     - "hotfix"
     - "patch"
     - "correct"
-    - "revert"
-    - "rollback"
-    - "sync"
-    - "align"
     - "mismatch"
     - "wrong"
     - "missing"
     - "typo"
     - "broken"
+    - "error"
+    - "fail"
+    - "issue"
+    - "resolve"
+  sync_keywords:
+    - "sync"
+    - "align"
+    - "consistent"
+    - "parity"
+    - "drift"
+  rework_keywords:
+    - "revert"
+    - "rollback"
+    - "rework"
+    - "undo"
+  resource_keywords:
+    - "resource"
+    - "replica"
+    - "memory"
+    - "cpu"
+    - "limit"
+    - "request"
+    - "scale"
+    - "hpa"
+    - "autoscal"
+  version_keywords:
+    - "bump"
+    - "upgrade"
+    - "version"
+    - "release"
+    - "image"
+    - "tag"
+    - "dependency"
+    - "dependencies"
   exclude_keywords:
-    - "chore"
-    - "docs"
     - "readme"
     - "changelog"
-    - "ci"
-    - "test"
+    - "license"
+    - "docs"
+    - "documentation"
+    - "lint"
+    - "format"
+    - "style"
 
 # --- Analysis ---
 analysis:
   significance_level: 0.05
   multiple_testing_correction: "bonferroni"
   min_repos_for_regression: 8
+  min_observations_for_regression: 10
   bootstrap_iterations: 1000

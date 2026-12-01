@@ -1,0 +1,156 @@
+[
+  {
+    "repo_id": "fixtures/helm_chart",
+    "repo_url": "",
+    "n_divergences": 23,
+    "n_snapshots": 1,
+    "categories": {
+      "replica_scaling": 5,
+      "env_variable": 4,
+      "security": 4,
+      "resource_limits": 4,
+      "image_version": 2,
+      "persistence": 2,
+      "networking": 1,
+      "feature_flag": 1
+    },
+    "research_categories": {
+      "resources": 6,
+      "scaling": 5,
+      "env_feature_flags": 5,
+      "security": 4,
+      "image_version": 2,
+      "endpoints_hosts": 1
+    },
+    "env_pairs": {
+      "development::production": 23
+    },
+    "evidence_levels": {
+      "L0": 19,
+      "L1": 4
+    },
+    "from_default_rate": 0.3478,
+    "exemplar_divergences": [
+      {
+        "divergence_id": "f12ed0ab-a7b8-5e6c-969b-9414e463b5b9",
+        "commit_sha": "HEAD",
+        "snapshot_date": "None",
+        "env_pair": "development::production",
+        "config_path": "autoscaling.enabled",
+        "category": "replica_scaling",
+        "research_category": "scaling",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'replica_scaling' with no L1 suspicion flags",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "bc0503b0-543d-5fb9-aa98-8f63f846e3c1",
+        "commit_sha": "HEAD",
+        "snapshot_date": "None",
+        "env_pair": "development::production",
+        "config_path": "autoscaling.maxReplicas",
+        "category": "replica_scaling",
+        "research_category": "scaling",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'replica_scaling' with no L1 suspicion flags",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "45a43d6a-a9ed-5c89-ad1f-0f40846b6017",
+        "commit_sha": "HEAD",
+        "snapshot_date": "None",
+        "env_pair": "development::production",
+        "config_path": "autoscaling.minReplicas",
+        "category": "replica_scaling",
+        "research_category": "scaling",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'replica_scaling' with no L1 suspicion flags",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "82477494-4566-5074-abde-3a2b6b0c1880",
+        "commit_sha": "HEAD",
+        "snapshot_date": "None",
+        "env_pair": "development::production",
+        "config_path": "autoscaling.targetCPUUtilization",
+        "category": "replica_scaling",
+        "research_category": "scaling",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'replica_scaling' with no L1 suspicion flags",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "6cf0d67d-01cc-5c9c-be5c-eb9c0fd3197f",
+        "commit_sha": "HEAD",
+        "snapshot_date": "None",
+        "env_pair": "development::production",
+        "config_path": "env[name=DB_HOST].value",
+        "category": "env_variable",
+        "research_category": "env_feature_flags",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'env_variable' with no L1 suspicion flags",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "8363730a-f750-578c-bd06-4e317cfbc781",
+        "commit_sha": "HEAD",
+        "snapshot_date": "None",
+        "env_pair": "development::production",
+        "config_path": "env[name=DEBUG_MODE].name",
+        "category": "env_variable",
+        "research_category": "env_feature_flags",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'env_variable' with no L1 suspicion flags",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "6b9f5259-84dc-577d-8ac5-d7b77b865c2f",
+        "commit_sha": "HEAD",
+        "snapshot_date": "None",
+        "env_pair": "development::production",
+        "config_path": "env[name=DEBUG_MODE].value",
+        "category": "env_variable",
+        "research_category": "env_feature_flags",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'env_variable' with no L1 suspicion flags",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "b4284004-f9da-51c5-bf9b-6af6db61a0b6",
+        "commit_sha": "HEAD",
+        "snapshot_date": "None",
+        "env_pair": "development::production",
+        "config_path": "env[name=LOG_LEVEL].value",
+        "category": "env_variable",
+        "research_category": "env_feature_flags",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'env_variable' with no L1 suspicion flags",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "7d7604d1-34a6-5a24-bf44-5f61af8ac349",
+        "commit_sha": "HEAD",
+        "snapshot_date": "None",
+        "env_pair": "development::production",
+        "config_path": "image.pullPolicy",
+        "category": "image_version",
+        "research_category": "image_version",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'image_version' with no L1 suspicion flags",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "8ccee035-01eb-533e-be4d-c036b5150735",
+        "commit_sha": "HEAD",
+        "snapshot_date": "None",
+        "env_pair": "development::production",
+        "config_path": "image.tag",
+        "category": "image_version",
+        "research_category": "image_version",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'image_version' with no L1 suspicion flags",
+        "linked_events": ""
+      }
+    ]
+  }
+]

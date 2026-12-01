@@ -1,0 +1,86 @@
+{
+  "run_id": "20261125T193637_de0ca1",
+  "finished_at": "2026-11-25T19:36:38.748176+00:00",
+  "stage_results": {
+    "1": {
+      "status": "ok",
+      "message": "Fixture mode \u2014 using test fixtures",
+      "candidates": 1
+    },
+    "2": {
+      "status": "skipped",
+      "reason": "Fixture/single-repo mode \u2014 eligibility bypassed"
+    },
+    "3": {
+      "status": "skipped",
+      "reason": "Fixture/single-repo mode \u2014 no cloning needed"
+    },
+    "4": {
+      "status": "ok",
+      "message": "Snapshots generated",
+      "snapshots": 1,
+      "repos": 1
+    },
+    "5": {
+      "status": "ok",
+      "message": "Fixture Helm extraction complete",
+      "divergences": 23
+    },
+    "6": {
+      "status": "skipped",
+      "reason": "Fixture mode \u2014 no Kustomize fixtures"
+    },
+    "7": {
+      "status": "ok",
+      "message": "Heuristic classification complete",
+      "total": 23,
+      "l1": 4
+    },
+    "8": {
+      "status": "ok",
+      "message": "Divergences saved",
+      "rows": 23
+    },
+    "9": {
+      "status": "ok",
+      "message": "Annotation tasks generated",
+      "tasks": 23
+    },
+    "10": {
+      "status": "skipped",
+      "reason": "No --annotations-csv provided"
+    },
+    "11": {
+      "status": "skipped",
+      "reason": "No annotations available \u2014 skipping agreement analysis"
+    },
+    "12": {
+      "status": "skipped",
+      "reason": "Fixture/single-repo HEAD mode \u2014 maintenance mining skipped"
+    },
+    "13": {
+      "status": "skipped",
+      "reason": "No maintenance events to deduplicate"
+    },
+    "14": {
+      "status": "skipped",
+      "reason": "Missing divergences or events \u2014 cannot link"
+    },
+    "15": {
+      "status": "ok",
+      "message": "Analysis dataset built",
+      "rows": 1
+    },
+    "16": {
+      "status": "ok",
+      "message": "Statistical analysis complete"
+    }
+  },
+  "summary": {
+    "n_candidates": 1,
+    "n_snapshots": 1,
+    "n_divergences": 23,
+    "n_maintenance_events": 0,
+    "n_case_studies": 1
+  }
+}

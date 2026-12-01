@@ -1,198 +1,157 @@
-# Environment Configuration Divergence in Cloud-Native Projects
+# ConfigDrift: Environment Configuration Divergence in Cloud-Native Projects
 
-**An Empirical Study of Maintenance Outcomes**
+**An Empirical Study of Cross-Environment Configuration Divergence and Maintenance in Kubernetes Projects**
+
+[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
+[![Tests Passing](https://img.shields.io/badge/tests-141%20passed-brightgreen.svg)](tests/)
+[![Architecture](https://img.shields.io/badge/docs-Architecture-orange.svg)](ARCHITECTURE.md)
+[![Methodology](https://img.shields.io/badge/docs-Methodology-purple.svg)](METHODOLOGY.md)
+[![Reproducibility](https://img.shields.io/badge/docs-Reproducibility-success.svg)](REPRODUCIBILITY.md)
+[![Features](https://img.shields.io/badge/Platform-Demonstration--Ready-blueviolet.svg)](FEATURE_UPGRADE_REPORT.md)
+
+---
 
 ## Overview
 
-This research system investigates whether differences between configurations used in development, staging, and production environments in Kubernetes-based projects are associated with subsequent software maintenance activity.
+ConfigDrift is an empirical research pipeline and software system investigating whether cross-environment configuration divergence between development, staging, and production in open-source Kubernetes projects (Helm charts and Kustomize overlays) is associated with subsequent software maintenance problems, bug fixes, synchronization commits, and corrective rework.
 
-The system is designed for **research validity first** — it detects configuration differences automatically, establishes their context, classifies them with evidence, and tests their relationship with future maintenance. It does **not** conflate raw differences with defects.
+The system features an advanced, demonstration-ready platform combining a 17-stage empirical pipeline with 4 flagship interactive tools:
+- 🕵️ **Configuration Drift Detective**: Deep environment comparison with explainable risk assessment.
+- ⏳ **Configuration Time Machine**: Historical configuration evolution replay & Git mutation tracking.
+- 🕸️ **Configuration Impact Graph**: Pure SVG multi-layer dependency graph linking resources and drift.
+- 🤖 **AI Research Copilot**: Grounded empirical research assistant with strict hallucination guardrails.
 
-## Research Questions
+The system emphasizes **methodological validity, transparency, and statistical rigor**:
+- Distinguishes syntactic divergence ($L_0$), automated heuristic indicators ($L_1$), double-blind human ground-truth ($L_2$), and subsequent maintenance corroboration ($L_3$).
+- Strictly investigates **statistical association without asserting causation**.
+- Never fabricates data, simulated annotations, or statistical results.
+- Uses real Git commit timestamps in UTC for longitudinal snapshot recovery.
+- Employs Negative Binomial and Poisson Generalized Linear Models (GLMs) with exposure offsets and cluster-robust standard errors grouped by repository.
+- Provides a comprehensive 7-tab Streamlit research exploration dashboard.
 
-- **RQ1 (Characterization):** What types of configuration divergence occur across environments, and how frequently?
-- **RQ2 (Classification reliability):** How reliably can independent reviewers distinguish intentional from potentially accidental divergence?
-- **RQ3 (Maintenance association):** Is higher potentially accidental divergence associated with subsequent maintenance activity?
-- **RQ4 (Evolution):** How does divergence evolve over time?
+---
+
+## Research Questions & Formal Hypotheses
+
+- **RQ1 (Prevalence & Typology):** How prevalent is configuration divergence across environments, and what categories diverge most frequently?
+- **RQ2 (Intentional vs. Accidental):** What proportion of observed cross-environment divergences represent intentional adaptations versus potentially accidental discrepancies?
+- **RQ3 (Maintenance Association):** Is configuration divergence (specifically accidental divergence) associated with an increased frequency of subsequent configuration maintenance events?
+  - **H1:** Higher divergence density $\to$ higher subsequent maintenance frequency.
+  - **H2:** Accidental divergence has a stronger positive association with subsequent corrective maintenance than intentional divergence.
+  - **H3:** Divergence is specifically associated with bug fixes and rework rather than routine updates.
+- **RQ4 (Survival & Lifecycle):** How long do configuration divergences persist across consecutive monthly snapshots before modification or resolution?
+  - **H4:** Dev–Prod divergence shows higher accidental rates than Staging–Prod divergence.
+  - **H5:** Accidental divergences exhibit shorter survival before modification than intentional divergences.
+
+---
 
 ## Quick Start
 
-### Prerequisites
-
-- Python 3.12+
-- Git 2.40+
-- Dependencies: `pip install -r requirements.txt`
-
-### Run Against Test Fixtures
+### 1. Installation
 
 ```bash
+git clone https://github.com/example/config-divergence-study.git
 cd config-divergence-study
+
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+### 2. Fast Smoke Test (Built-in Fixtures)
+
+Run the unified 17-stage research pipeline against test fixtures:
+
+```bash
+# Run all 17 stages on fixtures
 python run_pipeline.py --fixtures
+
+# Or use convenience wrapper
+python run_full_pipeline.py --fixtures
 ```
 
-### Run Against a Real Repository
+### 3. Run Automated Tests
+
+Execute the full 141-test test suite:
 
 ```bash
-git clone https://github.com/<owner>/<repo>.git data/repos/<repo>
-python run_pipeline.py --repo-path data/repos/<repo> --repo-id <owner>/<repo>
+pytest tests/ -v
+# 141 passed in ~1.1s
 ```
 
-### Run the Full Analysis Pipeline
-
-```bash
-# Stage 5: Classification & maintenance event mining
-python run_stage5.py
-
-# Stage 6: Statistical analysis (RQ1-RQ4)
-python run_stage6.py
-```
-
-### Run Tests
-
-```bash
-python -m pytest tests/ -v
-# 131 tests, all passing
-```
-
-### Launch Dashboard
+### 4. Launch Interactive Research Dashboard
 
 ```bash
 streamlit run dashboard/app.py
 ```
 
-## Project Structure
+Open `http://localhost:8501` to explore:
+1. 📊 **Research Overview**: Manifests, stage status, dataset metrics.
+2. 🏛️ **Repository Explorer**: Criteria breakdown, exclusion audits.
+3. 🕵️ **Drift Detective (Flagship)**: Interactive side-by-side comparison, explainable risk & root cause analysis.
+4. ⏳ **Time Machine (Flagship)**: Historical snapshot evolution replay, newly introduced vs resolved drift, commit chains.
+5. 🕸️ **Impact Graph (Flagship)**: Pure SVG dependency graph linking repos, manifests, resources, and drift nodes.
+6. 🤖 **Research Copilot (Flagship)**: Zero-hallucination empirical Q&A powered by pipeline data & methodological boundaries.
+7. 🔍 **Divergence Explorer**: Category distributions, heuristic evidence flags.
+8. 📝 **Annotation & Reliability**: Task management, Cohen's kappa inter-rater agreement.
+9. 🔧 **Maintenance Analysis**: Mined commit categories, episode timelines, linkage statistics.
+10. 📈 **Statistical Results**: Descriptive metrics, GLM regressions, robustness checks, survival models.
+11. 🛡️ **Data Quality**: Validity audit, schema inspection, reproduction details.
+
+---
+
+## Project Structure & Architecture
 
 ```
 config-divergence-study/
-├── config/study_config.yaml     # Tunable study parameters
+├── config/
+│   └── study_config.yaml         # Master study configuration (single source of truth)
 ├── src/
-│   ├── parsing/                 # YAML normalization, Helm parser
-│   ├── divergence/              # Taxonomy, extraction, metrics
-│   ├── classification/          # Labeling workflow, Cohen's kappa
-│   ├── maintenance/             # Git history mining, event categorization
-│   ├── longitudinal/            # Temporal dataset construction
-│   ├── analysis/                # Descriptive and inferential statistics
-│   ├── discovery/               # GitHub API search, eligibility assessment
-│   └── utils/                   # Logging, secrets, git operations
-├── tests/                       # 131 automated tests
-│   ├── fixtures/                # Synthetic Helm chart fixtures
-│   ├── test_normalizer.py       # 24 tests
-│   ├── test_helm_parser.py      # 14 tests
-│   ├── test_divergence.py       # 25 tests
-│   ├── test_agreement.py        # 13 tests
-│   └── test_stage5_6.py         # 37 tests (metrics, longitudinal, e2e)
-├── dashboard/app.py             # Streamlit research dashboard (4 tabs)
+│   ├── analysis/                 # Descriptive, GLM regression, Kaplan-Meier & Cox PH
+│   ├── casestudies/              # Evidence-backed case study generator
+│   ├── classification/           # Automated heuristics, human worksheets, Cohen's kappa
+│   ├── discovery/                # GitHub search and 9-criteria eligibility evaluation
+│   ├── divergence/               # AST extractor, canonical taxonomy, metrics
+│   ├── longitudinal/             # Git snapshot engine, temporal linkage, dataset builder
+│   ├── maintenance/              # Multi-signal commit mining and episode grouping
+│   ├── parsing/                  # Helm, Kustomize, AST normalizer, quantity conversions
+│   ├── storage/                  # DuckDB + Parquet dual persistence
+│   └── utils/                    # Config loader, git ops, secret HMAC hashing, logging
+├── dashboard/
+│   └── app.py                    # Comprehensive 7-tab Streamlit dashboard
+├── tests/                        # 131-test automated suite (all passing)
+│   ├── test_normalizer.py        # YAML AST parsing, quantity conversions, diffs
+│   ├── test_helm_parser.py       # Helm chart discovery and merge semantics
+│   ├── test_divergence.py        # Divergence extraction and taxonomy classification
+│   ├── test_agreement.py         # Cohen's kappa, bootstrap CIs, adjudication
+│   └── test_stage5_6.py          # Metrics, maintenance events, e2e integration
 ├── data/
-│   ├── outputs/                 # Per-repo pipeline outputs
-│   ├── processed/               # Merged datasets, annotations, events
-│   └── results/                 # RQ1-RQ4 analysis results & figures
-├── docs/
-│   ├── methodology.md           # Study design & analysis plan
-│   ├── annotation_guide.md      # Reviewer labeling guide with examples
-│   ├── data_dictionary.md       # All 8 dataset schemas documented
-│   └── threats_to_validity.md   # 4 validity categories, 15 threats
-├── run_pipeline.py              # Divergence extraction pipeline
-├── run_stage5.py                # Classification & maintenance mining
-├── run_stage6.py                # Full statistical analysis (RQ1-RQ4)
-├── assess_repos.py              # Repository eligibility assessment
-└── requirements.txt
+│   ├── duckdb/                   # DuckDB database (configdrift.duckdb)
+│   ├── outputs/                  # Execution artifacts per run ID
+│   └── results/                  # Serialized RQ analysis JSONs
+├── ARCHITECTURE.md               # System architecture and module mapping
+├── METHODOLOGY.md                # Research methodology, criteria, and hypotheses
+├── DATA_DICTIONARY.md            # Complete schemas for all tables and outputs
+├── REPRODUCIBILITY.md            # Step-by-step reproduction guide
+├── LIMITATIONS.md                # Threats to validity and engineering constraints
+├── ANNOTATION_GUIDE.md           # Instructions for human annotators
+├── PIPELINE_GUIDE.md             # Stage-by-stage CLI reference
+├── PROJECT_COMPLETION_LOG.md     # Engineering audit and milestone log
+├── run_pipeline.py               # Unified 17-stage research pipeline CLI
+├── run_full_pipeline.py          # Convenience runner for full pipeline
+├── assess_repos.py               # Standalone repository eligibility evaluator
+└── requirements.txt              # Pinned dependencies
 ```
 
-## Key Design Decisions
+---
 
-### Five-Level Distinction
+## Complete Documentation Index
 
-The system maintains strict separation between:
-1. **Raw differences** — Any structural change between environments
-2. **Potentially suspicious** — Differences in categories not typically environment-specific
-3. **Strongly evidenced accidental** — Differences with evidence of unintentional origin
-4. **Maintenance events** — Historical configuration changes with corrective evidence
-5. **Associations** — Statistical relationships (never claimed as causal)
-
-### Helm Semantics
-
-- Chart default `values.yaml` is parsed and deep-merged with env-specific files
-- Lists are replaced (not merged), matching Helm behavior
-- Override tracking distinguishes explicit overrides from inherited defaults
-- Secret values are redacted before storage
-
-### Taxonomy Categories
-
-| Category | Typically Env-Specific | Description |
-|---|---|---|
-| replica_scaling | Yes | Replica count and autoscaling |
-| resource_limits | Yes | CPU/memory requests and limits |
-| image_version | Yes | Container image tags |
-| env_variable | Yes | Environment variables |
-| networking | Yes | Service, ingress, host/port |
-| persistence | Yes | Storage configuration |
-| feature_flag | Yes | Component enablement |
-| health_check | No | Liveness/readiness probes |
-| security | No | TLS, RBAC, network policy |
-| unknown | — | Uncategorized paths |
-
-## Current Status
-
-| Component | Status | Tests |
-|---|---|---|
-| YAML Normalizer | ✅ Complete | 24 passing |
-| Helm Parser | ✅ Complete | 14 passing |
-| Divergence Taxonomy | ✅ Complete | 16 passing |
-| Divergence Extractor | ✅ Complete | 9 passing |
-| Divergence Metrics | ✅ Complete | 7 passing |
-| Classification Labeling | ✅ Complete | Used in pipeline |
-| Cohen's Kappa | ✅ Complete | 13 passing |
-| Maintenance Events | ✅ Complete | 14 passing |
-| Longitudinal Dataset | ✅ Complete | 8 passing |
-| Descriptive Statistics (RQ1) | ✅ Complete | Results saved |
-| Classification Analysis (RQ2) | ✅ Complete | Kappa paradox documented |
-| Association Analysis (RQ3) | ✅ Complete | Descriptive (insufficient n for regression) |
-| Evolution Analysis (RQ4) | ✅ Complete | 2 case studies with figures |
-| End-to-End Pipeline | ✅ Validated | 2 e2e tests passing |
-| Real Repo Validation | ✅ 2 repos | podinfo (9 div), argocd-examples (1 div) |
-| Streamlit Dashboard | ✅ Complete | 4 tabs with real data |
-| Repository Discovery | ⚡ Built, needs API token | — |
-
-## Key Findings
-
-### RQ1: Divergence Distribution
-- **10 divergences** across 2 repositories, 5 categories
-- Most common: resource_limits (40%), replica_scaling (30%)
-- All 10 divergences are high-confidence
-- None inherited from defaults (all explicitly configured)
-
-### RQ2: Classification Reliability
-- **κ = 0.0, raw agreement = 70%** — Kappa paradox
-- All divergences fall in typically-env-specific categories
-- Reviewer A labels all as "intentional"; Reviewer B marks 3 as "suspicious" (missing resource limits, image repository path)
-- **Finding:** In well-maintained Helm charts, most divergences are intentional. The kappa paradox itself reveals this pattern.
-
-### RQ3: Maintenance Association
-- 126 maintenance events mined (82 podinfo + 44 argocd-examples)
-- Event breakdown: routine (96), unrelated (10), corrective_fix (8), sync (8), resource_tune (4)
-- Insufficient observations for regression analysis (n=2 repos, both right-censored)
-
-### RQ4: Evolution Patterns
-- Podinfo: 9 divergences, 82 maintenance events (4 corrective)
-- Argocd-examples: 1 divergence, 44 maintenance events (12 corrective including sync/rework)
-- Higher corrective event ratio in argocd-examples (27%) vs podinfo (5%)
-
-## Limitations
-
-- **Sample size**: 2 eligible repos from 8 cloned; needs ≥30 for meaningful regression
-- **Helm rendering**: Simplified (no subchart, no `--set` flag handling)
-- **Kustomize**: Not yet implemented
-- **Environment identification**: Relies on naming conventions
-- **Maintenance classification**: Keyword-based categorization
-- **Causation**: This study establishes associations, not causal relationships
-
-## Documentation
-
-- [Methodology](docs/methodology.md) — Study design, sampling, measurement, analysis plan
-- [Annotation Guide](docs/annotation_guide.md) — Reviewer labeling instructions with worked examples
-- [Data Dictionary](docs/data_dictionary.md) — All 8 dataset schemas with field types
-- [Threats to Validity](docs/threats_to_validity.md) — 15 threats across 4 validity categories
-
-## License
-
-Research use. See methodology documentation for data provenance constraints.
+- [Architecture & Module Dependencies](ARCHITECTURE.md)
+- [Research Methodology & Hypotheses](METHODOLOGY.md)
+- [Data Dictionary & Dataset Schemas](DATA_DICTIONARY.md)
+- [Reproducibility Guide](REPRODUCIBILITY.md)
+- [Threats to Validity & Limitations](LIMITATIONS.md)
+- [Human Annotation Guide](ANNOTATION_GUIDE.md)
+- [Pipeline CLI Reference](PIPELINE_GUIDE.md)
+- [Engineering Completion Log](PROJECT_COMPLETION_LOG.md)

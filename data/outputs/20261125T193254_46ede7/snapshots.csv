@@ -1,0 +1,2 @@
+snapshot_id,repo_id,branch,snapshot_month,commit_sha,commit_date,config_types,environments,environment_count,config_paths,config_file_count,added_config_files,deleted_config_files,incomplete_history,total_comparable_paths
+1fc89ccc-0f2e-5e28-b316-fbedae4b12be,fixtures/helm_chart,main,2026-11,671a468aa96d0a649266d3decc70bf278f391026,2026-11-22T20:02:24+00:00,helm,development|production,2,values-dev.yaml|values-prod.yaml|values.yaml,3,,,False,0

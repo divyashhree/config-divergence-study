@@ -1,6 +1,8 @@
-category,Count,High Confidence,From Default,Proportion
-resource_limits,4,4,0,0.4
-replica_scaling,3,3,0,0.3
-feature_flag,1,1,0,0.1
-image_version,1,1,0,0.1
-networking,1,1,0,0.1
+category,Count,High Confidence,From Default,Proportion,Prop CI95 Low,Prop CI95 High
+unknown,3059,3059,0,0.8131,0.7985,0.826
+security,345,345,0,0.0917,0.0827,0.1016
+persistence,138,138,0,0.0367,0.0306,0.0433
+replica_scaling,115,115,0,0.0306,0.025,0.0362
+resource_limits,69,69,0,0.0183,0.0141,0.0231
+feature_flag,23,23,0,0.0061,0.0037,0.0088
+image_version,13,13,0,0.0035,0.0019,0.0053

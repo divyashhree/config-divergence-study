@@ -1,0 +1,85 @@
+{
+  "run_id": "20261125T194037_f61147",
+  "finished_at": "2026-11-25T19:40:38.765689+00:00",
+  "stage_results": {
+    "1": {
+      "status": "ok",
+      "message": "Single-repo mode \u2014 discovery bypassed",
+      "candidates": 1
+    },
+    "2": {
+      "status": "skipped",
+      "reason": "Fixture/single-repo mode \u2014 eligibility bypassed"
+    },
+    "3": {
+      "status": "skipped",
+      "reason": "Fixture/single-repo mode \u2014 no cloning needed"
+    },
+    "4": {
+      "status": "ok",
+      "message": "Snapshots generated",
+      "snapshots": 23,
+      "repos": 1
+    },
+    "5": {
+      "status": "ok",
+      "message": "Helm extraction complete",
+      "divergences": 0
+    },
+    "6": {
+      "status": "ok",
+      "message": "Kustomize extraction complete",
+      "divergences": 0
+    },
+    "7": {
+      "status": "skipped",
+      "reason": "No divergences to classify"
+    },
+    "8": {
+      "status": "ok",
+      "message": "Empty divergences saved",
+      "rows": 0
+    },
+    "9": {
+      "status": "skipped",
+      "reason": "No divergences available for annotation tasks"
+    },
+    "10": {
+      "status": "skipped",
+      "reason": "No --annotations-csv provided"
+    },
+    "11": {
+      "status": "skipped",
+      "reason": "No annotations available \u2014 skipping agreement analysis"
+    },
+    "12": {
+      "status": "ok",
+      "message": "Maintenance event mining complete",
+      "events": 0
+    },
+    "13": {
+      "status": "skipped",
+      "reason": "No maintenance events to deduplicate"
+    },
+    "14": {
+      "status": "skipped",
+      "reason": "Missing divergences or events \u2014 cannot link"
+    },
+    "15": {
+      "status": "ok",
+      "message": "Analysis dataset built",
+      "rows": 23
+    },
+    "16": {
+      "status": "ok",
+      "message": "Statistical analysis complete"
+    }
+  },
+  "summary": {
+    "n_candidates": 1,
+    "n_snapshots": 23,
+    "n_divergences": 0,
+    "n_maintenance_events": 0,
+    "n_case_studies": 0
+  }
+}

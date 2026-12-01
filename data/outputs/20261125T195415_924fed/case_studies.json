@@ -1,0 +1,169 @@
+[
+  {
+    "repo_id": "stefanprodan/podinfo",
+    "repo_url": "",
+    "n_divergences": 3762,
+    "n_snapshots": 23,
+    "categories": {
+      "unknown": 3059,
+      "security": 345,
+      "persistence": 138,
+      "replica_scaling": 115,
+      "resource_limits": 69,
+      "feature_flag": 23,
+      "image_version": 13
+    },
+    "research_categories": {
+      "copy_paste_inconsistency": 3174,
+      "structural_differences": 276,
+      "scaling": 115,
+      "resources": 69,
+      "security": 69,
+      "missing_extra_keys": 23,
+      "env_feature_flags": 23,
+      "image_version": 13
+    },
+    "env_pairs": {
+      "development::production": 1150,
+      "development::staging": 1150,
+      "production::staging": 1150,
+      "defaults::production": 312
+    },
+    "evidence_levels": {
+      "L1": 3519,
+      "L0": 243
+    },
+    "from_default_rate": 0.0,
+    "exemplar_divergences": [
+      {
+        "divergence_id": "37b1f280-b994-5b7d-97e0-2a74eb8c2f5a",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "defaults::production",
+        "config_path": "backend",
+        "category": "unknown",
+        "research_category": "missing_extra_keys",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Category 'unknown' lacks domain prior and triggered no L1 heuristics",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "7d3d1b7d-1154-5bc4-8a4b-a77b819a0940",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "defaults::production",
+        "config_path": "hpa.cpu",
+        "category": "replica_scaling",
+        "research_category": "scaling",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'replica_scaling' with no L1 suspicion flags",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "bf3ef703-accd-5652-b20c-bf223b6199a2",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "defaults::production",
+        "config_path": "hpa.enabled",
+        "category": "replica_scaling",
+        "research_category": "scaling",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'replica_scaling' with no L1 suspicion flags",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "0d17b590-95b1-57cb-96f2-d28bb0d5bbd6",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "defaults::production",
+        "config_path": "hpa.maxReplicas",
+        "category": "replica_scaling",
+        "research_category": "scaling",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'replica_scaling' with no L1 suspicion flags",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "d7bb76c0-005d-58f1-b866-c924fc584b72",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "defaults::production",
+        "config_path": "hpa.memory",
+        "category": "replica_scaling",
+        "research_category": "scaling",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'replica_scaling' with no L1 suspicion flags",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "3407d4ab-8922-5fce-a000-eeff1810485b",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "defaults::production",
+        "config_path": "hpa.requests",
+        "category": "replica_scaling",
+        "research_category": "scaling",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'replica_scaling' with no L1 suspicion flags",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "c316f1b8-0120-5630-9bbf-37094f62d0f7",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "defaults::production",
+        "config_path": "redis.enabled",
+        "category": "feature_flag",
+        "research_category": "env_feature_flags",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'feature_flag' with no L1 suspicion flags",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "94492bfb-7805-53ed-9544-f8d80b13e155",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "defaults::production",
+        "config_path": "resources.limits.memory",
+        "category": "resource_limits",
+        "research_category": "resources",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'resource_limits' with no L1 suspicion flags",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "3edb89d9-4881-5e55-8ff0-464feeb52c42",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "defaults::production",
+        "config_path": "resources.requests.cpu",
+        "category": "resource_limits",
+        "research_category": "resources",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'resource_limits' with no L1 suspicion flags",
+        "linked_events": ""
+      },
+      {
+        "divergence_id": "bba5a156-32dc-5d2f-b664-c88f83edfbef",
+        "commit_sha": "08238eada746de8114efa36d36e2aa93bd76cfab",
+        "snapshot_date": "2024-07-12T11:59:26+00:00",
+        "env_pair": "defaults::production",
+        "config_path": "resources.requests.memory",
+        "category": "resource_limits",
+        "research_category": "resources",
+        "evidence_level": "L0",
+        "heuristic_rationale": "Path belongs to typically environment-specific category 'resource_limits' with no L1 suspicion flags",
+        "linked_events": ""
+      }
+    ],
+    "maintenance_events": 44,
+    "maintenance_episodes": 35,
+    "maintenance_categories": {
+      "routine": 39,
+      "corrective_fix": 2,
+      "unrelated": 2,
+      "resource_tune": 1
+    },
+    "corrective_events": 2
+  }
+]

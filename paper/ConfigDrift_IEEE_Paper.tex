@@ -1,0 +1,191 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{xcolor}
+
+\begin{document}
+
+\title{ConfigDrift: A Longitudinal Empirical Study and Platform for Cross-Environment Configuration Divergence in Kubernetes Projects}
+
+\author{
+\IEEEauthorblockN{1\textsuperscript{st} [AUTHOR NAME]}
+\IEEEauthorblockA{\textit{[DEPARTMENT / INSTITUTION]} \\
+[EMAIL]}
+\and
+\IEEEauthorblockN{2\textsuperscript{nd} [AUTHOR NAME]}
+\IEEEauthorblockA{\textit{[DEPARTMENT / INSTITUTION]} \\
+[EMAIL]}
+}
+
+\maketitle
+
+\begin{abstract}
+Cloud-native applications deployed on Kubernetes routinely maintain separate configuration artifacts for development, staging, and production environments using Helm charts and Kustomize overlays. While some cross-environment differences reflect intentional operational specialization (e.g., production replica scaling or domain routing), others may represent accidental drift, forgotten overrides, or inconsistent security constraints. Existing static linters inspect individual manifests in isolation and cannot distinguish cross-environment variation from longitudinal configuration drift. We present \textbf{ConfigDrift}, a 17-stage reproducible empirical research pipeline and interactive analytical platform that recovers historical Kubernetes configuration states from Git commits, normalizes Helm and Kustomize resources into canonical Abstract Syntax Trees (ASTs), tracks unique divergence signatures over time, mines candidate maintenance commits, and separates syntactic variation ($L_0$) and automated heuristics ($L_1$) from double-blind human ground truth ($L_2$) and temporal maintenance corroboration ($L_3$). Applying strict nine-criterion repository eligibility screening to three initial open-source candidates yields one fully eligible longitudinal subject, \texttt{stefanprodan/podinfo}, across an 858-day window spanning 29 calendar months (23 recovered monthly snapshots, July 2024--November 2026). Across 3,762 snapshot-level divergence observations collapsing into 164 unique divergence signatures, 163 signatures (99.4\%) persisted across all 23 snapshots with 1 addition and 0 resolutions. Automated heuristics classified 93.3\% of unique signatures (153/164) as requiring ambiguous/contextual review, underscoring that temporal persistence alone does not prove developer intentionality. Exploratory Negative Binomial regression ($N=21$, $K=1$ cluster) detected no statistically significant association between raw divergence density and subsequent maintenance counts ($\text{IRR}=0.617$, $p=0.391$), and zero observed resolution events rendered Kaplan-Meier survival estimation ($S(t)=1.0$) uninformative. ConfigDrift establishes a rigorous, open-source methodological foundation for multi-repository replication and human-validated configuration drift research.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Configuration Management, Kubernetes, Cloud-Native Applications, Software Maintenance, Empirical Software Engineering, Infrastructure as Code, Configuration Drift
+\end{IEEEkeywords}
+
+\section{Introduction}
+Modern cloud-native software systems rely on declarative Infrastructure as Code (IaC) and orchestration platforms—principally Kubernetes—to manage complex microservice topologies across heterogeneous deployment environments. Development, staging, and production clusters typically share a common application base while diverging in environment-specific overlays or Helm \texttt{values.yaml} overrides. Managing these parallel configuration trees introduces a fundamental engineering tension: environment parity reduces deployment surprises, yet operational specialization (such as higher production replica counts, stricter \texttt{securityContext} constraints, or distinct ingress hostnames) requires controlled differences.
+
+Over successive software releases, cross-environment configuration differences accumulate. Some differences are deliberate architectural commitments; others arise unintentionally through copy-paste edits, partial rollbacks, or un-synchronized hotfixes—a phenomenon practitioners refer to as \textit{configuration drift}. When left unmonitored, accidental divergence can mask production-only resource omissions, weaken security postures, or trigger corrective rework.
+
+Despite extensive empirical research on IaC defects \cite{rahman2019systematic,rahman2019seven} and single-manifest Kubernetes misconfigurations \cite{rahman2023security,zhang2026configuration}, prior work predominantly analyzes static snapshots of individual configuration files in isolation. Little empirical evidence exists regarding (1) how cross-environment configuration divergences evolve longitudinally across Git commit histories, (2) what proportion of persistent differences are intentional versus accidental, and (3) whether divergence density correlates with subsequent software maintenance activity.
+
+To address this gap, we introduce \textbf{ConfigDrift}, a reproducible empirical research pipeline and interactive workbench designed to study cross-environment configuration divergence in open-source Kubernetes repositories. Crucially, ConfigDrift enforces strict methodological boundaries: it never conflates syntactic differences with software defects, never treats automated heuristics as developer intent, and never presents observational associations as causal proof. This paper makes the following contributions:
+\begin{enumerate}
+    \item \textbf{Operationalized Longitudinal Methodology:} A formal distinction between configuration variation, syntactic divergence ($L_0$), heuristic indicators ($L_1$), double-blind human ground truth ($L_2$), and temporal maintenance corroboration ($L_3$).
+    \item \textbf{Reproducible 17-Stage Pipeline \& Platform:} An open-source system combining Git snapshot recovery, Helm/Kustomize normalization, deterministic UUID5 signature tracking, DuckDB/Parquet storage, and an 11-view Streamlit workbench (verified by 141 automated tests).
+    \item \textbf{Exploratory Empirical Case Study:} A verified longitudinal evaluation of \texttt{stefanprodan/podinfo} across 23 monthly snapshots (858 days), quantifying signature collapse (3,762 observations $\to$ 164 unique signatures), chronic persistence (163/164), heuristic ambiguity (93.3\%), and transparent reporting of null/uninformative inferential outcomes ($K=1$ cluster, $E=0$ resolutions).
+\end{enumerate}
+
+\section{Background and Related Work}
+\subsection{Configuration Errors and IaC Defects}
+Foundational empirical studies established that configuration errors are a leading cause of production outages in commercial and open-source systems \cite{yin2011empirical} and that over-designed configuration spaces ("too many knobs") overwhelm operators \cite{xu2015knobs}. In the IaC domain, Rahman et al. \cite{rahman2019systematic} synthesized existing IaC research, highlighting tooling gaps in testing and verification, and later cataloged security smells in Puppet, Chef, and Ansible scripts \cite{rahman2019seven}.
+
+\subsection{Kubernetes Configuration Management}
+Kubernetes configurations are commonly authored using template-based package managers (Helm) or template-free overlay engines (Kustomize). Recent empirical studies have investigated security misconfigurations in open-source Kubernetes manifests \cite{rahman2023security} and developed defect taxonomies across 2,260 Kubernetes configuration scripts \cite{zhang2026configuration}. However, as summarized in Table~\ref{tab:related}, existing studies examine single-snapshot manifests without comparing parallel environment overlays (e.g., staging vs. production) over longitudinal Git histories.
+
+\input{tables/table1_related_work}
+
+\subsection{Empirical Maintenance & Human Validation}
+Mining Software Repositories (MSR) studies frequently link static code properties to subsequent bug-fix commits. Yet keyword-based commit classification is susceptible to false positives without manual validation. ConfigDrift adopts Cohen's $\kappa$ \cite{cohen1960coefficient} for double-blind inter-rater reliability and Kaplan-Meier survival estimation \cite{kaplan1958nonparametric} for right-censored divergence lifecycles.
+
+\section{Research Questions and Hypotheses}
+ConfigDrift investigates four research questions (RQ1--RQ4) and five formal hypotheses (H1--H5), mapped to units of observation and analytical methods in Table~\ref{tab:rq_mapping}:
+\begin{itemize}
+    \item \textbf{RQ1 (Prevalence \& Typology):} How prevalent is configuration divergence across environments in open-source Kubernetes projects, and what categories diverge most frequently? ($H_1$: higher divergence density $\to$ higher subsequent maintenance frequency; $H_2$: resource/scaling divergences dominate.)
+    \item \textbf{RQ2 (Intentional vs. Accidental):} What proportion of observed cross-environment divergences represent intentional adaptations versus potentially accidental discrepancies? ($H_3$: independent reviewers achieve $\kappa \ge 0.60$.)
+    \item \textbf{RQ3 (Maintenance Association):} Is configuration divergence associated with an increased frequency of subsequent configuration maintenance events? ($H_4$: dev--prod divergence exhibits higher accidental rates than staging--prod.)
+    \item \textbf{RQ4 (Survival \& Lifecycle):} How long do configuration divergences persist across monthly snapshots before resolution or modification? ($H_5$: accidental divergences exhibit shorter survival times than intentional divergences.)
+\end{itemize}
+
+\input{tables/table2_rq_mapping}
+
+\section{Research Methodology}
+\subsection{Research Design and Operational Definitions}
+ConfigDrift employs a longitudinal, repository-based observational design (Fig.~\ref{fig:method}). We distinguish: (i) \textit{configuration variation} (any syntactic difference across environments), (ii) \textit{configuration divergence} ($L_0$ AST difference on a comparable resource path), (iii) \textit{intentional divergence} (deliberate environment-tier adaptation confirmed via $L_2$ review), (iv) \textit{potentially accidental divergence} (flagged by $L_1$ heuristics), and (v) \textit{confirmed accidental divergence} ($L_2$-adjudicated error or $L_3$ corroborated fix).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig2_methodology_workflow.pdf}
+\caption{End-to-end ConfigDrift empirical research methodology.}
+\label{fig:method}
+\end{figure}
+
+\subsection{Repository Selection (Nine Strict Criteria)}
+Candidate repositories are screened against nine non-negotiable gates without short-circuiting: \texttt{not\_fork}, \texttt{not\_archived}, \texttt{not\_template\_or\_tutorial}, \texttt{min\_stars} ($\ge 5$), \texttt{has\_k8s\_config} (Helm/Kustomize), \texttt{min\_environments} ($\ge 2$), \texttt{min\_contributors} ($\ge 3$), \texttt{min\_config\_commits} ($\ge 50$), \texttt{min\_history\_days} ($\ge 365$ post-multi-env), and \texttt{min\_follow\_up\_days} ($\ge 90$).
+
+\subsection{Historical Data Collection & Extraction}
+Git commit logs are normalized to UTC timestamps, recovering one anchor commit per calendar month. Helm charts and Kustomize overlays are rendered (with graceful YAML AST fallback when external CLI binaries are absent), unit-canonicalized (e.g., \texttt{1000m} $\to$ \texttt{1.0}, \texttt{1Gi} $\to$ $1073741824$), and secret-redacted before pairwise environment comparison (Fig.~\ref{fig:pipeline}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig5_detection_pipeline.pdf}
+\caption{Configuration rendering, normalization, and AST divergence detection pipeline.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{Divergence Signatures, Taxonomy, and Heuristics}
+Each detected difference is assigned a deterministic UUID5 signature keyed by $(\text{config\_path}, \text{env\_pair}, \text{resource\_kind}, \text{resource\_name})$. Syntactic categories (\texttt{security}, \texttt{persistence}, \texttt{replica\_scaling}, \texttt{resource\_limits}, \texttt{feature\_flag}, \texttt{image\_version}, \texttt{unknown}) are kept strictly separate from $L_1$ heuristic flags.
+
+\subsection{Maintenance Mining, Human Annotation, and Statistics}
+Candidate maintenance commits are mined via word-boundary regexes and configuration file-path filters, then grouped into episodes and temporally linked to prior snapshots (Fig.~\ref{fig:maint}). Double-blind human annotation ($L_2$) exports 164-case worksheets for two independent reviewers (Fig.~\ref{fig:annot}) to compute Cohen's $\kappa$ \cite{cohen1960coefficient}. Statistical analysis combines bootstrap 95\% confidence intervals, Negative Binomial GLMs with $\log(\text{exposure\_days}/\text{window\_days})$ offsets, and Kaplan-Meier survival curves \cite{kaplan1958nonparametric}.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig6_annotation_workflow.pdf}
+\caption{Double-blind human annotation ($L_2$) and adjudication workflow.}
+\label{fig:annot}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig9_maintenance_workflow.pdf}
+\caption{Candidate maintenance event detection, temporal linkage, and validation pipeline.}
+\label{fig:maint}
+\end{figure}
+
+\section{System Architecture and Implementation}
+ConfigDrift is organized into a four-layer modular Python architecture (Fig.~\ref{fig:arch}): (1) discovery and Git snapshot recovery, (2) Helm/Kustomize rendering and canonical AST diffing, (3) $L_0$--$L_3$ classification and maintenance linkage, and (4) DuckDB/Parquet analytical storage feeding a statistical engine and an 11-view Streamlit workbench (including \textit{Drift Detective}, \textit{Time Machine}, \textit{Impact Graph}, and an evidence-grounded \textit{Research Copilot}). Fig.~\ref{fig:example} illustrates a representative multi-environment configuration comparison.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/fig1_architecture.pdf}
+\caption{Layered architecture of the ConfigDrift pipeline and interactive analytical workbench.}
+\label{fig:arch}
+\end{figure*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig3_multi_env_example.pdf}
+\caption{Illustrative multi-environment YAML comparison across development, staging, and production.}
+\label{fig:example}
+\end{figure}
+
+\section{Empirical Results}
+\subsection{Repository Eligibility Outcomes}
+As shown in Table~\ref{tab:eligibility} and Fig.~\ref{fig:elig}, only \texttt{stefanprodan/podinfo} satisfied all screening gates (3 environments, 94 configuration commits, 771 post-multi-env history days). Both \texttt{argoproj/argocd-example-apps} and \texttt{GoogleCloudPlatform/microservices-demo} were excluded for matching tutorial/example criteria and lacking $\ge 2$ distinct deployment environments.
+
+\input{tables/table3_eligibility}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig7_eligibility_results.pdf}
+\caption{Repository eligibility screening matrix across all 10 evaluated criteria.}
+\label{fig:elig}
+\end{figure}
+
+\subsection{Prevalence, Categories, and Persistence}
+Table~\ref{tab:dataset} summarizes the verified \texttt{podinfo} dataset across 23 recovered monthly snapshots (spanning 858.11 days across 29 calendar months, July 2024--November 2026; 6 months lacked qualifying commits). The 3,762 snapshot-level observations collapse into exactly 164 unique divergence signatures. Fig.~\ref{fig:dist} contrasts snapshot-level and signature-level distributions: \texttt{unknown} structural paths dominate (81.3\% snapshot / 81.1\% unique), followed by \texttt{security} (9.2\% / 9.1\%) and \texttt{persistence} (3.7\% / 3.7\%).
+
+\input{tables/table4_dataset}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig8_divergence_distribution.pdf}
+\caption{Divergence category distribution at snapshot level ($N=3{,}762$) vs. unique signature level ($N=164$).}
+\label{fig:dist}
+\end{figure}
+
+Longitudinal tracking (Fig.~\ref{fig:lifecycle}) reveals extreme temporal stability: 163 of 164 signatures (99.4\%) persisted across all 23 snapshots, 1 signature (\texttt{redis.repository}) was introduced in October 2025, and 0 signatures were resolved. Under $L_1$ heuristics, 153 of 164 unique signatures (93.3\%) triggered contextual/ambiguous flags while 11 remained $L_0$-only.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig4_historical_lifecycle.pdf}
+\caption{Longitudinal divergence count across 23 recovered snapshots (July 2024--November 2026), highlighting 6 missing calendar months and the October 2025 addition.}
+\label{fig:lifecycle}
+\end{figure}
+
+\subsection{Maintenance Linkage, Annotation, and Statistical Models}
+Maintenance mining identified 44 candidate commits grouped into 35 episodes (39 routine, 2 corrective fix, 2 unrelated, 1 resource tune). Temporal linkage matched 757 of 3,762 divergence observations (156 high-confidence resource overlaps, 601 medium-confidence file overlaps, including 1 direct AST path collision on \texttt{redis.repository}). Both 164-case reviewer worksheets and the 94-row maintenance validation worksheet remain pending external human review (0 completed labels; $\kappa$ not yet computable).
+
+Exploratory Negative Binomial regression on the filtered panel ($N=21$, $\ge 30$d follow-up, $K=1$ cluster) yielded $\beta = -0.4824$ ($SE = 0.5623$, $\text{IRR} = 0.6173$, $p = 0.3909$, 95\% CI $[0.205, 1.858]$), providing no statistically significant evidence for $H_1$. Because zero resolution events occurred ($E=0$), the Kaplan-Meier survival function remained constant at $S(t) = 1.0$, rendering $H_5$ non-estimable (Table~\ref{tab:feasibility}).
+
+\input{tables/table5_feasibility}
+
+\section{Discussion}
+Our empirical findings highlight two central methodological insights. First, \textbf{persistence does not equal intentionality}: while 99.4\% of \texttt{podinfo} divergences persisted across 23 months, 93.3\% remain ambiguous under static heuristics. Long-lived differences may reflect deliberate architecture or forgotten configuration debt; only $L_2$ human ground truth can separate the two. Second, \textbf{unit-of-analysis discipline is essential}: naive aggregation of 3,762 repeated snapshot observations inflates sample counts by $22.9\times$ relative to the 164 underlying signatures.
+
+\section{Threats to Validity}
+\textbf{Construct Validity:} $L_1$ heuristics and keyword-based maintenance mining are noisy proxies; $L_3$ temporal corroboration is strictly excluded from regression predictors to prevent leakage.
+\textbf{Internal Validity:} Single-cluster longitudinal autocorrelation ($K=1$) prevents eliminating confounding by release cadence.
+\textbf{External Validity:} Findings from one mature Go/Kubernetes project (\texttt{podinfo}) do not generalize to all cloud-native ecosystems.
+\textbf{Conclusion Validity:} Non-significant GLM results ($p=0.391$) and flat survival curves ($E=0$) reflect low statistical power and absence of resolution events rather than proof of no effect.
+\textbf{Reliability:} Deterministic UUID5 IDs, UTC commit timestamps, and 141 automated tests support exact computational reproducibility.
+
+\section{Conclusion and Future Work}
+We presented ConfigDrift, a reproducible research pipeline and interactive workbench for longitudinal cross-environment configuration divergence analysis in Kubernetes. Applied to \texttt{stefanprodan/podinfo} over 858 days, ConfigDrift demonstrates that configuration divergences collapse to 164 persistent signatures (163 chronic, 1 added, 0 resolved) while exposing the limits of heuristic intent inference and single-cluster statistical power. Future work will execute double-blind human annotation ($L_2$), complete manual validation of the 94-commit maintenance worksheet, and expand the repository cohort to $\ge 8$ eligible clusters for confirmatory multi-cluster modeling.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}
+
