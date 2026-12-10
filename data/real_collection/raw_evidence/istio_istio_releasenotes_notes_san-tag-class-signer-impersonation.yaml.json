@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "releasenotes/notes/san-tag-class-signer-impersonation.yaml",
+    "commit_sha_1": "944f5052a4bd1216c68be8c25d6fc5589f5b1794",
+    "commit_sha_2": "4c5fb90c6cb84d5e98043ca26960b9ab913c2738",
+    "timestamp_1": "2026-12-08 17:16:29 -0700",
+    "timestamp_2": "2026-12-02 22:29:50 +0100",
+    "content_hash_1": "ee0782173310141408767f5aff07a0a5421146a92939da85dd9bf9bbcba75281",
+    "content_hash_2": "1dc1c739b1dd4e1dd1720d53c6ca0fa0b65e299d1cf0c6427a9fdc5f87fbede4",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: security\nissue: []\nreleaseNotes:\n  - |\n    **Fixed** a certificate identity parsing issue where istiod matched a SAN\n    GeneralName on its tag number alone, ignoring the ASN.1 class and the constructed\n    bit. When Istio used an external signer that copies the CSR SANs into the issued\n    certificate (for example cert-manager `istio-csr` with the CA Issuer), a workload\n    could obtain a certificate carrying its real identity plus a second ",
+  "content_v2_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: security\nissue: []\nreleaseNotes:\n  - |\n    **Fixed** a certificate identity parsing issue where istiod matched a SAN\n    GeneralName on its tag number alone, ignoring the ASN.1 class and the constructed\n    bit. When Istio used an external signer that copies the CSR SANs into the issued\n    certificate (for example cert-manager `istio-csr` with the CA Issuer), a workload\n    could obtain a certificate carrying its real identity plus a second "
+}

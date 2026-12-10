@@ -1,0 +1,23 @@
+repo_id,scanned_at,status,head_sha,default_branch,deployment_file_count,excluded_file_count,helm_charts,kustomize_roots,environments,multi_environment,error
+stefanprodan/podinfo,2026-12-10T05:23:42.279962+00:00,scanned,1846c91c241ceee4f026ebfd90120ceff269f287,master,495,22,"[{'chart': 'charts/podinfo', 'environments': ['production']}]","[{'root': 'deploy', 'environments': ['development', 'production', 'staging']}]","['development', 'production', 'staging']",True,
+khuedoan/homelab,2026-12-10T05:23:46.285258+00:00,scanned,7f4f7797d5817cfbafca1569b76fc799569574a9,master,143,40,[],[],[],False,
+verdaccio/verdaccio,2026-12-10T05:23:48.875442+00:00,scanned,700cafd2612c1e5031f56dc3069b35f336a57dc4,master,1976,89,[],[],[],False,
+mikel-brostrom/boxmot,2026-12-10T05:23:58.247424+00:00,scanned,8351f5c74d5dda49cd1b322664f5cd42230cdb6a,master,1462,124,[],[],[],False,
+goharbor/harbor,2026-12-10T05:24:14.700050+00:00,scanned,09e7a9e4eecfe593890e86c5eac80b3e26b951e6,main,3165,153,[],[],[],False,
+kubevela/kubevela,2026-12-10T05:24:27.330535+00:00,scanned,6e09ae3f10fd07780cfd7d7edd80459b2068e559,master,2947,1975,[],[],[],False,
+learning-cloud-native-go/myapp,2026-12-10T05:24:48.699326+00:00,scanned,e47bceb2a53e121acebb656fd050ba1790c3fe9c,main,106,3,[],"[{'root': 'k8s/services', 'environments': ['development', 'production', 'staging']}]","['development', 'production', 'staging']",True,
+argoproj/argo-cd,2026-12-10T05:24:52.020540+00:00,scanned,2e701b26532bc4b0c8ce1fb133eab543f8bfcb19,master,3167,3242,[],[],[],False,
+fluxcd/flux2,2026-12-10T05:25:23.033228+00:00,scanned,a5f89e58fdd6ee4e803ab1694c96f7e5b9983a9f,main,485,356,[],[],[],False,
+kubernetes-sigs/kustomize,2026-12-10T05:25:27.745273+00:00,scanned,046e4a1610746b2c8223985b1190463f56c9f2f7,master,1049,474,[],[],[],False,
+TwiN/gatus,2026-12-10T05:27:12.165971+00:00,scanned,b701b88ba6736584d78221e7e851daf1a1db78b0,master,337,38,[],[],[],False,
+julep-ai/julep,2026-12-10T05:27:16.417907+00:00,scanned,fc74d079a18c8124b2627ca4717f5a9c269267db,main,529,170,[],[],[],False,
+iflytek/skillhub,2026-12-10T05:27:32.223487+00:00,scanned,05f3e2ae9ab9d064cab63f07e690c19ffd3150b2,main,4750,288,[],[],[],False,
+kptdev/kpt,2026-12-10T05:28:07.485165+00:00,scanned,be2bb9213af8de9c75f3b2fd76bd23a3d823a54c,main,360,1760,[],[],[],False,
+ever-co/gauzy,2026-12-10T05:28:30.408910+00:00,error,,,0,0,[],[],[],False,"Cloning into 'C:\Users\ZSHREE\AppData\Local\Temp\configdrift-scan-b6zs8zyb\gauzy'...
+Updating files:   2% (615/22443)
+Updating files:   3% (674/22443)
+Updating files:   4% (898/22443)
+Updating files:   5% (1123/22443)
+Updating files:   5% (1206/22443)
+Updating files:   6% (1347/22443)
+Updating files"

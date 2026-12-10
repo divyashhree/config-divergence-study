@@ -1,0 +1,154 @@
+════════════════════════════════════════════════════════════════════════════════
+CONFIGDRIFT DASHBOARD - QUICK REFERENCE
+════════════════════════════════════════════════════════════════════════════════
+
+LAUNCH:
+  cd d:\config-divergence-study
+  streamlit run dashboard/app.py
+  → Opens at http://localhost:8501
+
+════════════════════════════════════════════════════════════════════════════════
+7-PAGE STRUCTURE
+════════════════════════════════════════════════════════════════════════════════
+
+PAGE 1: Research Overview
+  Data: Real metrics (5 repos, 7 environments, 14 divergences)
+  Content: Research questions, methodology, pipeline status
+
+PAGE 2: Configuration Divergence Explorer
+  Data: 14 real divergences
+  Content: Interactive repo selector, divergence details, metadata
+
+PAGE 3: Intentional vs Accidental Classification ★ DEMO PAGE
+  Data: 164 AI-provisional labels (AI-generated demonstration)
+  Content: 4 charts, filters, table, examples, edit interface
+  Disclosure: "Demo Data Only" - NOT human-validated
+
+PAGE 4: Longitudinal Analysis
+  Data: 14 real divergences with history
+  Content: Temporal evolution, snapshot tracking
+
+PAGE 5: Maintenance Impact Analysis
+  Data: 14 real divergences + maintenance events
+  Content: Maintenance correlation, impact assessment
+
+PAGE 6: Statistical Results
+  Data: Real divergence statistics
+  Content: Descriptive analysis, results tables
+
+PAGE 7: Case Studies
+  Data: 14 real divergence examples
+  Content: Deep-dive case studies with detailed analysis
+
+════════════════════════════════════════════════════════════════════════════════
+PAGE 3 FEATURES (AI-PROVISIONAL LABELS - DEMO)
+════════════════════════════════════════════════════════════════════════════════
+
+VISUALIZATIONS:
+  • Label Distribution Chart (4 label types)
+  • Confidence Distribution Chart (High/Medium/Low)
+  • Configuration Categories (Top 10)
+  • Diff Types Distribution
+
+INTERACTIVE:
+  • Filter by: Label Type, Confidence Level, Category
+  • Browse: All 164 labels in searchable table
+  • Explore: 4 example deep-dives with full details
+  • Edit: First 50 labels with save/export
+
+DISCLOSURE:
+  "Demo Data Only: These 164 provisional labels are AI-generated for 
+   demonstration. They illustrate the annotation workflow but are NOT 
+   empirical validation."
+
+════════════════════════════════════════════════════════════════════════════════
+DATA SEPARATION
+════════════════════════════════════════════════════════════════════════════════
+
+EMPIRICAL (14):
+  Source: data/multi_repo_collection_v2/divergences.csv
+  IDs: repo:tool:env:index format
+  Used: Pages 1, 2, 4, 5, 6, 7
+  Status: Real research data with pinned commit SHAs
+
+DEMO (164):
+  Source: data/annotations/ai_provisional_labels.csv
+  IDs: UUID format (synthetic)
+  Used: Page 3 only
+  Status: AI-generated demonstration labels
+  Marked: is_human_labeled=False, source_type=ai_provisional
+
+FILTERING:
+  ✓ Code: agreement.py rejects AI labels from kappa calculation
+  ✓ UI: Page 3 explicitly disclosed as "Demo Data Only"
+  ✓ Structure: Different ID formats prevent confusion
+  ✓ Files: Empirical and demo data in separate directories
+
+════════════════════════════════════════════════════════════════════════════════
+TEST STATUS
+════════════════════════════════════════════════════════════════════════════════
+
+Command: python -m pytest tests/ -v
+Status: ✓ 194 passed, 1 skipped
+Time: ~12 seconds
+Regression: None
+
+════════════════════════════════════════════════════════════════════════════════
+WHAT'S DISPLAYED WHERE
+════════════════════════════════════════════════════════════════════════════════
+
+PAGES 1-2, 4-7 (EMPIRICAL):
+  → 14 real divergences
+  → Real repository metadata
+  → Real configuration details
+  → NO AI-provisional labels appear here
+
+PAGE 3 (DEMO):
+  → 164 AI-provisional labels
+  → 4 visualization charts
+  → Interactive filtering
+  → Sample examples
+  → Edit interface
+  → CLEARLY DISCLOSED as demo/demonstration data
+
+NEVER MIXED:
+  ✗ No AI labels in Cohen's Kappa
+  ✗ No AI labels in agreement metrics
+  ✗ No AI labels in research statistics
+  ✗ No AI labels on empirical pages
+
+════════════════════════════════════════════════════════════════════════════════
+HOW TO USE
+════════════════════════════════════════════════════════════════════════════════
+
+1. LAUNCH DASHBOARD:
+   streamlit run dashboard/app.py
+
+2. EXPLORE EMPIRICAL DATA:
+   Pages 1-2, 4-7: Navigate to review real research data
+
+3. VIEW DEMO ANNOTATION WORKFLOW:
+   Page 3: See how 164 AI-provisional labels demonstrate annotation workflow
+
+4. FILTER DEMO LABELS:
+   Page 3: Use Label/Confidence/Category filters to explore
+
+5. REVIEW EXAMPLES:
+   Page 3: Expand example sections to see full label details and rationale
+
+6. EDIT LABELS (DEMO ONLY):
+   Page 3: Modify first 50 labels to test annotation interface
+
+════════════════════════════════════════════════════════════════════════════════
+IMPORTANT NOTES
+════════════════════════════════════════════════════════════════════════════════
+
+✓ Demo data (164 labels) is for demonstration/visualization purposes
+✓ Demo data is NOT used in research statistics or agreement metrics
+✓ Demo data is clearly labeled "Demo Data Only" on Page 3
+✓ Empirical data (14 divergences) remains separate and unchanged
+✓ All 194 tests pass - no regression
+✓ Research pipeline fully preserved
+✓ No synthetic data injected into research workflows
+
+════════════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "prometheus/prometheus",
+    "repo_path": ".repo_cache\\prometheus\\prometheus",
+    "file_path": ".github/workflows/zizmor.yml",
+    "commit_sha_1": "9cf1aada7516eeff5a019135170c2e4b9d6758b3",
+    "commit_sha_2": "a194f1925c0dcaf089c5d53124eb6f47341e8930",
+    "timestamp_1": "2026-12-07 12:42:16 +0100",
+    "timestamp_2": "2026-12-02 17:52:42 +0100",
+    "content_hash_1": "e1eacc951b630ba7c24c8756cefd5ce473186eaa33ed18ae6af7b3b0e409c9ec",
+    "content_hash_2": "df8b2cdc153b9639e2bbc476692312b8d0f3f8ef7826ec40efc22865d1441673",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 4 commits; versions differ"
+  },
+  "content_v1_sample": "---\n# This workflow runs zizmor to find security issues in GitHub Actions workflows.\n# It is synchronized from https://github.com/prometheus/prometheus.\n#\n# If the \"GitHub Actions Security\" check fails:\n#\n# 1. Open the \"Run zizmor\" step in the failed job. Each finding identifies\n#    a rule, the affected file and line, and the reason for the finding.\n#    The scan can report existing issues in files your PR did not change.\n#\n# 2. Find guidance for the reported rule at https://docs.zizmor.sh/audi",
+  "content_v2_sample": "---\n# This workflow runs zizmor to find security issues in GitHub Actions workflows.\n# It is synchronized from https://github.com/prometheus/prometheus.\n#\n# If the \"GitHub Actions Security\" check fails:\n#\n# 1. Open the \"Run zizmor\" step in the failed job. Each finding identifies\n#    a rule, the affected file and line, and the reason for the finding.\n#    The scan can report existing issues in files your PR did not change.\n#\n# 2. Find guidance for the reported rule at https://docs.zizmor.sh/audi"
+}

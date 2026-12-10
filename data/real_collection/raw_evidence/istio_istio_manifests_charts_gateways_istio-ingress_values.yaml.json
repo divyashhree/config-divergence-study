@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "manifests/charts/gateways/istio-ingress/values.yaml",
+    "commit_sha_1": "7cfe59c5abf63e71158e78001d40430f10d564a6",
+    "commit_sha_2": "d7bcf1d434fc60556b8c62464b723a16663e1274",
+    "timestamp_1": "2026-12-08 16:00:29 +0500",
+    "timestamp_2": "2026-12-01 14:36:47 -0800",
+    "content_hash_1": "4a35f28263663d15ec9754327410523a5fb52614ec9b69136ac7782edee2f38e",
+    "content_hash_2": "c745fec99e8660ebac53c204946340bbb33cb067642c81f16b4ed71e8643932a",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "# \"_internal_defaults_do_not_set\" is a workaround for Helm limitations. Users should NOT set \"._internal_defaults_do_not_set\" explicitly, but rather directly set the fields internally.\n# For instance, instead of `--set _internal_defaults_do_not_set.foo=bar``, just set `--set foo=bar`.\n_internal_defaults_do_not_set:\n  # A-la-carte istio ingress gateway.\n  # Must be installed in a separate namespace, to minimize access to secrets.\n  gateways:\n    istio-ingressgateway:\n      name: istio-ingressgate",
+  "content_v2_sample": "# \"_internal_defaults_do_not_set\" is a workaround for Helm limitations. Users should NOT set \"._internal_defaults_do_not_set\" explicitly, but rather directly set the fields internally.\n# For instance, instead of `--set _internal_defaults_do_not_set.foo=bar``, just set `--set foo=bar`.\n_internal_defaults_do_not_set:\n  # A-la-carte istio ingress gateway.\n  # Must be installed in a separate namespace, to minimize access to secrets.\n  gateways:\n    istio-ingressgateway:\n      name: istio-ingressgate"
+}

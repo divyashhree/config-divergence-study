@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/shared/cases/docs/openapi/components/schemas/update_case_configuration_request.yaml",
+    "commit_sha_1": "9d1613396622d85af32a131d5639e81e754fadc6",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-09 16:20:50 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "b13828d53a84211048748e667215efc0c9bbfbc42a9c65565b81b25556721f18",
+    "content_hash_2": "35b893bc3f12a07086921acb56104e14d9df1cc3d72a570d85bcc6b3239d560a",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "title: Update case configuration request\ndescription: >\n  You can update settings such as the closure type, custom fields, templates, and the default connector for cases.\ntype: object\nrequired:\n  - version\nproperties:\n  closure_type:\n    $ref: 'closure_types.yaml'\n  connector:\n    description: An object that contains the connector configuration.\n    type: object\n    properties:\n      $ref: 'case_configure_connector_properties.yaml'\n    required:\n      - fields\n      - id\n      - name\n      - typ",
+  "content_v2_sample": "title: Update case configuration request\ndescription: >\n  You can update settings such as the closure type, custom fields, templates, and the default connector for cases.\ntype: object\nrequired:\n  - version\nproperties:\n  closure_type:\n    $ref: 'closure_types.yaml'\n  connector:\n    description: An object that contains the connector configuration.\n    type: object\n    properties:\n      $ref: 'case_configure_connector_properties.yaml'\n    required:\n      - fields\n      - id\n      - name\n      - typ"
+}

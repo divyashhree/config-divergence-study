@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/shared/cases/docs/openapi/paths/api@cases@configure@{configurationid}.yaml",
+    "commit_sha_1": "9d1613396622d85af32a131d5639e81e754fadc6",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-09 16:20:50 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "a250c80f6dbc2aa35bcae87427af5bdb997153701bda378deabc5f764f6306de",
+    "content_hash_2": "a45eadbf8a8481b343414ca59070a7b03db626715f3931294710a261c2b5b102",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "patch:\n  summary: Update case settings\n  operationId: updateCaseConfigurationDefaultSpace\n  description: >\n    Updates setting details such as the closure type, custom fields, templates, and the default connector for cases.\n    Connectors are used to interface with external systems.\n    You must create a connector before you can use it in your cases.\n    You must have `all` privileges for the **Cases** feature in the\n    **Management**, **Observability**, or **Security** section of the Kibana\n  ",
+  "content_v2_sample": "patch:\n  summary: Update case settings\n  operationId: updateCaseConfigurationDefaultSpace\n  description: >\n    Updates setting details such as the closure type, custom fields, templates, and the default connector for cases.\n    Connectors are used to interface with external systems.\n    You must create a connector before you can use it in your cases.\n    You must have `all` privileges for the **Cases** feature in the\n    **Management**, **Observability**, or **Security** section of the Kibana\n  "
+}

@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "renovate.json",
+    "commit_sha_1": "2eb927f5232d979bcd24c9b2123c3ff58e992562",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-09 16:55:30 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "6394850eb1c995cffc0e595b69627f1ca953aadf9cde521247fdac3a8404d64b",
+    "content_hash_2": "714ebc41d57d9ea98350df911a0a0c3fcc24a0958c8c1945b3ee4349cc506049",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"$schema\": \"https://docs.renovatebot.com/renovate-schema.json\",\n  \"extends\": [\n    \"config:recommended\",\n    \"helpers:pinGitHubActionDigests\",\n    \"helpers:pinGitHubActionDigestsToSemver\"\n  ],\n  \"gitIgnoredAuthors\": [\n    \"174716857+elastic-renovate-prod[bot]@users.noreply.github.com\",\n    \"42973632+kibanamachine@users.noreply.github.com\"\n  ],\n  \"ignorePaths\": [\"**/__fixtures__/**\", \"**/fixtures/**\", \".github/workflows/*.lock.yml\"],\n  \"enabledManagers\": [\"npm\", \"github-actions\", \"custom.rege",
+  "content_v2_sample": "{\n  \"$schema\": \"https://docs.renovatebot.com/renovate-schema.json\",\n  \"extends\": [\n    \"config:recommended\",\n    \"helpers:pinGitHubActionDigests\",\n    \"helpers:pinGitHubActionDigestsToSemver\"\n  ],\n  \"gitIgnoredAuthors\": [\n    \"174716857+elastic-renovate-prod[bot]@users.noreply.github.com\",\n    \"42973632+kibanamachine@users.noreply.github.com\"\n  ],\n  \"ignorePaths\": [\"**/__fixtures__/**\", \"**/fixtures/**\", \".github/workflows/*.lock.yml\"],\n  \"enabledManagers\": [\"npm\", \"github-actions\", \"custom.rege"
+}

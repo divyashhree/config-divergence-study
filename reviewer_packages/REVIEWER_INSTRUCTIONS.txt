@@ -1,0 +1,268 @@
+================================================================================
+ConfigDrift Human Annotation Task
+================================================================================
+
+OBJECTIVE:
+Classify 20 configuration divergences from open-source Kubernetes projects as:
+  - INTENTIONAL: Deliberate environment-specific design
+  - ACCIDENTAL: Unintended configuration drift/error
+  - SUSPICIOUS_UNCONFIRMED: Ambiguous (could be either)
+  - UNDETERMINED: Cannot classify (insufficient information)
+
+================================================================================
+HOW TO COMPLETE THE ANNOTATION TASK
+================================================================================
+
+1. OPEN YOUR WORKSHEET:
+   - Reviewer A: reviewer_A_worksheet.csv
+   - Reviewer B: reviewer_B_worksheet.csv
+   
+   These are independent blank worksheets. Each contains the same 20 divergence
+   records but separate columns for your responses.
+
+2. FOR EACH DIVERGENCE RECORD:
+
+   a) READ THE DIVERGENCE INFORMATION:
+      - divergence_id: Unique identifier
+      - repo_id: GitHub repository
+      - environment: Target environment (dev, staging, prod, etc.)
+      - config_path: Path to configuration file
+      - config_tool: Tool used (helm, kustomize)
+
+   b) REVIEW THE CONTEXT:
+      - Examine the repository at the commit SHA
+      - Look for related configuration files
+      - Check commit messages mentioning this config
+      - Understand the architectural context
+
+   c) ASSIGN A LABEL:
+      Category | Meaning
+      ─────────────────────────────────────────────────────────
+      intentional             | Deliberately environment-specific
+      accidental              | Unintended drift or error
+      suspicious_unconfirmed  | Ambiguous, could be either
+      undetermined            | Cannot determine (insufficient info)
+
+   d) RATE YOUR CONFIDENCE (1-5):
+      1 = Very uncertain, could easily be wrong
+      2 = Somewhat uncertain
+      3 = Moderate confidence
+      4 = Fairly confident
+      5 = Very confident in this classification
+
+   e) PROVIDE RATIONALE (required):
+      Write 1-2 sentences explaining your reasoning.
+      Examples:
+      - "Pattern repeats across multiple configs (intentional)"
+      - "Looks like incomplete copy-paste (accidental)"
+      - "Could be tuning or oversight (suspicious)"
+      - "Missing context to determine (undetermined)"
+
+3. COMPLETE THE WORKSHEET:
+   - You should have 20 rows (divergences)
+   - Each row should have: category, confidence, rationale
+   - Save as CSV (Excel or any text editor works)
+
+4. SUBMIT YOUR COMPLETED WORKSHEET:
+   - File: reviewer_[YOUR_ID]_worksheet.csv
+   - Email to: [contact email]
+   - Deadline: [date/time]
+   
+   IMPORTANT: 
+   - Do NOT modify the divergence_id or divergence_id column
+   - Do NOT look at the other reviewer's worksheet
+   - Do NOT discuss classifications with other reviewers before submission
+   - Your classification should be independent and based solely on evidence
+
+================================================================================
+CLASSIFICATION GUIDELINES
+================================================================================
+
+INTENTIONAL: Environment-Specific Configuration
+───────────────────────────────────────────────
+Consider this classification if:
+✓ Documentation or commit messages mention environment-specific intent
+✓ Pattern appears in multiple similar configurations
+✓ Values align with known operational differences (replicas, resources, security)
+✓ Deployment system contains explicit overrides or patches
+
+Examples:
+- Production: 3 replicas, Staging: 1 (operational scaling)
+- Prod: external DB, Dev: embedded DB (architecture choice)
+- Prod: TLS enabled, Dev: disabled (security policy)
+
+ACCIDENTAL: Unintended Configuration Drift
+──────────────────────────────────────────
+Consider this classification if:
+✓ Values appear inconsistent without clear reason
+✓ Signs of typo, copy-paste error, or incomplete update
+✓ Config present in some environments but missing in others unexpectedly
+✓ References outdated or stale information
+✓ Contradicts evident design intent
+
+Examples:
+- Hardcoded IP in Prod, variable in Staging
+- Version '1.2.3' in Prod, '1.0' in Staging, 'latest' in Dev
+- Config missing in Dev but present everywhere else
+- Typo or formatting difference that breaks parsing
+
+SUSPICIOUS_UNCONFIRMED: Ambiguous Intent
+─────────────────────────────────────────
+Use this when:
+✓ The divergence could reasonably be either intentional or accidental
+✓ Insufficient evidence to confidently classify
+✓ Evidence supports both interpretations
+
+Examples:
+- Different logging levels (could be tuning or oversight)
+- Timeout values differ (may be intentional or forgotten)
+- Conditional configuration that might be intentional or incomplete
+
+UNDETERMINED: Cannot Classify
+──────────────────────────────
+Use this when:
+✓ Configuration file is corrupted or unreadable
+✓ Missing critical context (e.g., requires cluster access)
+✓ Genuine ambiguity despite careful review
+✓ Insufficient information available in repository
+
+Examples:
+- Broken YAML or syntax errors preventing interpretation
+- Context references deleted or inaccessible files
+- Multiple conflicting valid interpretations
+
+================================================================================
+DECISION TREE (QUICK REFERENCE)
+================================================================================
+
+Is there EXPLICIT documentation or commit message mentioning environment-specific logic?
+  YES → INTENTIONAL
+  NO  → Continue
+
+Does this divergence pattern REPEAT in similar configurations elsewhere?
+  YES → INTENTIONAL
+  NO  → Continue
+
+Are there SIGNS OF ERROR: typo, old version, copy-paste, missing config?
+  YES → ACCIDENTAL
+  NO  → Continue
+
+Does this ALIGN with known operational requirements (replicas, security, resources)?
+  YES → INTENTIONAL
+  NO  → Continue
+
+Is classification clearly ambiguous, with evidence for both intentional & accidental?
+  YES → SUSPICIOUS_UNCONFIRMED
+  NO  → Continue
+
+Can you determine intent with available evidence?
+  YES → Choose INTENTIONAL, ACCIDENTAL, or SUSPICIOUS_UNCONFIRMED
+  NO  → UNDETERMINED
+
+================================================================================
+TIPS FOR ACCURATE ANNOTATION
+================================================================================
+
+1. INVESTIGATE THE REPOSITORY:
+   - Clone the repo to examine full context
+   - Look at related configs in same directory
+   - Check git history/commit messages
+   - Understand project architecture
+
+2. FOCUS ON CONFIGURATION DIVERGENCE:
+   - Only classify the specific divergence listed
+   - Don't try to fix or improve the configuration
+   - Classify as-is based on current evidence
+
+3. BE CONSISTENT:
+   - Apply same logic to similar divergences
+   - Don't be biased by pattern (e.g., "all test configs are accidental")
+   - Classify independently for each record
+
+4. DOCUMENT YOUR REASONING:
+   - Rationale explains your classification
+   - Helps adjudication if reviewers disagree
+   - Makes patterns visible for analysis
+
+5. ASK IF UNSURE:
+   - Undetermined > Guess
+   - Suspicious_unconfirmed > False confident classification
+   - Better to flag ambiguity than force classification
+
+6. TIMELINE GUIDANCE:
+   - Quick review: 15-20 min per divergence (5-7 hours total)
+   - Thorough review: 30-45 min per divergence (10-15 hours total)
+   - Recommended: Thorough review with break between sessions
+
+================================================================================
+REVIEWER INFORMATION
+================================================================================
+
+Reviewer ID (pre-filled in worksheet): [YOUR_ID]
+
+This field identifies your responses independently. Do not modify.
+
+Your responses are:
+✓ Completely independent (not shown to other reviewer)
+✓ Treated as ground truth for classifier evaluation
+✓ Part of permanent research record (with your ID)
+✓ Subject to inter-rater agreement analysis (Cohen's kappa)
+
+================================================================================
+SUBMISSION CHECKLIST
+================================================================================
+
+Before submitting:
+  ☐ All 20 divergences have been classified
+  ☐ All classifications are one of: intentional, accidental, suspicious_unconfirmed, undetermined
+  ☐ All confidence ratings are 1-5 (integer)
+  ☐ All rationales are present and explain reasoning
+  ☐ Divergence IDs have NOT been modified
+  ☐ Worksheet has been saved as CSV format
+  ☐ You have NOT looked at other reviewer's worksheet
+  ☐ File is named: reviewer_[YOUR_ID]_worksheet.csv
+
+Ready to submit:
+  ☐ Send to [contact email]
+  ☐ Include your name in email
+  ☐ Include any questions or concerns
+  ☐ Note any divergences you found particularly difficult
+
+================================================================================
+QUESTIONS?
+================================================================================
+
+If you have questions during annotation:
+
+Acceptable to ask:
+✓ "Can I look up this repository and examine the configuration?"
+✓ "Is it OK to look at the git commit history?"
+✓ "What if I think there's an error in the divergence record?"
+✓ "Can I mark this as UNDETERMINED?"
+
+NOT acceptable:
+✗ "What did the other reviewer assign?"
+✗ "Do you have the AI classifier's prediction?"
+✗ "Can I see example classifications?"
+
+For technical issues or clarifications, contact:
+  Email: [contact email]
+  Slack: [contact handle]
+
+================================================================================
+THANK YOU FOR PARTICIPATING
+================================================================================
+
+Your independent annotations are critical for establishing ground truth.
+They will be used to evaluate automated classifiers and understand configuration
+divergence patterns in real open-source projects.
+
+The research is conducted with:
+✓ No fabrication of reviewer labels
+✓ No simulation of agreement
+✓ Full transparency about limitations
+✓ Ethical treatment of data
+
+Your contribution is essential for research integrity.
+
+================================================================================

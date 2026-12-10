@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "kubernetes/kubernetes",
+    "repo_path": ".repo_cache\\kubernetes\\kubernetes",
+    "file_path": "test/e2e/dra/test-driver/deploy/example/pod-external-toleration.yaml",
+    "commit_sha_1": "130b1951a44c2455682d25b8c1ae6c0b345dbc40",
+    "commit_sha_2": "e33f7a63a72e13c305cf53e54b474c74d51e8794",
+    "timestamp_1": "2026-12-06 07:05:11 -0500",
+    "timestamp_2": "2026-11-25 12:01:15 -0500",
+    "content_hash_1": "4b15210e3bbd4cd1101231ebcb5a3ace108e29563049743ecfd553acb20f0dc7",
+    "content_hash_2": "0da4c9b4573ca07b70d9c20dfe037422caf61145312bfc1af8356446c811dbe4",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "# One external resource claim, one pod, two containers.\n# One container uses resource, one does not.\napiVersion: resource.k8s.io/v1\nkind: ResourceClaim\nmetadata:\n  name: external-claim\nspec:\n  devices:\n    requests:\n    - name: my-device\n      exactly:\n        deviceClassName: example\n        tolerations:\n        - key: \"dra.example.com/unhealthy\"\n          operator: \"Exists\"\n          effect: \"NoExecute\"\n    config:\n    - opaque:\n        driver: test-driver.cdi.k8s.io\n        parameters:\n      ",
+  "content_v2_sample": "# One external resource claim, one pod, two containers.\n# One container uses resource, one does not.\napiVersion: resource.k8s.io/v1\nkind: ResourceClaim\nmetadata:\n  name: external-claim\nspec:\n  devices:\n    requests:\n    - name: my-device\n      exactly:\n        deviceClassName: example\n        tolerations:\n        - key: \"dra.example.com/unhealthy\"\n          operator: \"Exists\"\n          effect: \"NoExecute\"\n    config:\n    - opaque:\n        driver: test-driver.cdi.k8s.io\n        parameters:\n      "
+}

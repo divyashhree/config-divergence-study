@@ -1,0 +1,279 @@
+{
+  "report_type": "adjudication_evidence",
+  "disputed_case_count": 5,
+  "cases": [
+    {
+      "divergence_id": "argoproj/argo-cd:helm:production:0",
+      "reviewer_a": {
+        "category": "intentional",
+        "confidence": 4,
+        "rationale": "`The file is part of an ApplicationSet example demonstrating Helm guestbook configuration. The produ"
+      },
+      "reviewer_b": {
+        "category": "suspicious_unconfirmed",
+        "confidence": 2,
+        "rationale": "Example path is named production, but its intended use is unclear from the available context."
+      },
+      "divergence_record": {
+        "divergence_id": "argoproj/argo-cd:helm:production:0",
+        "repo_id": "argoproj/argo-cd",
+        "config_tool": "helm",
+        "environment": "production",
+        "config_path": "applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml",
+        "category": "environment_specific",
+        "source": "helm_values",
+        "head_sha": "a2e21e537948b5091480bce4f76f88b554b00856",
+        "collection_timestamp": "2026-12-10T08:13:31+02:00"
+      },
+      "evidence_gaps": [
+        {
+          "gap_type": "file_content",
+          "description": "Actual YAML/config file content not examined",
+          "investigation_step": "Retrieve applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml from commit a2e21e537948b5091480bce4f76f88b554b00856",
+          "reproducible_command": "git show a2e21e537948b5091480bce4f76f88b554b00856:applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml"
+        },
+        {
+          "gap_type": "related_configs",
+          "description": "Related values files, test fixtures, or base configs not compared",
+          "investigation_step": "Identify related config files in same directory",
+          "reproducible_command": "git ls-tree -r a2e21e537948b5091480bce4f76f88b554b00856 -- applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml"
+        },
+        {
+          "gap_type": "commit_history",
+          "description": "Commit message, PR context, and authorship intent unknown",
+          "investigation_step": "Examine commit history for this file",
+          "reproducible_command": "git log --oneline -n 20 a2e21e537948b5091480bce4f76f88b554b00856 -- applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml"
+        },
+        {
+          "gap_type": "directory_structure",
+          "description": "Whether file is in /testdata, /examples, /prod, or other structural context",
+          "investigation_step": "Map full directory structure to understand file purpose",
+          "reproducible_command": "git show a2e21e537948b5091480bce4f76f88b554b00856:$(dirname applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml)/"
+        },
+        {
+          "gap_type": "usage_context",
+          "description": "Whether file is actually used in tests, examples, or production",
+          "investigation_step": "Search for imports, references, or usage in test code",
+          "reproducible_command": "git grep -n 'applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml' a2e21e537948b5091480bce4f76f88b554b00856"
+        }
+      ],
+      "notes": "Reviewer A: intentional (conf=4) | Reviewer B: suspicious_unconfirmed (conf=2) | Environment context: 'production' or 'prod' in environment label | Path context: File is located in /example directory"
+    },
+    {
+      "divergence_id": "argoproj/argo-cd:helm:production:2",
+      "reviewer_a": {
+        "category": "suspicious_unconfirmed",
+        "confidence": 3,
+        "rationale": "The production-named values file is located under testdata/dependency. This suggests test usage, but"
+      },
+      "reviewer_b": {
+        "category": "intentional",
+        "confidence": 3,
+        "rationale": "Helm dependency test fixture; variation may be intentional, but the YAML contents were not verified."
+      },
+      "divergence_record": {
+        "divergence_id": "argoproj/argo-cd:helm:production:2",
+        "repo_id": "argoproj/argo-cd",
+        "config_tool": "helm",
+        "environment": "production",
+        "config_path": "util\\helm\\testdata\\dependency\\values-production.yaml",
+        "category": "environment_specific",
+        "source": "helm_values",
+        "head_sha": "a2e21e537948b5091480bce4f76f88b554b00856",
+        "collection_timestamp": "2026-12-10T08:13:31+02:00"
+      },
+      "evidence_gaps": [
+        {
+          "gap_type": "file_content",
+          "description": "Actual YAML/config file content not examined",
+          "investigation_step": "Retrieve util\\helm\\testdata\\dependency\\values-production.yaml from commit a2e21e537948b5091480bce4f76f88b554b00856",
+          "reproducible_command": "git show a2e21e537948b5091480bce4f76f88b554b00856:util\\helm\\testdata\\dependency\\values-production.yaml"
+        },
+        {
+          "gap_type": "related_configs",
+          "description": "Related values files, test fixtures, or base configs not compared",
+          "investigation_step": "Identify related config files in same directory",
+          "reproducible_command": "git ls-tree -r a2e21e537948b5091480bce4f76f88b554b00856 -- util\\helm\\testdata\\dependency\\values-production.yaml"
+        },
+        {
+          "gap_type": "commit_history",
+          "description": "Commit message, PR context, and authorship intent unknown",
+          "investigation_step": "Examine commit history for this file",
+          "reproducible_command": "git log --oneline -n 20 a2e21e537948b5091480bce4f76f88b554b00856 -- util\\helm\\testdata\\dependency\\values-production.yaml"
+        },
+        {
+          "gap_type": "directory_structure",
+          "description": "Whether file is in /testdata, /examples, /prod, or other structural context",
+          "investigation_step": "Map full directory structure to understand file purpose",
+          "reproducible_command": "git show a2e21e537948b5091480bce4f76f88b554b00856:$(dirname util\\helm\\testdata\\dependency\\values-production.yaml)/"
+        },
+        {
+          "gap_type": "usage_context",
+          "description": "Whether file is actually used in tests, examples, or production",
+          "investigation_step": "Search for imports, references, or usage in test code",
+          "reproducible_command": "git grep -n 'util\\helm\\testdata\\dependency\\values-production.yaml' a2e21e537948b5091480bce4f76f88b554b00856"
+        }
+      ],
+      "notes": "Reviewer A: suspicious_unconfirmed (conf=3) | Reviewer B: intentional (conf=3) | Environment context: 'production' or 'prod' in environment label | Path context: File is located in /testdata directory"
+    },
+    {
+      "divergence_id": "argoproj/argo-cd:helm:production:3",
+      "reviewer_a": {
+        "category": "suspicious_unconfirmed",
+        "confidence": 3,
+        "rationale": "The production-named Redis values file is under testdata, suggesting a test fixture. Without examini"
+      },
+      "reviewer_b": {
+        "category": "intentional",
+        "confidence": 3,
+        "rationale": "Redis Helm test fixture; variation may be intentional, but the YAML contents were not verified."
+      },
+      "divergence_record": {
+        "divergence_id": "argoproj/argo-cd:helm:production:3",
+        "repo_id": "argoproj/argo-cd",
+        "config_tool": "helm",
+        "environment": "production",
+        "config_path": "util\\helm\\testdata\\redis\\values-production.yaml",
+        "category": "environment_specific",
+        "source": "helm_values",
+        "head_sha": "a2e21e537948b5091480bce4f76f88b554b00856",
+        "collection_timestamp": "2026-12-10T08:13:31+02:00"
+      },
+      "evidence_gaps": [
+        {
+          "gap_type": "file_content",
+          "description": "Actual YAML/config file content not examined",
+          "investigation_step": "Retrieve util\\helm\\testdata\\redis\\values-production.yaml from commit a2e21e537948b5091480bce4f76f88b554b00856",
+          "reproducible_command": "git show a2e21e537948b5091480bce4f76f88b554b00856:util\\helm\\testdata\\redis\\values-production.yaml"
+        },
+        {
+          "gap_type": "related_configs",
+          "description": "Related values files, test fixtures, or base configs not compared",
+          "investigation_step": "Identify related config files in same directory",
+          "reproducible_command": "git ls-tree -r a2e21e537948b5091480bce4f76f88b554b00856 -- util\\helm\\testdata\\redis\\values-production.yaml"
+        },
+        {
+          "gap_type": "commit_history",
+          "description": "Commit message, PR context, and authorship intent unknown",
+          "investigation_step": "Examine commit history for this file",
+          "reproducible_command": "git log --oneline -n 20 a2e21e537948b5091480bce4f76f88b554b00856 -- util\\helm\\testdata\\redis\\values-production.yaml"
+        },
+        {
+          "gap_type": "directory_structure",
+          "description": "Whether file is in /testdata, /examples, /prod, or other structural context",
+          "investigation_step": "Map full directory structure to understand file purpose",
+          "reproducible_command": "git show a2e21e537948b5091480bce4f76f88b554b00856:$(dirname util\\helm\\testdata\\redis\\values-production.yaml)/"
+        },
+        {
+          "gap_type": "usage_context",
+          "description": "Whether file is actually used in tests, examples, or production",
+          "investigation_step": "Search for imports, references, or usage in test code",
+          "reproducible_command": "git grep -n 'util\\helm\\testdata\\redis\\values-production.yaml' a2e21e537948b5091480bce4f76f88b554b00856"
+        }
+      ],
+      "notes": "Reviewer A: suspicious_unconfirmed (conf=3) | Reviewer B: intentional (conf=3) | Environment context: 'production' or 'prod' in environment label | Path context: File is located in /testdata directory"
+    },
+    {
+      "divergence_id": "stefanprodan/podinfo:helm:prod:0",
+      "reviewer_a": {
+        "category": "intentional",
+        "confidence": 4,
+        "rationale": "The production values file defines deployment-specific settings such as resource limits and autoscal"
+      },
+      "reviewer_b": {
+        "category": "suspicious_unconfirmed",
+        "confidence": 2,
+        "rationale": "Production values file, but deployment context and actual differences are not established."
+      },
+      "divergence_record": {
+        "divergence_id": "stefanprodan/podinfo:helm:prod:0",
+        "repo_id": "stefanprodan/podinfo",
+        "config_tool": "helm",
+        "environment": "prod",
+        "config_path": "charts\\podinfo\\values-prod.yaml",
+        "category": "environment_specific",
+        "source": "helm_values",
+        "head_sha": "1846c91c241ceee4f026ebfd90120ceff269f287",
+        "collection_timestamp": "2026-12-09T11:25:32Z"
+      },
+      "evidence_gaps": [
+        {
+          "gap_type": "file_content",
+          "description": "Actual YAML/config file content not examined",
+          "investigation_step": "Retrieve charts\\podinfo\\values-prod.yaml from commit 1846c91c241ceee4f026ebfd90120ceff269f287",
+          "reproducible_command": "git show 1846c91c241ceee4f026ebfd90120ceff269f287:charts\\podinfo\\values-prod.yaml"
+        },
+        {
+          "gap_type": "related_configs",
+          "description": "Related values files, test fixtures, or base configs not compared",
+          "investigation_step": "Identify related config files in same directory",
+          "reproducible_command": "git ls-tree -r 1846c91c241ceee4f026ebfd90120ceff269f287 -- charts\\podinfo\\values-prod.yaml"
+        },
+        {
+          "gap_type": "commit_history",
+          "description": "Commit message, PR context, and authorship intent unknown",
+          "investigation_step": "Examine commit history for this file",
+          "reproducible_command": "git log --oneline -n 20 1846c91c241ceee4f026ebfd90120ceff269f287 -- charts\\podinfo\\values-prod.yaml"
+        },
+        {
+          "gap_type": "directory_structure",
+          "description": "Whether file is in /testdata, /examples, /prod, or other structural context",
+          "investigation_step": "Map full directory structure to understand file purpose",
+          "reproducible_command": "git show 1846c91c241ceee4f026ebfd90120ceff269f287:$(dirname charts\\podinfo\\values-prod.yaml)/"
+        }
+      ],
+      "notes": "Reviewer A: intentional (conf=4) | Reviewer B: suspicious_unconfirmed (conf=2) | Environment context: 'production' or 'prod' in environment label"
+    },
+    {
+      "divergence_id": "podinfo:helm:charts\\podinfo\\values-prod.yaml:1846c91",
+      "reviewer_a": {
+        "category": "intentional",
+        "confidence": 4,
+        "rationale": "The Podinfo production values file specifies production-oriented Helm settings. The configuration is"
+      },
+      "reviewer_b": {
+        "category": "suspicious_unconfirmed",
+        "confidence": 2,
+        "rationale": "Production values file, but deployment context and actual differences are not established."
+      },
+      "divergence_record": {
+        "divergence_id": "podinfo:helm:charts\\podinfo\\values-prod.yaml:1846c91",
+        "repo_id": "stefanprodan/podinfo",
+        "config_tool": "helm",
+        "environment": "charts\\podinfo\\prod",
+        "config_path": "charts\\podinfo\\values-prod.yaml",
+        "category": "helm_values",
+        "source": "helm_values",
+        "head_sha": "1846c91c241ceee4f026ebfd90120ceff269f287",
+        "collection_timestamp": "2026-12-10T11:41:59.617699"
+      },
+      "evidence_gaps": [
+        {
+          "gap_type": "file_content",
+          "description": "Actual YAML/config file content not examined",
+          "investigation_step": "Retrieve charts\\podinfo\\values-prod.yaml from commit 1846c91c241ceee4f026ebfd90120ceff269f287",
+          "reproducible_command": "git show 1846c91c241ceee4f026ebfd90120ceff269f287:charts\\podinfo\\values-prod.yaml"
+        },
+        {
+          "gap_type": "related_configs",
+          "description": "Related values files, test fixtures, or base configs not compared",
+          "investigation_step": "Identify related config files in same directory",
+          "reproducible_command": "git ls-tree -r 1846c91c241ceee4f026ebfd90120ceff269f287 -- charts\\podinfo\\values-prod.yaml"
+        },
+        {
+          "gap_type": "commit_history",
+          "description": "Commit message, PR context, and authorship intent unknown",
+          "investigation_step": "Examine commit history for this file",
+          "reproducible_command": "git log --oneline -n 20 1846c91c241ceee4f026ebfd90120ceff269f287 -- charts\\podinfo\\values-prod.yaml"
+        },
+        {
+          "gap_type": "directory_structure",
+          "description": "Whether file is in /testdata, /examples, /prod, or other structural context",
+          "investigation_step": "Map full directory structure to understand file purpose",
+          "reproducible_command": "git show 1846c91c241ceee4f026ebfd90120ceff269f287:$(dirname charts\\podinfo\\values-prod.yaml)/"
+        }
+      ],
+      "notes": "Reviewer A: intentional (conf=4) | Reviewer B: suspicious_unconfirmed (conf=2) | Environment context: 'production' or 'prod' in environment label"
+    }
+  ]
+}

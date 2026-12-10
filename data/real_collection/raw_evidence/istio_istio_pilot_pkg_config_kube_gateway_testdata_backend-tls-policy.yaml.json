@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "pilot/pkg/config/kube/gateway/testdata/backend-tls-policy.yaml",
+    "commit_sha_1": "df7139857836e94c3232fe23f1b2ff1c1f61d1e4",
+    "commit_sha_2": "d7bcf1d434fc60556b8c62464b723a16663e1274",
+    "timestamp_1": "2026-12-04 15:15:52 +0100",
+    "timestamp_2": "2026-12-01 14:36:47 -0800",
+    "content_hash_1": "ba0b5ebd9581711449f0b839ab3e0e696cafc7dde71163ea20cc7824cc042b6a",
+    "content_hash_2": "31270acc8562c48cd94d9c08a661b4a43e29028535237e2725a4da065f1b75f3",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "# echo-https must be created by the kube-client, because it's used in a test\n# that verifies `sectionName`, which is internally read from krt,\n# so it could be just a `model.ServiceInstance`\napiVersion: gateway.networking.k8s.io/v1\nkind: GatewayClass\nmetadata:\n  name: istio\nspec:\n  controllerName: istio.io/gateway-controller\n---\napiVersion: gateway.networking.k8s.io/v1\nkind: Gateway\nmetadata:\n  name: gateway\n  namespace: istio-system\nspec:\n  addresses:\n    - value: istio-ingressgateway\n      typ",
+  "content_v2_sample": "# echo-https must be created by the kube-client, because it's used in a test\n# that verifies `sectionName`, which is internally read from krt,\n# so it could be just a `model.ServiceInstance`\napiVersion: gateway.networking.k8s.io/v1\nkind: GatewayClass\nmetadata:\n  name: istio\nspec:\n  controllerName: istio.io/gateway-controller\n---\napiVersion: gateway.networking.k8s.io/v1\nkind: Gateway\nmetadata:\n  name: gateway\n  namespace: istio-system\nspec:\n  addresses:\n    - value: istio-ingressgateway\n      typ"
+}

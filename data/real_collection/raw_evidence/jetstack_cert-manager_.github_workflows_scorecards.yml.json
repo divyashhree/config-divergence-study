@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "jetstack/cert-manager",
+    "repo_path": ".repo_cache\\jetstack\\cert-manager",
+    "file_path": ".github/workflows/scorecards.yml",
+    "commit_sha_1": "9c45150b4257dc6a4e8aa7f19335cc71295ad4b9",
+    "commit_sha_2": "bea152e59ab29c01b1288051acb9cbd5ea4a73be",
+    "timestamp_1": "2026-12-10 06:50:04 +0000",
+    "timestamp_2": "2026-11-22 07:28:53 +0000",
+    "content_hash_1": "49ae09dfa9177e74737a847c211fd0a7b26cd852de3238c9d105e774d8ef581b",
+    "content_hash_2": "f224b7f6b9ed731e6007c9f5a084a04f68486723cc87583f404d6fd51be17caa",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 4 commits; versions differ"
+  },
+  "content_v1_sample": "name: Scorecards supply-chain security\non:\n  # Only the default branch is supported.\n  branch_protection_rule:\n  schedule:\n    - cron: '43 13 * * 6'\n  push:\n    branches: [ \"master\" ]\n\n# Declare default permissions as read only.\npermissions: read-all\n\njobs:\n  analysis:\n    name: Scorecards analysis\n    runs-on: ubuntu-latest\n    if: github.ref_name == github.event.repository.default_branch\n    permissions:\n      # Needed to upload the results to code-scanning dashboard.\n      security-events: wr",
+  "content_v2_sample": "name: Scorecards supply-chain security\non:\n  # Only the default branch is supported.\n  branch_protection_rule:\n  schedule:\n    - cron: '43 13 * * 6'\n  push:\n    branches: [ \"master\" ]\n\n# Declare default permissions as read only.\npermissions: read-all\n\njobs:\n  analysis:\n    name: Scorecards analysis\n    runs-on: ubuntu-latest\n    if: github.ref_name == github.event.repository.default_branch\n    permissions:\n      # Needed to upload the results to code-scanning dashboard.\n      security-events: wr"
+}

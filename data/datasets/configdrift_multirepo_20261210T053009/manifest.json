@@ -1,0 +1,143 @@
+{
+  "dataset_version": "configdrift_multirepo_20261210T053009",
+  "run_id": "20261210T053009",
+  "created_at": "2026-12-10T05:38:21.145079+00:00",
+  "repositories_eligible": 1,
+  "repositories_assessed": 2,
+  "repositories_screened": 15,
+  "repositories_in_dataset": 1,
+  "row_counts": {
+    "snapshots.csv": 60,
+    "divergences.csv": 5296,
+    "maintenance_events.csv": 145,
+    "linkage.csv": 5296,
+    "analysis_dataset.csv": 58,
+    "lifecycle.csv": 164
+  },
+  "repositories": [
+    {
+      "repo_id": "stefanprodan/podinfo",
+      "run_id": "20261210T053021_d94778",
+      "repo_path": "D:\\config-divergence-study\\data\\repos\\stefanprodan__podinfo",
+      "output_dir": "D:\\config-divergence-study\\data\\outputs\\multi_repo\\20261210T053009\\stefanprodan__podinfo",
+      "completed_at": "2026-12-10T05:37:14.153862+00:00",
+      "stages": {
+        "4": {
+          "status": "ok",
+          "message": "Snapshots generated",
+          "snapshots": 60,
+          "repos": 1
+        },
+        "5": {
+          "status": "ok",
+          "message": "Helm extraction complete",
+          "divergences": 778
+        },
+        "6": {
+          "status": "ok",
+          "message": "Kustomize extraction complete",
+          "divergences": 4518
+        },
+        "7": {
+          "status": "ok",
+          "message": "Heuristic classification complete",
+          "total": 5296,
+          "l1": 4690
+        },
+        "8": {
+          "status": "ok",
+          "message": "Divergences saved",
+          "rows": 5296
+        },
+        "12": {
+          "status": "ok",
+          "message": "Maintenance event mining complete",
+          "events": 145
+        },
+        "13": {
+          "status": "ok",
+          "message": "Deduplication complete",
+          "events": 145,
+          "episodes": 112
+        },
+        "14": {
+          "status": "ok",
+          "message": "Linkage complete",
+          "linked_records": 5296,
+          "with_events": 927
+        },
+        "15": {
+          "status": "ok",
+          "message": "Analysis dataset built",
+          "rows": 58,
+          "lifecycle_rows": 164
+        }
+      },
+      "stage_errors": [],
+      "artifacts": {
+        "snapshots.csv": "D:\\config-divergence-study\\data\\outputs\\multi_repo\\20261210T053009\\stefanprodan__podinfo\\snapshots.csv",
+        "divergences.csv": "D:\\config-divergence-study\\data\\outputs\\multi_repo\\20261210T053009\\stefanprodan__podinfo\\divergences.csv",
+        "maintenance_events.csv": "D:\\config-divergence-study\\data\\outputs\\multi_repo\\20261210T053009\\stefanprodan__podinfo\\maintenance_events.csv",
+        "linkage.csv": "D:\\config-divergence-study\\data\\outputs\\multi_repo\\20261210T053009\\stefanprodan__podinfo\\linkage.csv",
+        "analysis_dataset.csv": "D:\\config-divergence-study\\data\\outputs\\multi_repo\\20261210T053009\\stefanprodan__podinfo\\analysis_dataset.csv",
+        "lifecycle.csv": "D:\\config-divergence-study\\data\\outputs\\multi_repo\\20261210T053009\\stefanprodan__podinfo\\lifecycle.csv"
+      },
+      "counts": {
+        "snapshots": 60,
+        "divergences": 5296,
+        "maintenance_events": 145,
+        "linked_records": 5296
+      },
+      "eligible": true,
+      "head_sha": "1846c91c241ceee4f026ebfd90120ceff269f287",
+      "environments": "development|production|staging",
+      "metadata": {
+        "repo_id": "stefanprodan/podinfo",
+        "url": "https://github.com/stefanprodan/podinfo",
+        "description": "Go microservice template for Kubernetes",
+        "stars": 6058,
+        "forks": 1916,
+        "is_fork": false,
+        "is_archived": false,
+        "is_template": false,
+        "default_branch": "master",
+        "created_at": "2018-01-05T14:19:59Z",
+        "pushed_at": "2026-12-09T11:25:36Z",
+        "language": "Go",
+        "fetched_at": "2026-12-10T05:30:10.242820+00:00",
+        "source": "github_api_unauthenticated"
+      }
+    }
+  ],
+  "pipeline_stages_run": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    12,
+    13,
+    14,
+    15
+  ],
+  "pipeline_stages_excluded": [
+    1,
+    2,
+    3,
+    9,
+    10,
+    11,
+    16,
+    17
+  ],
+  "excluded_stage_reasons": {
+    "1-3": "Discovery/clone/eligibility are performed by this builder with explicit records.",
+    "9-11": "Annotation task generation, human import, and agreement analysis require human labels.",
+    "16-17": "Statistical inference and case studies are downstream analyses, not dataset construction."
+  },
+  "config_sha256": "09244b06c3e975656b3329838a08fd5b64a11adea2774a2f79ac75f1bf4c1ddd",
+  "builder_sha256": "bb08db13aa40f7ca412934cb2bbe0fa48a15a009e4b31573d7dafc9677cbc558",
+  "data_filters": {
+    "deployment_paths": "test/example/vendor/docs paths excluded from environment discovery"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/solutions/search/plugins/search_getting_started/test/scout/.meta/ui/parallel.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "7d8a5bab5a308879d420057b53d4a23c3a2a7f5c4fae8f8d51e3101ce65be9ff",
+    "content_hash_2": "73b598f77cae022b5a8ac17f73e364b019a85327ecadfc23e240347248176c50",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"a94317446ef8edd19c8d3b093e827a5046f37430\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"30a4f04aa24f29d-b2a90d16b4f88bb\",\n      \"title\": \"Getting Started - Admin: Serverless search should show Changelog label in Kibana version on serverless\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-serverless-search\",\n        \"@cloud-serverless-search\",\n        \"@local-serverless-search\",\n        \"@cloud-serverless-search\"\n      ],\n      \"loca",
+  "content_v2_sample": "{\n  \"sha1\": \"29671a9b8ceda5b949c64e97ea79acc61df3ef38\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"30a4f04aa24f29d-b2a90d16b4f88bb\",\n      \"title\": \"Getting Started - Admin: Serverless search should show Changelog label in Kibana version on serverless\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-serverless-search\",\n        \"@cloud-serverless-search\",\n        \"@local-serverless-search\",\n        \"@cloud-serverless-search\"\n      ],\n      \"loca"
+}

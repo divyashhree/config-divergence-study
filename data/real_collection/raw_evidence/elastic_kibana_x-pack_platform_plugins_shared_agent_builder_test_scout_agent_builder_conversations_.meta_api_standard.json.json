@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/shared/agent_builder/test/scout_agent_builder/conversations/.meta/api/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "cbdd76f62ded43c4f0924be4ea15854c1fe029fd1f9d8b237b64375154ebe346",
+    "content_hash_2": "19165c4e58aac1d6594a349dfb07a098c7cdbfd989ba4f36829dc9724503227a",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"3849b4c47792bc3e71d9766144d1eaf1a8cf36ee\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"eb2db8f66b0ef76-0e4666c4e2b44c6\",\n      \"title\": \"Agent Builder \u00e2\u20ac\u201d ai.conversation.updated workflow trigger runs on matching writes to conversations of the subscribed template only\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/platform/plu",
+  "content_v2_sample": "{\n  \"sha1\": \"acb746dc0a4e134354cc556bfc8ebe6630bc6e14\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"eb2db8f66b0ef76-0e4666c4e2b44c6\",\n      \"title\": \"Agent Builder \u00e2\u20ac\u201d ai.conversation.updated workflow trigger runs on matching writes to conversations of the subscribed template only\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/platform/plu"
+}

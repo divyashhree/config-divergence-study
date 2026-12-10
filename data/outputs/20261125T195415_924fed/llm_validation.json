@@ -1,0 +1,100 @@
+{
+  "n_history_points": 164,
+  "n_rated_by_llm": 32,
+  "n_history_positive_rated": 2,
+  "history_positive_support": {
+    "intentional": 2
+  },
+  "llm_model": [
+    "opencode/deepseek-v4.1-flash-free"
+  ],
+  "llm_model_provenance": "The model string was recorded by the orchestrator from its own configuration; the blinded subagent did not report a model identifier. Treat the exact model version as UNVERIFIED.",
+  "rater_type": "AI subagent (not a human reviewer)",
+  "llm_run_date": [
+    "2026-12-10"
+  ],
+  "prompt_sha256": [
+    "2c791e996e0cbb8c0be76064cc8c3021ea1b72f318003e885fb385ac74bc8dc7"
+  ],
+  "sampling": {
+    "all_history_positives_rated": true,
+    "undetermined_sample_size": 30,
+    "note": "Precision uses the rated set, which includes a sample of undetermined points."
+  },
+  "confusion_matrix_history_positive": {
+    "accidental": {
+      "intentional": 0,
+      "accidental": 0,
+      "suspicious": 0,
+      "undetermined": 0
+    },
+    "intentional": {
+      "intentional": 2,
+      "accidental": 0,
+      "suspicious": 0,
+      "undetermined": 0
+    }
+  },
+  "per_class": {
+    "accidental": {
+      "support": 0,
+      "reliable": false,
+      "metrics_rated_set": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null
+      },
+      "bootstrap_95ci": {
+        "precision": {
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "n_defined_resamples": 635
+        },
+        "recall": {
+          "ci95_low": null,
+          "ci95_high": null,
+          "n_defined_resamples": 0
+        },
+        "f1": {
+          "ci95_low": null,
+          "ci95_high": null,
+          "n_defined_resamples": 0
+        }
+      }
+    },
+    "intentional": {
+      "support": 2,
+      "reliable": false,
+      "metrics_rated_set": {
+        "tp": 2,
+        "fp": 28,
+        "fn": 0,
+        "precision": 0.06666666666666667,
+        "recall": 1.0,
+        "f1": 0.125
+      },
+      "bootstrap_95ci": {
+        "precision": {
+          "ci95_low": 0.0,
+          "ci95_high": 0.16666666666666666,
+          "n_defined_resamples": 1000
+        },
+        "recall": {
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "n_defined_resamples": 877
+        },
+        "f1": {
+          "ci95_low": 0.06060606060606061,
+          "ci95_high": 0.29411764705882354,
+          "n_defined_resamples": 877
+        }
+      }
+    }
+  },
+  "status": "estimated_with_unreliable_classes",
+  "reliability_note": "A class with fewer than 20 history-labelled items is marked unreliable. These numbers describe agreement with history-mined validation labels and are not inter-rater reliability and not kappa."
+}

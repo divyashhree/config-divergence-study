@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "helm/helm",
+    "repo_path": ".repo_cache\\helm\\helm",
+    "file_path": ".github/workflows/e2e-registries.yml",
+    "commit_sha_1": "56199eb9f7b02729058e020d5d7c049322a1992b",
+    "commit_sha_2": "86612766c6fb617eabd73167832bd46c91390b04",
+    "timestamp_1": "2026-11-20 14:41:48 -0700",
+    "timestamp_2": "2026-10-25 18:19:58 -0600",
+    "content_hash_1": "46cad9a207995a53d75ea1202edd00daa57ba44b3f4145ad197ad65803b67503",
+    "content_hash_2": "ca58d1ffa6891a8ce8044df76e6e81f56204aaddb73e2567b17d4761d332da92",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 4 commits; versions differ"
+  },
+  "content_v1_sample": "name: e2e-registries\n\n# Runs the OCI end-to-end suite against hosted registries, to catch changes\n# that break a particular registry rather than OCI in general.\n#\n# This workflow needs credentials, so it deliberately does not run on\n# pull_request: fork PRs cannot read secrets and would fail for every outside\n# contributor. Secret-free coverage against a local registry runs per-PR in\n# e2e.yml.\n#\n# Each registry in the matrix below is configured by the same five settings,\n# named after its id. I",
+  "content_v2_sample": "name: e2e-registries\n\n# Runs the OCI end-to-end suite against hosted registries, to catch changes\n# that break a particular registry rather than OCI in general.\n#\n# This workflow needs credentials, so it deliberately does not run on\n# pull_request: fork PRs cannot read secrets and would fail for every outside\n# contributor. Secret-free coverage against a local registry runs per-PR in\n# e2e.yml.\n#\n# Each registry in the matrix below is configured by the same five settings,\n# named after its id. I"
+}

@@ -23,9 +23,9 @@ This document provides a formal evaluation of the threats to validity and techni
 - **Confounding by Repository Activity:**
   - *Threat:* More active repositories make more commits, thereby naturally experiencing more maintenance events, confounding the relationship between divergence density and maintenance rate.
   - *Mitigation:* The inferential models include repository age, commit volume, and pre-snapshot baseline maintenance frequency as explicit control covariates, accompanied by exposure offsets ($\log(\text{exposure\_days} / \text{window\_days})$).
-- **Label Skew and Kappa Paradox:**
-  - *Threat:* In well-curated open-source projects, the vast majority of divergences are intentional variations (e.g., replica count or memory limits). Extreme class imbalance can depress Cohen's kappa despite high percentage agreement.
-  - *Mitigation:* We report raw observed agreement, prevalence indices, and bootstrap confidence intervals alongside unweighted kappa.
+- **Label Skew (Not Yet Measurable):**
+  - *Threat:* In well-curated open-source projects, most divergences may be intentional variations. Extreme class imbalance can depress Cohen's kappa despite high percentage agreement.
+  - *Mitigation:* No kappa is reported. Human labels are absent, so label skew and reliability cannot be estimated; the blank two-reviewer worksheets are the only route to these quantities.
 
 ---
 
@@ -66,4 +66,4 @@ This document provides a formal evaluation of the threats to validity and techni
 - **Persistence vs. Intentionality:** Temporal persistence reflects structural stability, not proof of developer intent. 93.3% of persistent signatures remain ambiguous under automated heuristics; true intent cannot be assigned without double-blind human ground-truth annotation ($L_2$).
 - **Survival Curve Non-Informativeness:** Because zero resolution events occurred across the 858-day window ($E=0$), the flat Kaplan-Meier curve ($S(t) = 1.0$, 100% right-censored) provides no empirical estimate of the resolution-time distribution and must not be interpreted as evidence that divergences are permanently unresolvable.
 - **Syntactic vs. Semantic Maintenance Linkage:** Direct AST path matching only detects literal path collisions. Indirect configuration impacts (such as changes to Go templates that consume divergent values without modifying values files directly) cannot be established as direct causal collisions via AST diffing alone.
-- **Pending Human Validation:** Human ground-truth annotations ($L_2$) and manual maintenance-event validations have not yet been completed by external reviewers; all reported intent categories and hypothesis statuses requiring human labels are formally pending.
+- **Pending Human Validation:** Human ground-truth annotations ($L_2$) have not been completed by external human reviewers. Simulated reviewer labels and their agreement values are not results; they were removed from result files and quarantined under `data/quarantine/simulated_agreement/`. Human reviewers can complete the blank worksheets (`reviewer_A_worksheet.csv`, `reviewer_B_worksheet.csv`) to obtain true inter-rater reliability. All human-dependent hypotheses (H1–H5) remain formally `not_estimable`.

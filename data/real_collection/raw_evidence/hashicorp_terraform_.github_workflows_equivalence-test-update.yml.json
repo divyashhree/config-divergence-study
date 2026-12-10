@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "hashicorp/terraform",
+    "repo_path": ".repo_cache\\hashicorp\\terraform",
+    "file_path": ".github/workflows/equivalence-test-update.yml",
+    "commit_sha_1": "443ebd734f18bd3a2344e66ed6cadc5de184c6a4",
+    "commit_sha_2": "c887658e0c55939e0ca76bd9035944f1e47bf239",
+    "timestamp_1": "2026-12-01 08:30:45 +0000",
+    "timestamp_2": "2026-11-09 11:14:16 +0000",
+    "content_hash_1": "068f3eac8ba54a87d5debf704a418fe4eafbc5bd5b518ae864f1775f694e84e6",
+    "content_hash_2": "ad772fa39a8fe03f82328357daa6c7910df1798ce79ada6f367c525720f7a940",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "name: equivalence-test-update\n\non:\n  pull_request_target:\n    types: [ closed ]\n\npermissions:\n  contents: write\n  pull-requests: write\n\njobs:\n  check:\n    name: \"Should run equivalence tests?\"\n    runs-on: ubuntu-latest\n    outputs:\n        should_run: ${{ steps.target_branch.outputs.should_run }}\n    steps:\n      - name: target_branch\n        id: target_branch\n        run: |\n          merged='${{ github.event.pull_request.merged }}'\n          target_branch='${{ github.event.pull_request.base.re",
+  "content_v2_sample": "name: equivalence-test-update\n\non:\n  pull_request_target:\n    types: [ closed ]\n\npermissions:\n  contents: write\n  pull-requests: write\n\njobs:\n  check:\n    name: \"Should run equivalence tests?\"\n    runs-on: ubuntu-latest\n    outputs:\n        should_run: ${{ steps.target_branch.outputs.should_run }}\n    steps:\n      - name: target_branch\n        id: target_branch\n        run: |\n          merged='${{ github.event.pull_request.merged }}'\n          target_branch='${{ github.event.pull_request.base.re"
+}

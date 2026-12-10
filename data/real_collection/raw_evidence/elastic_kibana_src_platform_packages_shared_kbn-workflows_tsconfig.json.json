@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "src/platform/packages/shared/kbn-workflows/tsconfig.json",
+    "commit_sha_1": "f9c4125bd4177d093fb9f48a5f210af01030196c",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-09 16:36:40 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "96a1f0304eebaee91e786ee1a29f066a9672121eeb19e32c4287ea3b8c09ad17",
+    "content_hash_2": "07395a318f12c4b573c20b37dcebd52e011d12944b14807110dfb0ea55291089",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"extends\": \"@kbn/tsconfig-base/tsconfig.json\",\n  \"compilerOptions\": {\n    \"outDir\": \"target/types\",\n    \"types\": [\"jest\", \"node\", \"@kbn/ambient-common-types\"]\n  },\n  \"include\": [\"**/*.ts\"],\n  \"kbn_references\": [\n    \"@kbn/entity-access-control\",\n    \"@kbn/i18n\",\n    \"@kbn/zod\",\n    \"@kbn/es-query\",\n    \"@kbn/utility-types\",\n    \"@kbn/core\",\n    \"@kbn/repo-info\",\n    \"@kbn/human-readable-id\",\n    \"@kbn/std\",\n    \"@kbn/core-user-profile-common\",\n    \"@kbn/core-user-settings-types\",\n    \"@kbn/p",
+  "content_v2_sample": "{\n  \"extends\": \"@kbn/tsconfig-base/tsconfig.json\",\n  \"compilerOptions\": {\n    \"outDir\": \"target/types\",\n    \"types\": [\"jest\", \"node\", \"@kbn/ambient-common-types\"]\n  },\n  \"include\": [\"**/*.ts\"],\n  \"kbn_references\": [\n    \"@kbn/entity-access-control\",\n    \"@kbn/i18n\",\n    \"@kbn/zod\",\n    \"@kbn/es-query\",\n    \"@kbn/utility-types\",\n    \"@kbn/core\",\n    \"@kbn/repo-info\",\n    \"@kbn/human-readable-id\",\n    \"@kbn/std\",\n    \"@kbn/core-user-profile-common\",\n    \"@kbn/core-user-settings-types\",\n    \"@kbn/p"
+}

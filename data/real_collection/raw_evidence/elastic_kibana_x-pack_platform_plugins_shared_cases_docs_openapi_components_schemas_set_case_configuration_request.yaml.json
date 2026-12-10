@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/shared/cases/docs/openapi/components/schemas/set_case_configuration_request.yaml",
+    "commit_sha_1": "9d1613396622d85af32a131d5639e81e754fadc6",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-09 16:20:50 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "97b36139677e0b257583a60dc5f3913a12a6a24b70f676bfb8877a9a074e43d5",
+    "content_hash_2": "f1bbc273b18b5b6c518e35258edc77d13bef8592dacc1e379dec8bf10e383048",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "title: Set case configuration request\ndescription: External connection details, such as the closure type and default connector for cases.\ntype: object\nrequired:\n  - closure_type\n  - connector\n  - owner\nproperties:\n  closure_type:\n    $ref: 'closure_types.yaml'\n  connector:\n    description: An object that contains the connector configuration.\n    type: object\n    properties:\n      $ref: 'case_configure_connector_properties.yaml'\n    required:\n      - fields\n      - id\n      - name\n      - type\n  ",
+  "content_v2_sample": "title: Set case configuration request\ndescription: External connection details, such as the closure type and default connector for cases.\ntype: object\nrequired:\n  - closure_type\n  - connector\n  - owner\nproperties:\n  closure_type:\n    $ref: 'closure_types.yaml'\n  connector:\n    description: An object that contains the connector configuration.\n    type: object\n    properties:\n      $ref: 'case_configure_connector_properties.yaml'\n    required:\n      - fields\n      - id\n      - name\n      - type\n  "
+}

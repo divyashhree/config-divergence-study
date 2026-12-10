@@ -1,0 +1,6 @@
+distinct_environments,eligible,environments,helm_configs,kustomize_overlays,reason,repo_id,total_configs,type
+1,False,['production'],42,0,Helm(42) Kustomize(0) Envs(1),argoproj/argo-cd,42,
+0,False,[],2,0,Helm(2) Kustomize(0) Envs(0),fluxcd/flux2,2,
+,False,,,,"Chart templates, not deployment-specific divergences",helm/charts,,chart_distribution
+2,True,"['production', 'staging']",4,4,Helm(4) Kustomize(4) Envs(2),kubernetes-sigs/kustomize,8,
+3,True,"['dev', 'production', 'staging']",2,3,Helm(2) Kustomize(3) Envs(3),stefanprodan/podinfo,5,

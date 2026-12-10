@@ -1,0 +1,74 @@
+{
+  "repo_id": "stefanprodan/podinfo",
+  "run_id": "20261210T053021_d94778",
+  "repo_path": "D:\\config-divergence-study\\data\\repos\\stefanprodan__podinfo",
+  "output_dir": "D:\\config-divergence-study\\data\\outputs\\multi_repo\\20261210T053009\\stefanprodan__podinfo",
+  "completed_at": "2026-12-10T05:37:14.153862+00:00",
+  "stages": {
+    "4": {
+      "status": "ok",
+      "message": "Snapshots generated",
+      "snapshots": 60,
+      "repos": 1
+    },
+    "5": {
+      "status": "ok",
+      "message": "Helm extraction complete",
+      "divergences": 778
+    },
+    "6": {
+      "status": "ok",
+      "message": "Kustomize extraction complete",
+      "divergences": 4518
+    },
+    "7": {
+      "status": "ok",
+      "message": "Heuristic classification complete",
+      "total": 5296,
+      "l1": 4690
+    },
+    "8": {
+      "status": "ok",
+      "message": "Divergences saved",
+      "rows": 5296
+    },
+    "12": {
+      "status": "ok",
+      "message": "Maintenance event mining complete",
+      "events": 145
+    },
+    "13": {
+      "status": "ok",
+      "message": "Deduplication complete",
+      "events": 145,
+      "episodes": 112
+    },
+    "14": {
+      "status": "ok",
+      "message": "Linkage complete",
+      "linked_records": 5296,
+      "with_events": 927
+    },
+    "15": {
+      "status": "ok",
+      "message": "Analysis dataset built",
+      "rows": 58,
+      "lifecycle_rows": 164
+    }
+  },
+  "stage_errors": [],
+  "artifacts": {
+    "snapshots.csv": "D:\\config-divergence-study\\data\\outputs\\multi_repo\\20261210T053009\\stefanprodan__podinfo\\snapshots.csv",
+    "divergences.csv": "D:\\config-divergence-study\\data\\outputs\\multi_repo\\20261210T053009\\stefanprodan__podinfo\\divergences.csv",
+    "maintenance_events.csv": "D:\\config-divergence-study\\data\\outputs\\multi_repo\\20261210T053009\\stefanprodan__podinfo\\maintenance_events.csv",
+    "linkage.csv": "D:\\config-divergence-study\\data\\outputs\\multi_repo\\20261210T053009\\stefanprodan__podinfo\\linkage.csv",
+    "analysis_dataset.csv": "D:\\config-divergence-study\\data\\outputs\\multi_repo\\20261210T053009\\stefanprodan__podinfo\\analysis_dataset.csv",
+    "lifecycle.csv": "D:\\config-divergence-study\\data\\outputs\\multi_repo\\20261210T053009\\stefanprodan__podinfo\\lifecycle.csv"
+  },
+  "counts": {
+    "snapshots": 60,
+    "divergences": 5296,
+    "maintenance_events": 145,
+    "linked_records": 5296
+  }
+}

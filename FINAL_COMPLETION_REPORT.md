@@ -1,5 +1,11 @@
 # ConfigDrift — Final Completion Report
-**Date:** 2026-11-26 | **Status:** ✅ COMPLETE & DEMONSTRATION-READY
+
+> **Superseded 2026-12-09.** See `AUDIT_STATUS_20261209.md` for the current
+> verified state. Test count is now 147; four unlocatable references were
+> replaced; simulated agreement was quarantined; human annotation remains pending.
+> The "COMPLETE" status below refers to the software deliverable, not the study.
+
+**Date:** 2026-11-26 | **Status:** ✅ SOFTWARE COMPLETE & DEMONSTRATION-READY
 
 ---
 

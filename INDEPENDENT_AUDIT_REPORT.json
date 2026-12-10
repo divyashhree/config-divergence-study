@@ -1,0 +1,69 @@
+{
+  "audit_date": "2026-12-10",
+  "dataset_version": "v3_multi_repo",
+  "verdict": "FAIL",
+  "issues": [
+    "CRITICAL: helm/charts is chart distribution (sampling bias)",
+    "DATA QUALITY: 14 pilot records lack commit SHAs",
+    "RESEARCH CONCERN: >30% of records from test/example paths"
+  ],
+  "limitations": [
+    "Small cohort: 6 repos (target: 8-15)",
+    "Test/example data: 14 (45%) of records from test paths",
+    "No temporal evolution (snapshot at HEAD only)",
+    "Chart distribution repository included (bias: templates vs deployment divergence)"
+  ],
+  "metrics": {
+    "total_divergences": 31,
+    "unique_repositories": 6,
+    "unique_tools": 2,
+    "helm_records": 19,
+    "kustomize_records": 12,
+    "unique_environments": 19,
+    "repositories": [
+      "argoproj/argo-cd",
+      "fluxcd/flux2",
+      "helm/charts",
+      "kptdev/kpt",
+      "kubernetes-sigs/kustomize",
+      "stefanprodan/podinfo"
+    ],
+    "tools": [
+      "helm",
+      "kustomize"
+    ],
+    "environments": [
+      "2",
+      "applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\production",
+      "charts\\podinfo\\prod",
+      "cmd\\flux\\testdata\\debug_helmrelease\\from.golden",
+      "cmd\\flux\\testdata\\debug_helmrelease\\inline.golden",
+      "dev",
+      "from.golden",
+      "inline.golden",
+      "prod",
+      "production",
+      "reposerver\\repository\\testdata\\in-bounds-file-link\\2",
+      "stable\\external-dns\\production",
+      "stable\\magento\\production",
+      "stable\\mariadb\\production",
+      "stable\\mongodb\\production",
+      "stable\\nats\\production",
+      "staging",
+      "util\\helm\\testdata\\dependency\\production",
+      "util\\helm\\testdata\\redis\\production"
+    ]
+  },
+  "findings_summary": {
+    "helm_charts_bias": "HIGH",
+    "pilot_records_without_sha": 14,
+    "deduplication_status": "pass",
+    "repositories_verified": [
+      "argoproj/argo-cd",
+      "fluxcd/flux2",
+      "helm/charts",
+      "kubernetes-sigs/kustomize",
+      "stefanprodan/podinfo"
+    ]
+  }
+}

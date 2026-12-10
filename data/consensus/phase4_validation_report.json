@@ -1,0 +1,67 @@
+{
+  "timestamp": "2026-12-10",
+  "phase": "Phase 4",
+  "stage": "Pre-Evaluation Validation",
+  "validation_steps": {
+    "provenance": {
+      "total_records": 20,
+      "valid_records": 20,
+      "errors": [],
+      "provenance_issues": []
+    },
+    "duplicates": {
+      "total_duplicates": 1,
+      "duplicate_ids": [
+        "podinfo:helm:charts\\podinfo\\values-prod.yaml:1846c91"
+      ],
+      "original_ids": []
+    },
+    "undetermined": {
+      "total_undetermined": 4,
+      "undetermined_ids": [
+        {
+          "divergence_id": "argoproj/argo-cd:helm:production:0",
+          "source_type": "adjudicated",
+          "reviewer_a": "intentional (4)",
+          "reviewer_b": "suspicious_unconfirmed (2)"
+        },
+        {
+          "divergence_id": "argoproj/argo-cd:helm:production:2",
+          "source_type": "adjudicated",
+          "reviewer_a": "suspicious_unconfirmed (3)",
+          "reviewer_b": "intentional (3)"
+        },
+        {
+          "divergence_id": "argoproj/argo-cd:helm:production:3",
+          "source_type": "adjudicated",
+          "reviewer_a": "suspicious_unconfirmed (3)",
+          "reviewer_b": "intentional (3)"
+        },
+        {
+          "divergence_id": "stefanprodan/podinfo:helm:prod:0",
+          "source_type": "adjudicated",
+          "reviewer_a": "intentional (4)",
+          "reviewer_b": "suspicious_unconfirmed (2)"
+        }
+      ],
+      "reason": "Undetermined cases excluded from supervised classification metrics"
+    },
+    "adequacy": {
+      "eligible_cases": 15,
+      "category_distribution": {
+        "intentional": 15
+      },
+      "assessment": "MARGINAL",
+      "limitations": [
+        "Small sample size (n<20) - limited statistical power",
+        "Sample drawn from open-source Kubernetes projects only - may not generalize"
+      ],
+      "recommendation": ""
+    }
+  },
+  "overall_status": "PROCEED WITH CAUTION",
+  "cautions": [
+    "Small sample size (n<20) - limited statistical power",
+    "Sample drawn from open-source Kubernetes projects only - may not generalize"
+  ]
+}

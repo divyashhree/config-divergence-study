@@ -32,9 +32,12 @@ from __future__ import annotations
 import argparse
 import json
 import shutil
+import subprocess
 import sys
+import tempfile
 import traceback
 import uuid
+from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -50,6 +53,40 @@ from src.utils.config import load_study_config, resolve_project_path
 # ---------------------------------------------------------------------------
 # Context helpers
 # ---------------------------------------------------------------------------
+
+@contextmanager
+def _materialized_commit(repo_path: Path, commit_sha: str):
+    """Check out a historical commit into a temporary Git worktree.
+
+    Kustomize rendering reads files from disk, so rendering an old snapshot must
+    use that snapshot's tree, not the current HEAD working tree.
+    """
+    temp_dir = Path(tempfile.mkdtemp(prefix="configdrift-snapshot-"))
+    added = False
+    try:
+        result = subprocess.run(
+            ["git", "worktree", "add", "--detach", "--force", str(temp_dir), commit_sha],
+            cwd=repo_path,
+            capture_output=True,
+            text=True,
+            timeout=300,
+        )
+        if result.returncode != 0:
+            raise RuntimeError(
+                f"git worktree add failed for {commit_sha}: {result.stderr.strip()[:300]}"
+            )
+        added = True
+        yield temp_dir
+    finally:
+        if added:
+            subprocess.run(
+                ["git", "worktree", "remove", "--force", str(temp_dir)],
+                cwd=repo_path,
+                capture_output=True,
+                text=True,
+                timeout=300,
+            )
+        shutil.rmtree(temp_dir, ignore_errors=True)
 
 def _make_ctx(args: argparse.Namespace) -> dict[str, Any]:
     """Build the shared pipeline context dict."""
@@ -236,7 +273,7 @@ def run_stage_3(ctx: dict[str, Any]) -> None:
             cloned += 1
             continue
         try:
-            clone_repo(clone_url=clone_url, dest_path=dest, repo_id=repo_id)
+            clone_repo(url=clone_url, dest=dest)
             cloned += 1
         except Exception as exc:
             ctx["logger"].warning(f"Clone failed for {repo_id}: {exc}")
@@ -302,6 +339,7 @@ def run_stage_4(ctx: dict[str, Any]) -> None:
 def run_stage_5(ctx: dict[str, Any]) -> None:
     """Helm divergence extraction per snapshot."""
     from src.parsing.helm import parse_helm_chart, discover_chart_directories
+    from src.parsing.filters import filter_deployment_files
     from src.divergence.extractor import extract_divergences
     from src.utils.git_ops import list_files_at_commit, get_file_at_commit
 
@@ -323,6 +361,7 @@ def run_stage_5(ctx: dict[str, Any]) -> None:
         repo_id = "fixtures/helm_chart" if args.fixtures else (args.repo_id or fixture_path.name)
         try:
             file_list = [str(p.relative_to(fixture_path)) for p in fixture_path.rglob("*") if p.is_file()]
+            file_list = filter_deployment_files(file_list)
             chart_dirs = discover_chart_directories(fixture_path, file_list)
             all_divs: list[dict] = []
             for cd in chart_dirs:
@@ -358,6 +397,7 @@ def run_stage_5(ctx: dict[str, Any]) -> None:
 
         try:
             file_list = list_files_at_commit(repo_path, commit_sha)
+            file_list = filter_deployment_files(file_list)
             chart_dirs = discover_chart_directories(repo_path, file_list)
             file_reader = lambda p, rp=repo_path, c=commit_sha: get_file_at_commit(rp, c, p)
             for cd in chart_dirs:
@@ -395,6 +435,7 @@ def run_stage_6(ctx: dict[str, Any]) -> None:
         return
 
     from src.parsing.kustomize import parse_kustomize_overlay, discover_kustomize_structures
+    from src.parsing.filters import filter_deployment_files
     from src.divergence.extractor import extract_kustomize_divergences
     from src.utils.git_ops import list_files_at_commit
 
@@ -406,6 +447,7 @@ def run_stage_6(ctx: dict[str, Any]) -> None:
         repo_id = args.repo_id or repo_path.name
         try:
             file_list = [str(p.relative_to(repo_path)) for p in repo_path.rglob("*") if p.is_file()]
+            file_list = filter_deployment_files(file_list)
             structures = discover_kustomize_structures(file_list)
             all_divs = []
             for overlay in structures:
@@ -441,15 +483,17 @@ def run_stage_6(ctx: dict[str, Any]) -> None:
 
         try:
             file_list = list_files_at_commit(repo_path, commit_sha)
+            file_list = filter_deployment_files(file_list)
             structures = discover_kustomize_structures(file_list)
-            for overlay in structures:
-                parsed_overlay = parse_kustomize_overlay(repo_path, overlay)
-                if parsed_overlay:
-                    divs = extract_kustomize_divergences(
-                        parsed_overlay, repo_id=repo_id, commit_sha=commit_sha,
-                        commit_date=commit_date, snapshot_id=snapshot_id,
-                    )
-                    all_divs.extend(divs)
+            with _materialized_commit(repo_path, commit_sha) as snapshot_path:
+                for overlay in structures:
+                    parsed_overlay = parse_kustomize_overlay(snapshot_path, overlay)
+                    if parsed_overlay:
+                        divs = extract_kustomize_divergences(
+                            parsed_overlay, repo_id=repo_id, commit_sha=commit_sha,
+                            commit_date=commit_date, snapshot_id=snapshot_id,
+                        )
+                        all_divs.extend(divs)
         except Exception as exc:
             ctx["logger"].warning(f"Kustomize extraction failed {repo_id}@{commit_sha}: {exc}")
 
@@ -689,7 +733,10 @@ def run_stage_13(ctx: dict[str, Any]) -> None:
 
 def run_stage_14(ctx: dict[str, Any]) -> None:
     """Divergence-maintenance linkage."""
-    from src.longitudinal.linkage import link_divergences_to_maintenance
+    from src.longitudinal.linkage import (
+        count_linked_observations,
+        link_divergences_to_maintenance,
+    )
 
     output_dir = ctx["output_dir"]
     out_csv = output_dir / "linkage.csv"
@@ -723,9 +770,11 @@ def run_stage_14(ctx: dict[str, Any]) -> None:
             min_post_snapshot_days=min_post_days,
         )
         linkage_df.to_csv(out_csv, index=False)
-        ctx["linkage"] = linkage_df
-        linked = int(linkage_df["linked_event_ids"].apply(lambda v: bool(str(v).strip()) and str(v) != "nan").sum()) if "linked_event_ids" in linkage_df.columns else 0
-        _stage_ok(ctx, 14, "Linkage complete", linked_records=len(linkage_df), with_events=linked)
+        # Re-read the persisted table so the run summary cannot diverge from the CSV.
+        persisted = pd.read_csv(out_csv)
+        ctx["linkage"] = persisted
+        linked = count_linked_observations(persisted)
+        _stage_ok(ctx, 14, "Linkage complete", linked_records=len(persisted), with_events=linked)
     except Exception as exc:
         _stage_error(ctx, 14, exc)
 
@@ -994,13 +1043,21 @@ STAGE_NAMES = {
 
 
 def _parse_stage_range(stage_str: str) -> list[int]:
-    """Parse '5', '1-17', etc. into a sorted list of stage numbers."""
-    s = stage_str.strip()
-    if "-" in s:
-        parts = s.split("-", 1)
-        lo, hi = int(parts[0]), int(parts[1])
-        return list(range(lo, hi + 1))
-    return [int(s)]
+    """Parse '5', '1-17', or '4-8,12-15' into a sorted list of stage numbers."""
+    stages: set[int] = set()
+    for chunk in stage_str.split(","):
+        s = chunk.strip()
+        if not s:
+            continue
+        if "-" in s:
+            lo_str, hi_str = s.split("-", 1)
+            lo, hi = int(lo_str), int(hi_str)
+            if lo > hi:
+                raise ValueError(f"Invalid descending stage range: {s}")
+            stages.update(range(lo, hi + 1))
+        else:
+            stages.add(int(s))
+    return sorted(stages)
 
 
 # ---------------------------------------------------------------------------

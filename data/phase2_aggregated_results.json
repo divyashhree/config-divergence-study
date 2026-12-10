@@ -1,0 +1,137 @@
+{
+  "phase": "Phase 2 - Multi-Repository Data Collection",
+  "timestamp": "2026-12-09T23:40:29.705030",
+  "summary": {
+    "total_repositories_scanned": 6,
+    "successful_clones": 5,
+    "failed_clones": 1,
+    "total_divergences": 14,
+    "divergences_per_repo": {
+      "mean": 2.8,
+      "min": 2,
+      "max": 4
+    }
+  },
+  "tool_distribution": {
+    "helm": 7,
+    "kustomize": 7,
+    "helm_percentage": "50.0%",
+    "kustomize_percentage": "50.0%"
+  },
+  "environment_distribution": {
+    "production": 5,
+    "prod": 2,
+    "dev": 2,
+    "staging": 2,
+    "2": 1,
+    "from.golden": 1,
+    "inline.golden": 1
+  },
+  "category_distribution": {
+    "environment_specific": 14
+  },
+  "per_repository": {
+    "argoproj/argo-cd": {
+      "total_divergences": 4,
+      "commit_sha": "b8e254411b07d1e15c5c455bbab03ccc40993e08",
+      "url": "https://github.com/argoproj/argo-cd",
+      "stars": 24787,
+      "helm_values": 4,
+      "kustomize_overlays": 0,
+      "helm_divergences": 4,
+      "kustomize_divergences": 0,
+      "environments": [
+        "production",
+        "2"
+      ],
+      "config_paths": [
+        "applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml",
+        "reposerver\\repository\\testdata\\in-bounds-values-file-link\\values-2.yaml",
+        "util\\helm\\testdata\\dependency\\values-production.yaml",
+        "util\\helm\\testdata\\redis\\values-production.yaml"
+      ]
+    },
+    "fluxcd/flux2": {
+      "total_divergences": 2,
+      "commit_sha": "a5f89e58fdd6ee4e803ab1694c96f7e5b9983a9f",
+      "url": "https://github.com/fluxcd/flux2",
+      "stars": 8775,
+      "helm_values": 2,
+      "kustomize_overlays": 0,
+      "helm_divergences": 2,
+      "kustomize_divergences": 0,
+      "environments": [
+        "from.golden",
+        "inline.golden"
+      ],
+      "config_paths": [
+        "cmd\\flux\\testdata\\debug_helmrelease\\values-from.golden.yaml",
+        "cmd\\flux\\testdata\\debug_helmrelease\\values-inline.golden.yaml"
+      ]
+    },
+    "stefanprodan/podinfo": {
+      "total_divergences": 4,
+      "commit_sha": "1846c91c241ceee4f026ebfd90120ceff269f287",
+      "url": "https://github.com/stefanprodan/podinfo",
+      "stars": 6058,
+      "helm_values": 1,
+      "kustomize_overlays": 3,
+      "helm_divergences": 1,
+      "kustomize_divergences": 3,
+      "environments": [
+        "prod",
+        "dev",
+        "staging",
+        "production"
+      ],
+      "config_paths": [
+        "charts\\podinfo\\values-prod.yaml",
+        "overlays/dev",
+        "overlays/staging",
+        "overlays/production"
+      ]
+    },
+    "kubernetes-sigs/kustomize": {
+      "total_divergences": 2,
+      "commit_sha": "046e4a1610746b2c8223985b1190463f56c9f2f7",
+      "url": "https://github.com/kubernetes-sigs/kustomize",
+      "stars": 12229,
+      "helm_values": 0,
+      "kustomize_overlays": 2,
+      "helm_divergences": 0,
+      "kustomize_divergences": 2,
+      "environments": [
+        "staging",
+        "production"
+      ],
+      "config_paths": [
+        "overlays/staging",
+        "overlays/production"
+      ]
+    },
+    "kptdev/kpt": {
+      "total_divergences": 2,
+      "commit_sha": "be2bb9213af8de9c75f3b2fd76bd23a3d823a54c",
+      "url": "https://github.com/kptdev/kpt",
+      "stars": 1914,
+      "helm_values": 0,
+      "kustomize_overlays": 2,
+      "helm_divergences": 0,
+      "kustomize_divergences": 2,
+      "environments": [
+        "prod",
+        "dev"
+      ],
+      "config_paths": [
+        "overlays/prod",
+        "overlays/dev"
+      ]
+    }
+  },
+  "failed_repositories": [
+    {
+      "repo_id": "helm/charts",
+      "error": "Clone timeout"
+    }
+  ]
+}

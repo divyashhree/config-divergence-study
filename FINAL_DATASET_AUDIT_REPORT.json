@@ -1,0 +1,138 @@
+{
+  "audit_date": "2026-12-10T06:27:04.687102",
+  "dataset_version": "v4_multi_repo",
+  "verdict": "PASS WITH LIMITATIONS",
+  "findings": {
+    "data_integrity": {
+      "schema_validation": {
+        "pass": true,
+        "issues": []
+      },
+      "deduplication": {
+        "pass": true,
+        "issues": []
+      },
+      "provenance": {
+        "pass": true,
+        "issues": []
+      },
+      "field_completeness": {
+        "divergence_id": {
+          "complete": 24,
+          "total": 24,
+          "percentage": 100.0
+        },
+        "repo_id": {
+          "complete": 24,
+          "total": 24,
+          "percentage": 100.0
+        },
+        "config_tool": {
+          "complete": 24,
+          "total": 24,
+          "percentage": 100.0
+        },
+        "environment": {
+          "complete": 24,
+          "total": 24,
+          "percentage": 100.0
+        },
+        "config_path": {
+          "complete": 24,
+          "total": 24,
+          "percentage": 100.0
+        },
+        "head_sha": {
+          "complete": 24,
+          "total": 24,
+          "percentage": 100.0
+        },
+        "collection_timestamp": {
+          "complete": 24,
+          "total": 24,
+          "percentage": 100.0
+        }
+      }
+    },
+    "data_quality_issues": [
+      {
+        "severity": "HIGH",
+        "type": "unrecoverable_pilot_records",
+        "count": 7,
+        "description": "Pilot records have incorrect configuration paths that do not exist in repositories",
+        "details": {
+          "affected_repos": [
+            "kubernetes-sigs/kustomize",
+            "kptdev/kpt",
+            "stefanprodan/podinfo"
+          ],
+          "examples": [
+            {
+              "repo_id": "stefanprodan/podinfo",
+              "config_path": "overlays/dev",
+              "environment": "dev",
+              "error": "Path not found at 1846c91c"
+            },
+            {
+              "repo_id": "stefanprodan/podinfo",
+              "config_path": "overlays/staging",
+              "environment": "staging",
+              "error": "Path not found at 1846c91c"
+            },
+            {
+              "repo_id": "stefanprodan/podinfo",
+              "config_path": "overlays/production",
+              "environment": "production",
+              "error": "Path not found at 1846c91c"
+            }
+          ],
+          "root_cause": "Pilot data collection process failed to verify path existence"
+        },
+        "mitigation": "Excluded from dataset (documented in v4)"
+      },
+      {
+        "severity": "MEDIUM",
+        "type": "test_example_contamination",
+        "count": 14,
+        "percentage": 58.333333333333336,
+        "description": "Records sourced from test/example paths in repositories",
+        "details": {
+          "patterns_detected": [
+            "testdata",
+            "test",
+            "examples",
+            "golden",
+            "fixture"
+          ],
+          "examples": [
+            "applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml",
+            "reposerver\\repository\\testdata\\in-bounds-values-file-link\\values-2.yaml",
+            "util\\helm\\testdata\\dependency\\values-production.yaml"
+          ]
+        },
+        "mitigation": "Acceptable for research - represents how divergences manifest in test code"
+      }
+    ],
+    "exclusions": {
+      "excluded_repositories": [],
+      "excluded_records_count": 7,
+      "included_records_count": 24
+    },
+    "metrics": {
+      "v3_total": 31,
+      "v4_total": 24,
+      "recovered": 7,
+      "unrecoverable": 7,
+      "excluded_repos": 0,
+      "excluded_records": 7
+    }
+  },
+  "annotation_readiness_assessment": {
+    "ready": true,
+    "blocking_issues": [],
+    "recommendations": [
+      "Document exclusion of 7 pilot records with invalid paths in annotation guide",
+      "Annotators should understand that ~58% of records are from test/example code"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "n_points": 164,
+  "label_counts": {
+    "undetermined": 162,
+    "intentional": 2
+  },
+  "evidence_counts": {
+    "false": 162,
+    "true": 2
+  },
+  "introducing_commit": "5281c2d9a8e1a10bf5e3de3813d63b4b86d66e11",
+  "introducing_commit_url": "https://github.com/stefanprodan/podinfo/commit/5281c2d9a8e1a10bf5e3de3813d63b4b86d66e11",
+  "rule": "intentional only if the introducing commit explicitly introduces a separate production values file and that key differs at that commit; accidental only if a lifecycle resolution exists and later commit text explicitly names a mistake or sync fix; otherwise undetermined"
+}

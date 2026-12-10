@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "src/platform/plugins/shared/dashboard/test/scout/.meta/ui/parallel.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "cbb4e1f4c8d44f95a6aaeadf0d641a006ed8fea6f85b44b8c7b2fd605fa052df",
+    "content_hash_2": "21f6d16d2f35a9eedec4870e3219e02e18ec84f23f9d325f069cc6eb939b05eb",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"2e003ad1425a310e4abb3a681e2d5e254ad8e26e\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"98600d12651f127-aa69b48f5334963\",\n      \"title\": \"Ingest ES data needed for Dashboard tests\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\",\n        \"@local-serverless-search\",\n        \"@cloud-serverless-search\",\n        \"@local-serverless-observability_complete\",\n        \"@cloud-serverless-obs",
+  "content_v2_sample": "{\n  \"sha1\": \"85195eb74f4f7b023eece0211c11b8c19f7c1efd\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"98600d12651f127-aa69b48f5334963\",\n      \"title\": \"Ingest ES data needed for Dashboard tests\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\",\n        \"@local-serverless-search\",\n        \"@cloud-serverless-search\",\n        \"@local-serverless-observability_complete\",\n        \"@cloud-serverless-obs"
+}

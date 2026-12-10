@@ -1,0 +1,14 @@
+[
+  "kubeflow/pipelines",
+  "kserve/kserve",
+  "kubeflow/training-operator",
+  "kubeflow/katib",
+  "kubeflow/manifests",
+  "opendatahub-io/odh-manifests",
+  "argoproj/argo-rollouts",
+  "tektoncd/pipeline",
+  "knative/serving",
+  "kubevirt/kubevirt",
+  "crossplane/crossplane",
+  "strimzi/strimzi-kafka-operator"
+]

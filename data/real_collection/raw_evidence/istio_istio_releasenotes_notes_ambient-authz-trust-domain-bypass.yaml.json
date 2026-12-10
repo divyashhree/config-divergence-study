@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "releasenotes/notes/ambient-authz-trust-domain-bypass.yaml",
+    "commit_sha_1": "944f5052a4bd1216c68be8c25d6fc5589f5b1794",
+    "commit_sha_2": "a07a301441fcfec238915d0e8573c04f7c7d4e9f",
+    "timestamp_1": "2026-12-08 17:16:29 -0700",
+    "timestamp_2": "2026-12-02 20:11:58 +0100",
+    "content_hash_1": "9fac3e31c32502ff80887fa36af4acb4f56f5f9c63cdbc4069463c8443152f15",
+    "content_hash_2": "70d702a42ea51392098ab6485ffc18fb191236d326c36160d1cd8a66e20bc596",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: security\nissue: []\nreleaseNotes:\n  - |\n    **Fixed** an issue in ambient mode where ztunnel did not enforce the `trustDomains` and `notTrustDomains` \n    fields and the `source.trustDomain` condition of an `AuthorizationPolicy`.\nsecurityNotes:\n  - |\n    __[CVE-2026-145367](https://nvd.nist.gov/vuln/detail/CVE-2026-145367)__ / __[GHSA-2crx-44xc-8wq7](https://github.com/istio/istio/security/advisories/GHSA-2crx-44xc-8wq7)__: In ambient mode, zt",
+  "content_v2_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: security\nissue: []\nreleaseNotes:\n  - |\n    **Fixed** an issue in ambient mode where ztunnel did not enforce the `trustDomains` and `notTrustDomains` \n    fields and the `source.trustDomain` condition of an `AuthorizationPolicy`.\nsecurityNotes:\n  - |\n    __[GHSA-2crx-44xc-8wq7](https://github.com/istio/istio/security/advisories/GHSA-2crx-44xc-8wq7)__: In ambient mode, ztunnel did not enforce the `trustDomains` \n    and `notTrustDomains` fields"
+}

@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/shared/triggers_actions_ui/test/scout/rules/.meta/ui/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "291793ad31c9aa3f877792b9cf4354d2ade2c556830625a03fa4dde3a8b85ac4",
+    "content_hash_2": "67c88925923a40144093196d374dffbec8a807ce45b0492c952e466dac2da336",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"54815067ed67e2c493b552e60109996369f9c74d\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"cf053daa0eef925-e56c37aa9bfdb56\",\n      \"title\": \"Disable alerting v2\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/shared/triggers_actions_ui/test/scout/rules/ui/tests/global.setup.ts\",\n        \"line\": 13,\n        \"column\"",
+  "content_v2_sample": "{\n  \"sha1\": \"9da6d2fa31afd939f3c4d2b1960eed44d91649bb\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"cf053daa0eef925-e56c37aa9bfdb56\",\n      \"title\": \"Disable alerting v2\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/shared/triggers_actions_ui/test/scout/rules/ui/tests/global.setup.ts\",\n        \"line\": 13,\n        \"column\""
+}

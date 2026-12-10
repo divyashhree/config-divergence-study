@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "releasenotes/notes/xds-debug-malformed-resource-name.yaml",
+    "commit_sha_1": "944f5052a4bd1216c68be8c25d6fc5589f5b1794",
+    "commit_sha_2": "d7bcf1d434fc60556b8c62464b723a16663e1274",
+    "timestamp_1": "2026-12-08 17:16:29 -0700",
+    "timestamp_2": "2026-12-01 14:36:47 -0800",
+    "content_hash_1": "9a046dcab6b62ed9683d93cbd1eeb28688630b1b7380326958413c83efa5685a",
+    "content_hash_2": "a1902d778d8f1cc1c7ea87673ee47435b7fb562a63235e140fadc42443eeffcd",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: security\nreleaseNotes:\n  - |\n    **Fixed** a crash in istiod where an `istio.io/debug` XDS request with a malformed resource name caused a nil\n    pointer dereference. The request is now rejected with `InvalidArgument`.\nsecurityNotes:\n  - |\n    __[CVE-2026-145238](https://nvd.nist.gov/vuln/detail/CVE-2026-145238)__ / __[GHSA-635j-qv98-9275](https://github.com/istio/istio/security/advisories/GHSA-635j-qv98-9275)__:\n    Any workload with a mesh",
+  "content_v2_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: security\nreleaseNotes:\n  - |\n    **Fixed** a crash in istiod where an `istio.io/debug` XDS request with a malformed resource name caused a nil\n    pointer dereference. The request is now rejected with `InvalidArgument`.\nsecurityNotes:\n  - |\n    __[GHSA-635j-qv98-9275](https://github.com/istio/istio/security/advisories/GHSA-635j-qv98-9275)__:\n    Any workload with a mesh identity could crash istiod by sending an `istio.io/debug` XDS request wh"
+}

@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "releasenotes/notes/tproxy-syn-stale-conntrack.yaml",
+    "commit_sha_1": "944f5052a4bd1216c68be8c25d6fc5589f5b1794",
+    "commit_sha_2": "d7bcf1d434fc60556b8c62464b723a16663e1274",
+    "timestamp_1": "2026-12-08 17:16:29 -0700",
+    "timestamp_2": "2026-12-01 14:36:47 -0800",
+    "content_hash_1": "7242f2f17ebdd3f2130fb66932856183c462412027cd44dc3929db078159b7aa",
+    "content_hash_2": "f3cbfea6589080c8e8f424f8bc88c03ba99bd918fef9a9653b14682a119f2772",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: security\nreleaseNotes:\n  - |\n    **Fixed** an issue where a new inbound connection reusing the 4-tuple of a torn-down connection\n    could bypass the sidecar proxy by matching a stale conntrack `ESTABLISHED` entry. A SYN-only\n    rule is now evaluated ahead of the `ESTABLISHED` divert rule in both iptables and nftables modes.\n\nsecurityNotes:\n  - |\n    __[CVE-2026-145240](https://nvd.nist.gov/vuln/detail/CVE-2026-145240)__ / __[GHSA-cxwg-46mx-",
+  "content_v2_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: security\nreleaseNotes:\n  - |\n    **Fixed** an issue where a new inbound connection reusing the 4-tuple of a torn-down connection\n    could bypass the sidecar proxy by matching a stale conntrack `ESTABLISHED` entry. A SYN-only\n    rule is now evaluated ahead of the `ESTABLISHED` divert rule in both iptables and nftables modes.\n\nsecurityNotes:\n  - |\n    __[GHSA-cxwg-46mx-q8hf](https://github.com/istio/istio/security/advisories/GHSA-cxwg-46mx-q8"
+}

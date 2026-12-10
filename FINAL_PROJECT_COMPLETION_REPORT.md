@@ -1,5 +1,9 @@
 # ConfigDrift — Final Project Completion and Delivery Report
 
+> **Superseded 2026-12-09.** Current verified state and remaining work are in
+> `AUDIT_STATUS_20261209.md`. The study is not empirically complete: human labels,
+> at least 8 repository clusters, and confirmatory inference are still missing.
+
 **Date of Delivery:** November 26, 2026 (Audited & Reconciled Version)  
 **Artifact Repository:** `/Users/keerthiv.c/Desktop/config-divergence-study`  
 **Execution Context:** Unified 17-Stage Pipeline + In-Depth Empirical Execution  

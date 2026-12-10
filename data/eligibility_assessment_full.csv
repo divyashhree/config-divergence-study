@@ -1,0 +1,28 @@
+repo_id,url,stars,decision,reasons
+helm/helm,https://github.com/helm/helm,30822,ELIGIBLE,
+goharbor/harbor,https://github.com/goharbor/harbor,30147,ELIGIBLE,
+argoproj/argo-cd,https://github.com/argoproj/argo-cd,24787,ELIGIBLE,
+verdaccio/verdaccio,https://github.com/verdaccio/verdaccio,18042,ELIGIBLE,
+helm/charts,https://github.com/helm/charts,15392,ELIGIBLE,
+loft-sh/vcluster,https://github.com/loft-sh/vcluster,11436,ELIGIBLE,
+bitnami/charts,https://github.com/bitnami/charts,10443,ELIGIBLE,
+khuedoan/homelab,https://github.com/khuedoan/homelab,9767,ELIGIBLE,
+fluxcd/flux2,https://github.com/fluxcd/flux2,8775,ELIGIBLE,
+mikel-brostrom/boxmot,https://github.com/mikel-brostrom/boxmot,8340,ELIGIBLE,
+kubevela/kubevela,https://github.com/kubevela/kubevela,7935,ELIGIBLE,
+prometheus-community/helm-charts,https://github.com/prometheus-community/helm-charts,6243,ELIGIBLE,
+stefanprodan/podinfo,https://github.com/stefanprodan/podinfo,6058,ELIGIBLE,
+komodorio/helm-dashboard,https://github.com/komodorio/helm-dashboard,5871,ELIGIBLE,
+kubernetes-sigs/kustomize,https://github.com/kubernetes-sigs/kustomize,12229,ELIGIBLE,
+helmfile/helmfile,https://github.com/helmfile/helmfile,5242,ELIGIBLE,
+philippemerle/KubeDiagrams,https://github.com/philippemerle/KubeDiagrams,2739,ELIGIBLE,
+kubeshop/monokle,https://github.com/kubeshop/monokle,2139,ELIGIBLE,
+zarf-dev/zarf,https://github.com/zarf-dev/zarf,2122,ELIGIBLE,
+kptdev/kpt,https://github.com/kptdev/kpt,1914,ELIGIBLE,
+arttor/helmify,https://github.com/arttor/helmify,1743,ELIGIBLE,
+jeremykross/konstellate,https://github.com/jeremykross/konstellate,1455,ELIGIBLE,
+learning-cloud-native-go/myapp,https://github.com/learning-cloud-native-go/myapp,1104,ELIGIBLE,
+prom3theu5/aspirational-manifests,https://github.com/prom3theu5/aspirational-manifests,911,ELIGIBLE,
+guangzhengli/k8s-tutorials,https://github.com/guangzhengli/k8s-tutorials,N/A,INELIGIBLE,tutorial_pattern_in_description
+GoogleCloudPlatform/microservices-demo,https://github.com/GoogleCloudPlatform/microservices-demo,N/A,INELIGIBLE,tutorial_pattern_in_name; tutorial_pattern_in_description
+fluxcd/flux2-kustomize-helm-example,https://github.com/fluxcd/flux2-kustomize-helm-example,N/A,INELIGIBLE,tutorial_pattern_in_name; tutorial_pattern_in_description

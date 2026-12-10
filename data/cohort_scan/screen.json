@@ -1,0 +1,245 @@
+[
+  {
+    "repo_id": "stefanprodan/podinfo",
+    "scanned_at": "2026-12-10T05:23:42.279962+00:00",
+    "status": "scanned",
+    "head_sha": "1846c91c241ceee4f026ebfd90120ceff269f287",
+    "default_branch": "master",
+    "deployment_file_count": 495,
+    "excluded_file_count": 22,
+    "helm_charts": [
+      {
+        "chart": "charts/podinfo",
+        "environments": [
+          "production"
+        ]
+      }
+    ],
+    "kustomize_roots": [
+      {
+        "root": "deploy",
+        "environments": [
+          "development",
+          "production",
+          "staging"
+        ]
+      }
+    ],
+    "environments": [
+      "development",
+      "production",
+      "staging"
+    ],
+    "multi_environment": true,
+    "error": null
+  },
+  {
+    "repo_id": "khuedoan/homelab",
+    "scanned_at": "2026-12-10T05:23:46.285258+00:00",
+    "status": "scanned",
+    "head_sha": "7f4f7797d5817cfbafca1569b76fc799569574a9",
+    "default_branch": "master",
+    "deployment_file_count": 143,
+    "excluded_file_count": 40,
+    "helm_charts": [],
+    "kustomize_roots": [],
+    "environments": [],
+    "multi_environment": false,
+    "error": null
+  },
+  {
+    "repo_id": "verdaccio/verdaccio",
+    "scanned_at": "2026-12-10T05:23:48.875442+00:00",
+    "status": "scanned",
+    "head_sha": "700cafd2612c1e5031f56dc3069b35f336a57dc4",
+    "default_branch": "master",
+    "deployment_file_count": 1976,
+    "excluded_file_count": 89,
+    "helm_charts": [],
+    "kustomize_roots": [],
+    "environments": [],
+    "multi_environment": false,
+    "error": null
+  },
+  {
+    "repo_id": "mikel-brostrom/boxmot",
+    "scanned_at": "2026-12-10T05:23:58.247424+00:00",
+    "status": "scanned",
+    "head_sha": "8351f5c74d5dda49cd1b322664f5cd42230cdb6a",
+    "default_branch": "master",
+    "deployment_file_count": 1462,
+    "excluded_file_count": 124,
+    "helm_charts": [],
+    "kustomize_roots": [],
+    "environments": [],
+    "multi_environment": false,
+    "error": null
+  },
+  {
+    "repo_id": "goharbor/harbor",
+    "scanned_at": "2026-12-10T05:24:14.700050+00:00",
+    "status": "scanned",
+    "head_sha": "09e7a9e4eecfe593890e86c5eac80b3e26b951e6",
+    "default_branch": "main",
+    "deployment_file_count": 3165,
+    "excluded_file_count": 153,
+    "helm_charts": [],
+    "kustomize_roots": [],
+    "environments": [],
+    "multi_environment": false,
+    "error": null
+  },
+  {
+    "repo_id": "kubevela/kubevela",
+    "scanned_at": "2026-12-10T05:24:27.330535+00:00",
+    "status": "scanned",
+    "head_sha": "6e09ae3f10fd07780cfd7d7edd80459b2068e559",
+    "default_branch": "master",
+    "deployment_file_count": 2947,
+    "excluded_file_count": 1975,
+    "helm_charts": [],
+    "kustomize_roots": [],
+    "environments": [],
+    "multi_environment": false,
+    "error": null
+  },
+  {
+    "repo_id": "learning-cloud-native-go/myapp",
+    "scanned_at": "2026-12-10T05:24:48.699326+00:00",
+    "status": "scanned",
+    "head_sha": "e47bceb2a53e121acebb656fd050ba1790c3fe9c",
+    "default_branch": "main",
+    "deployment_file_count": 106,
+    "excluded_file_count": 3,
+    "helm_charts": [],
+    "kustomize_roots": [
+      {
+        "root": "k8s/services",
+        "environments": [
+          "development",
+          "production",
+          "staging"
+        ]
+      }
+    ],
+    "environments": [
+      "development",
+      "production",
+      "staging"
+    ],
+    "multi_environment": true,
+    "error": null
+  },
+  {
+    "repo_id": "argoproj/argo-cd",
+    "scanned_at": "2026-12-10T05:24:52.020540+00:00",
+    "status": "scanned",
+    "head_sha": "2e701b26532bc4b0c8ce1fb133eab543f8bfcb19",
+    "default_branch": "master",
+    "deployment_file_count": 3167,
+    "excluded_file_count": 3242,
+    "helm_charts": [],
+    "kustomize_roots": [],
+    "environments": [],
+    "multi_environment": false,
+    "error": null
+  },
+  {
+    "repo_id": "fluxcd/flux2",
+    "scanned_at": "2026-12-10T05:25:23.033228+00:00",
+    "status": "scanned",
+    "head_sha": "a5f89e58fdd6ee4e803ab1694c96f7e5b9983a9f",
+    "default_branch": "main",
+    "deployment_file_count": 485,
+    "excluded_file_count": 356,
+    "helm_charts": [],
+    "kustomize_roots": [],
+    "environments": [],
+    "multi_environment": false,
+    "error": null
+  },
+  {
+    "repo_id": "kubernetes-sigs/kustomize",
+    "scanned_at": "2026-12-10T05:25:27.745273+00:00",
+    "status": "scanned",
+    "head_sha": "046e4a1610746b2c8223985b1190463f56c9f2f7",
+    "default_branch": "master",
+    "deployment_file_count": 1049,
+    "excluded_file_count": 474,
+    "helm_charts": [],
+    "kustomize_roots": [],
+    "environments": [],
+    "multi_environment": false,
+    "error": null
+  },
+  {
+    "repo_id": "TwiN/gatus",
+    "scanned_at": "2026-12-10T05:27:12.165971+00:00",
+    "status": "scanned",
+    "head_sha": "b701b88ba6736584d78221e7e851daf1a1db78b0",
+    "default_branch": "master",
+    "deployment_file_count": 337,
+    "excluded_file_count": 38,
+    "helm_charts": [],
+    "kustomize_roots": [],
+    "environments": [],
+    "multi_environment": false,
+    "error": null
+  },
+  {
+    "repo_id": "julep-ai/julep",
+    "scanned_at": "2026-12-10T05:27:16.417907+00:00",
+    "status": "scanned",
+    "head_sha": "fc74d079a18c8124b2627ca4717f5a9c269267db",
+    "default_branch": "main",
+    "deployment_file_count": 529,
+    "excluded_file_count": 170,
+    "helm_charts": [],
+    "kustomize_roots": [],
+    "environments": [],
+    "multi_environment": false,
+    "error": null
+  },
+  {
+    "repo_id": "iflytek/skillhub",
+    "scanned_at": "2026-12-10T05:27:32.223487+00:00",
+    "status": "scanned",
+    "head_sha": "05f3e2ae9ab9d064cab63f07e690c19ffd3150b2",
+    "default_branch": "main",
+    "deployment_file_count": 4750,
+    "excluded_file_count": 288,
+    "helm_charts": [],
+    "kustomize_roots": [],
+    "environments": [],
+    "multi_environment": false,
+    "error": null
+  },
+  {
+    "repo_id": "kptdev/kpt",
+    "scanned_at": "2026-12-10T05:28:07.485165+00:00",
+    "status": "scanned",
+    "head_sha": "be2bb9213af8de9c75f3b2fd76bd23a3d823a54c",
+    "default_branch": "main",
+    "deployment_file_count": 360,
+    "excluded_file_count": 1760,
+    "helm_charts": [],
+    "kustomize_roots": [],
+    "environments": [],
+    "multi_environment": false,
+    "error": null
+  },
+  {
+    "repo_id": "ever-co/gauzy",
+    "scanned_at": "2026-12-10T05:28:30.408910+00:00",
+    "status": "error",
+    "head_sha": null,
+    "default_branch": null,
+    "deployment_file_count": 0,
+    "excluded_file_count": 0,
+    "helm_charts": [],
+    "kustomize_roots": [],
+    "environments": [],
+    "multi_environment": false,
+    "error": "Cloning into 'C:\\Users\\ZSHREE\\AppData\\Local\\Temp\\configdrift-scan-b6zs8zyb\\gauzy'...\nUpdating files:   2% (615/22443)\nUpdating files:   3% (674/22443)\nUpdating files:   4% (898/22443)\nUpdating files:   5% (1123/22443)\nUpdating files:   5% (1206/22443)\nUpdating files:   6% (1347/22443)\nUpdating files"
+  }
+]

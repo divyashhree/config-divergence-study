@@ -70,12 +70,12 @@
       "status": "ok",
       "message": "Linkage complete",
       "linked_records": 3762,
-      "with_events": 0
+      "with_events": 757
     },
     "15": {
       "status": "ok",
       "message": "Analysis dataset built",
-      "rows": 23
+      "rows": 21
     },
     "16": {
       "status": "ok",
@@ -88,5 +88,22 @@
     "n_divergences": 3762,
     "n_maintenance_events": 44,
     "n_case_studies": 1
+  },
+  "reconciliation": {
+    "reconciled_at": "2026-12-09T17:12:47.495688+00:00",
+    "artifacts": {
+      "linkage.csv": "count_linked_observations",
+      "analysis_dataset.csv": "row count"
+    },
+    "changes": {
+      "stage 14.with_events": {
+        "old": 0,
+        "new": 757
+      },
+      "stage 15.rows": {
+        "old": 23,
+        "new": 21
+      }
+    }
   }
 }

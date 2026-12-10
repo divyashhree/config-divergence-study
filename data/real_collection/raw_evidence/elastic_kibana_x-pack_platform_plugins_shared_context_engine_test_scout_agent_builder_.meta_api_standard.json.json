@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/shared/context_engine/test/scout_agent_builder/.meta/api/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "b86d9f55281a9873eea5732b196264eae156a1c8ab4b786f53db150e76170541",
+    "content_hash_2": "51caf62ac8c9d9175c32b2c06fd2b36899fa86caad64ddd2d9d88fe4da35719f",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"60a1105c2dbaa0c634431db956e28cd15c4ae0cb\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"720459cc95e188a-f508587ab0a0732\",\n      \"title\": \"context engine AI index describe API describes the fields of a single index\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/shared/context_engine/test/scout_agent_builder/api/",
+  "content_v2_sample": "{\n  \"sha1\": \"268068f9a3b62ac044a1ddc61cd79d9f0d95030c\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"720459cc95e188a-f508587ab0a0732\",\n      \"title\": \"context engine AI index describe API describes the fields of a single index\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/shared/context_engine/test/scout_agent_builder/api/"
+}

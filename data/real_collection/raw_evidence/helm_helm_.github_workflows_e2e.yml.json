@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "helm/helm",
+    "repo_path": ".repo_cache\\helm\\helm",
+    "file_path": ".github/workflows/e2e.yml",
+    "commit_sha_1": "56199eb9f7b02729058e020d5d7c049322a1992b",
+    "commit_sha_2": "86612766c6fb617eabd73167832bd46c91390b04",
+    "timestamp_1": "2026-11-20 14:41:48 -0700",
+    "timestamp_2": "2026-10-25 18:19:58 -0600",
+    "content_hash_1": "08cc9aa530f2b0998bc8db63e2fed092dac47b668a5f9eebc055faf7ad44f718",
+    "content_hash_2": "dee555fad35b02834a3eb0cac1ab31a74792593a4416c4038a27f2024cfaf1f6",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "name: e2e\n\n# Limited to main: the e2e package imports helm.sh/helm/v4, so it does not\n# build on the v3 branches.\non:\n  push:\n    branches:\n      - \"main\"\n  pull_request:\n    branches:\n      - \"main\"\n  workflow_dispatch:\n\npermissions:\n  contents: read\n\nenv:\n  KIND_VERSION: v0.33.0\n  REGISTRY_IMAGE: registry:3.1.2\n  HTPASSWD_IMAGE: httpd:2.4.69-alpine\n\njobs:\n  # Runs the OCI end-to-end suite against a local, authenticated registry and a\n  # kind cluster. Needs no secrets, so it runs on pull reque",
+  "content_v2_sample": "name: e2e\n\n# Limited to main: the e2e package imports helm.sh/helm/v4, so it does not\n# build on the v3 branches.\non:\n  push:\n    branches:\n      - \"main\"\n  pull_request:\n    branches:\n      - \"main\"\n  workflow_dispatch:\n\npermissions:\n  contents: read\n\nenv:\n  KIND_VERSION: v0.33.0\n  REGISTRY_IMAGE: registry:3.1.2\n  HTPASSWD_IMAGE: httpd:2.4.69-alpine\n\njobs:\n  # Runs the OCI end-to-end suite against a local, authenticated registry and a\n  # kind cluster. Needs no secrets, so it runs on pull reque"
+}

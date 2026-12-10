@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "src/platform/plugins/shared/discover/test/scout/core/.meta/ui/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "2dc27cd34388aaa1aa822e91efd06ae4aee335a373914eedab68d0949a6c16f6",
+    "content_hash_2": "b6c9d80167d1ac19393562c4db18b12d1db8fad642b506f3d221357d766dfd86",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"3f9db89989136ebf2c74b2954a47aa8c7ac81259\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"aa03bbd173bd12e-9a17f71a4f5ef91\",\n      \"title\": \"Discover App - Performance Metrics & Bundle Analysis collects and validates JS Bundles loaded on page\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\",\n        \"@local-serverless-search\",\n        \"@cloud-serverless-search\",\n        \"@local-server",
+  "content_v2_sample": "{\n  \"sha1\": \"55ab8a429a7ad7bb70bbd0048c271991c079079e\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"aa03bbd173bd12e-9a17f71a4f5ef91\",\n      \"title\": \"Discover App - Performance Metrics & Bundle Analysis collects and validates JS Bundles loaded on page\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\",\n        \"@local-serverless-search\",\n        \"@cloud-serverless-search\",\n        \"@local-server"
+}

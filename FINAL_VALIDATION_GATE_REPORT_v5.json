@@ -1,0 +1,141 @@
+{
+  "gate_timestamp": "2026-12-10T06:40:52.935515",
+  "dataset_version": "v5",
+  "sections": {
+    "record_verification": {
+      "total_records": 20,
+      "verified": 20,
+      "invalid": 0,
+      "verification_rate": 100.0
+    },
+    "repository_eligibility": {
+      "total_repositories": 5,
+      "audited": 5,
+      "eligible": 2,
+      "ineligible": 3
+    },
+    "dataset_integrity": {
+      "schema": {
+        "total_records": 20,
+        "field_completeness": {
+          "divergence_id": {
+            "complete": 20,
+            "total": 20,
+            "percentage": 100.0
+          },
+          "repo_id": {
+            "complete": 20,
+            "total": 20,
+            "percentage": 100.0
+          },
+          "config_tool": {
+            "complete": 20,
+            "total": 20,
+            "percentage": 100.0
+          },
+          "environment": {
+            "complete": 20,
+            "total": 20,
+            "percentage": 100.0
+          },
+          "config_path": {
+            "complete": 20,
+            "total": 20,
+            "percentage": 100.0
+          },
+          "category": {
+            "complete": 20,
+            "total": 20,
+            "percentage": 100.0
+          },
+          "source": {
+            "complete": 20,
+            "total": 20,
+            "percentage": 100.0
+          },
+          "head_sha": {
+            "complete": 20,
+            "total": 20,
+            "percentage": 100.0
+          },
+          "collection_timestamp": {
+            "complete": 20,
+            "total": 20,
+            "percentage": 100.0
+          }
+        },
+        "issues": []
+      },
+      "duplicates": {
+        "exact_duplicates": [],
+        "semantic_duplicate_pairs": [],
+        "duplicate_free": true
+      },
+      "identifiers": {
+        "total_records": 20,
+        "identifier_issues": [],
+        "consistent": true
+      }
+    },
+    "research_validity": {
+      "unit_of_analysis": "configuration divergence",
+      "total_records": 20,
+      "repositories": 5,
+      "repo_distribution": {
+        "argoproj/argo-cd": 4,
+        "fluxcd/flux2": 4,
+        "stefanprodan/podinfo": 5,
+        "helm/charts": 5,
+        "kubernetes-sigs/kustomize": 2
+      },
+      "tools": {
+        "helm": 15,
+        "kustomize": 5
+      },
+      "environments": {
+        "production": 5,
+        "2": 1,
+        "from.golden": 1,
+        "inline.golden": 1,
+        "prod": 1,
+        "stable\\external-dns\\production": 1,
+        "stable\\magento\\production": 1,
+        "stable\\mariadb\\production": 1,
+        "stable\\mongodb\\production": 1,
+        "stable\\nats\\production": 1,
+        "cmd\\flux\\testdata\\debug_helmrelease\\from.golden": 1,
+        "cmd\\flux\\testdata\\debug_helmrelease\\inline.golden": 1,
+        "charts\\podinfo\\prod": 1,
+        "dev": 1,
+        "staging": 2
+      },
+      "test_contamination_percentage": 50.0,
+      "test_records": 10,
+      "repository_concentration_max": 25.0,
+      "independence_issues": [],
+      "assessment": {
+        "sufficient_sample_size": true,
+        "adequate_repo_diversity": true,
+        "acceptable_test_contamination": true,
+        "clear_unit_of_analysis": true,
+        "research_ready": true
+      }
+    },
+    "test_execution": {
+      "status": "passed",
+      "passed": 199,
+      "failed": 0,
+      "skipped": 1,
+      "total": 200,
+      "returncode": 0
+    }
+  },
+  "final_verdict": {
+    "verdict": "PASS WITH LIMITATIONS",
+    "blocking_issues": [],
+    "warnings": [
+      "Ineligible repositories included: ['argoproj/argo-cd', 'fluxcd/flux2', 'helm/charts']"
+    ],
+    "annotation_ready": true
+  }
+}

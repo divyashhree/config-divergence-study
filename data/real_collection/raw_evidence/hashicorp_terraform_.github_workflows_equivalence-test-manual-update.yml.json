@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "hashicorp/terraform",
+    "repo_path": ".repo_cache\\hashicorp\\terraform",
+    "file_path": ".github/workflows/equivalence-test-manual-update.yml",
+    "commit_sha_1": "443ebd734f18bd3a2344e66ed6cadc5de184c6a4",
+    "commit_sha_2": "c887658e0c55939e0ca76bd9035944f1e47bf239",
+    "timestamp_1": "2026-12-01 08:30:45 +0000",
+    "timestamp_2": "2026-11-09 11:14:16 +0000",
+    "content_hash_1": "e857a9326b9258f0776ebd9e5dc10680e941fea4740916102ec4790b4973c02c",
+    "content_hash_2": "2d48eb04e189c876888e9b2d97c68021a9874e0ac6d134e6945d241e385ed382",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "name: equivalence-tests-manual\n\non:\n  workflow_dispatch:\n    inputs:\n      target-branch:\n        type: string\n        description: \"Which branch should be updated?\"\n        required: true\n      new-branch:\n        type: string\n        description: \"Name of new branch to be created for the review.\"\n        required: true\n      equivalence-test-version:\n        type: string\n        description: 'Equivalence testing framework version to use (no v prefix, eg. 0.5.0).'\n        default: \"0.5.0\"\n     ",
+  "content_v2_sample": "name: equivalence-tests-manual\n\non:\n  workflow_dispatch:\n    inputs:\n      target-branch:\n        type: string\n        description: \"Which branch should be updated?\"\n        required: true\n      new-branch:\n        type: string\n        description: \"Name of new branch to be created for the review.\"\n        required: true\n      equivalence-test-version:\n        type: string\n        description: 'Equivalence testing framework version to use (no v prefix, eg. 0.5.0).'\n        default: \"0.5.0\"\n     "
+}

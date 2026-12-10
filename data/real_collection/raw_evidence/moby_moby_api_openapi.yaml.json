@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "moby/moby",
+    "repo_path": ".repo_cache\\moby\\moby",
+    "file_path": "api/openapi.yaml",
+    "commit_sha_1": "261d2c220ac499b62fbdd0060872027e0c121350",
+    "commit_sha_2": "a105a86ecfe1c97422cd7bf07f5da7b409d9d590",
+    "timestamp_1": "2026-12-08 12:45:34 +0100",
+    "timestamp_2": "2026-12-03 04:44:13 +0000",
+    "content_hash_1": "d9ee19265ae5c7090d9565c81611425095a2dd8d1fbb614170d27af5299d3b79",
+    "content_hash_2": "2fafd607a5a97443a497a3fcdca1402cef70f7359cd8552bc46d8da7ce7ec6b7",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 3 commits; versions differ"
+  },
+  "content_v1_sample": "# An OpenAPI 3.2.0 definition of the Engine API.\n#\n# This is used for generating API documentation and the types used by the\n# client/server. See api/README.md for more information.\n#\n# Some style notes:\n# - This file is used by ReDoc, which allows GitHub Flavored Markdown in\n#   descriptions.\n# - There is no maximum line length, for ease of editing and pretty diffs.\n# - operationIds are in the format \"NounVerb\", with a singular noun.\n\nopenapi: \"3.2.0\"\njsonSchemaDialect: \"https://spec.openapis.o",
+  "content_v2_sample": "# An OpenAPI 3.2.0 definition of the Engine API.\n#\n# This is used for generating API documentation and the types used by the\n# client/server. See api/README.md for more information.\n#\n# Some style notes:\n# - This file is used by ReDoc, which allows GitHub Flavored Markdown in\n#   descriptions.\n# - There is no maximum line length, for ease of editing and pretty diffs.\n# - operationIds are in the format \"NounVerb\", with a singular noun.\n\nopenapi: \"3.2.0\"\njsonSchemaDialect: \"https://spec.openapis.o"
+}

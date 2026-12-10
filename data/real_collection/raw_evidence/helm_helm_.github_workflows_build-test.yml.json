@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "helm/helm",
+    "repo_path": ".repo_cache\\helm\\helm",
+    "file_path": ".github/workflows/build-test.yml",
+    "commit_sha_1": "56199eb9f7b02729058e020d5d7c049322a1992b",
+    "commit_sha_2": "86612766c6fb617eabd73167832bd46c91390b04",
+    "timestamp_1": "2026-11-20 14:41:48 -0700",
+    "timestamp_2": "2026-10-25 18:19:58 -0600",
+    "content_hash_1": "1ad108f10c282567d0996e4f5b6a304273b3bff7115472491f23c2a3186b8c50",
+    "content_hash_2": "b6923855735f3f4153e42cea8d2a2fa4005b48ab9af2783fb633194801455d88",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "name: build-test\non:\n  push:\n    branches:\n      - \"main\"\n      - \"dev-v3\"\n      - \"release-**\"\n  pull_request:\n    branches:\n      - \"main\"\n      - \"dev-v3\"\n\npermissions:\n  contents: read\n\njobs:\n  build:\n    runs-on: ubuntu-latest\n    steps:\n      - name: Checkout source code\n        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # pin@v7.0.1\n      - name: Add variables to environment file\n        run: cat \".github/env\" >> \"$GITHUB_ENV\"\n      - name: Setup Go\n        uses: acti",
+  "content_v2_sample": "name: build-test\non:\n  push:\n    branches:\n      - \"main\"\n      - \"dev-v3\"\n      - \"release-**\"\n  pull_request:\n    branches:\n      - \"main\"\n      - \"dev-v3\"\n\npermissions:\n  contents: read\n\njobs:\n  build:\n    runs-on: ubuntu-latest\n    steps:\n      - name: Checkout source code\n        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # pin@v7.0.1\n      - name: Add variables to environment file\n        run: cat \".github/env\" >> \"$GITHUB_ENV\"\n      - name: Setup Go\n        uses: acti"
+}

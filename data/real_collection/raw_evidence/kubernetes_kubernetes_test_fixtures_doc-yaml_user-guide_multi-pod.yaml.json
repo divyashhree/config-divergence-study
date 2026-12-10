@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "kubernetes/kubernetes",
+    "repo_path": ".repo_cache\\kubernetes\\kubernetes",
+    "file_path": "test/fixtures/doc-yaml/user-guide/multi-pod.yaml",
+    "commit_sha_1": "130b1951a44c2455682d25b8c1ae6c0b345dbc40",
+    "commit_sha_2": "e33f7a63a72e13c305cf53e54b474c74d51e8794",
+    "timestamp_1": "2026-12-06 07:05:11 -0500",
+    "timestamp_2": "2026-11-25 12:01:15 -0500",
+    "content_hash_1": "69779dd71f630deb3b7cefeee6c5ac9add8d4466346579549a1d68d2ffe1c715",
+    "content_hash_2": "237508447767ed2a18a0d9c46dfc60dab23a1a17518d017ca4f931ce73b3eb17",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "---\napiVersion: v1\nkind: Pod\nmetadata:\n  labels:\n    name: redis\n    redis-sentinel: \"true\"\n    role: master\n  name: redis-master\nspec:\n  containers:\n    - name: master\n      image: registry.k8s.io/e2e-test-images/redis:5.0.5-alpine\n      env:\n        - name: MASTER\n          value: \"true\"\n      ports:\n        - containerPort: 6379\n      resources:\n        limits:\n          cpu: \"0.5\"\n      volumeMounts:\n        - mountPath: /redis-master-data\n          name: data\n    - name: sentinel\n      imag",
+  "content_v2_sample": "---\napiVersion: v1\nkind: Pod\nmetadata:\n  labels:\n    name: redis\n    redis-sentinel: \"true\"\n    role: master\n  name: redis-master\nspec:\n  containers:\n    - name: master\n      image: registry.k8s.io/e2e-test-images/redis:5.0.5-alpine\n      env:\n        - name: MASTER\n          value: \"true\"\n      ports:\n        - containerPort: 6379\n      resources:\n        limits:\n          cpu: \"0.5\"\n      volumeMounts:\n        - mountPath: /redis-master-data\n          name: data\n    - name: sentinel\n      imag"
+}

@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "tests/integration/iop-ambient-test-defaults.yaml",
+    "commit_sha_1": "b73e686b37862672841656be530c6c101913ecab",
+    "commit_sha_2": "d7bcf1d434fc60556b8c62464b723a16663e1274",
+    "timestamp_1": "2026-12-08 14:42:29 -0500",
+    "timestamp_2": "2026-12-01 14:36:47 -0800",
+    "content_hash_1": "1bfb6819698239e09548960eab31741adf171974827f07a58d76d01d42f5aeed",
+    "content_hash_2": "e00ac45751c4aa60ee4e115661658edbc29eafc151b3902b5ebe31e0cee24c40",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "# This file provides some defaults for integration testing.\napiVersion: install.istio.io/v1alpha1\nkind: IstioOperator\nmetadata:\n  name: install\nspec:\n  profile: ambient\n  components:\n    ingressGateways:\n      - name: istio-ingressgateway\n        enabled: true\n        k8s:\n          service:\n            ports:\n              ## Default ports\n              - port: 15021\n                targetPort: 15021\n                name: status-port\n              - port: 80\n                targetPort: 8080\n   ",
+  "content_v2_sample": "# This file provides some defaults for integration testing.\napiVersion: install.istio.io/v1alpha1\nkind: IstioOperator\nmetadata:\n  name: install\nspec:\n  profile: ambient\n  components:\n    ingressGateways:\n      - name: istio-ingressgateway\n        enabled: true\n        k8s:\n          service:\n            ports:\n              ## Default ports\n              - port: 15021\n                targetPort: 15021\n                name: status-port\n              - port: 80\n                targetPort: 8080\n   "
+}

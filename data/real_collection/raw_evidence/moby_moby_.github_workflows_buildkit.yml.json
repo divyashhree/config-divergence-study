@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "moby/moby",
+    "repo_path": ".repo_cache\\moby\\moby",
+    "file_path": ".github/workflows/buildkit.yml",
+    "commit_sha_1": "8dc285336b3aa334d150c35da80bdb02d32f9924",
+    "commit_sha_2": "ef36816d86078345fd1ad6585d2206ce3dd90d37",
+    "timestamp_1": "2026-12-08 19:32:12 +0100",
+    "timestamp_2": "2026-12-07 15:59:33 +0000",
+    "content_hash_1": "7ce560e84b38aabfc786ee72b145b93d6d07e3ae37ce07cb37ca723b76b48f71",
+    "content_hash_2": "8bb8512c2d142b8791e68f2e96249f66e55523ce1180e9fd28ede8c3cf42df86",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "name: buildkit\n\nconcurrency:\n  group: ${{ github.workflow }}-${{ github.ref }}\n  # Cancel stale PR runs without interrupting push, tag, scheduled, or\n  # manually dispatched validation.\n  cancel-in-progress: ${{ github.event_name == 'pull_request' }}\n\npermissions:\n  contents: read\n\non:\n  workflow_dispatch:\n  push:\n    branches:\n      - 'master'\n      - '[0-9]+.[0-9]+'\n      - '[0-9]+.x'\n  pull_request:\n\nenv:\n  GO_VERSION: \"1.27.5\"\n  DESTDIR: ./build\n  SETUP_BUILDX_VERSION: edge\n  SETUP_BUILDKIT_",
+  "content_v2_sample": "name: buildkit\n\nconcurrency:\n  group: ${{ github.workflow }}-${{ github.ref }}\n  # Cancel stale PR runs without interrupting push, tag, scheduled, or\n  # manually dispatched validation.\n  cancel-in-progress: ${{ github.event_name == 'pull_request' }}\n\npermissions:\n  contents: read\n\non:\n  workflow_dispatch:\n  push:\n    branches:\n      - 'master'\n      - '[0-9]+.[0-9]+'\n      - '[0-9]+.x'\n  pull_request:\n\nenv:\n  GO_VERSION: \"1.27.4\"\n  DESTDIR: ./build\n  SETUP_BUILDX_VERSION: edge\n  SETUP_BUILDKIT_"
+}

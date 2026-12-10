@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "kubernetes/kubernetes",
+    "repo_path": ".repo_cache\\kubernetes\\kubernetes",
+    "file_path": "test/e2e/testing-manifests/serviceloadbalancer/netexecrc.yaml",
+    "commit_sha_1": "130b1951a44c2455682d25b8c1ae6c0b345dbc40",
+    "commit_sha_2": "e33f7a63a72e13c305cf53e54b474c74d51e8794",
+    "timestamp_1": "2026-12-06 07:05:11 -0500",
+    "timestamp_2": "2026-11-25 12:01:15 -0500",
+    "content_hash_1": "5d321e7a5bcf945af6e978fed03fe9b82dcb39fce23185e148b2ecef71848d9e",
+    "content_hash_2": "017e5f6c44a95fe532a21e37f32c80af0d0e057c23b6c7ba22b0c719e4dd0560",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: v1\nkind: ReplicationController\nmetadata:\n  name: netexec\nspec:\n  # Assumes you have 3 nodes in your cluster.\n  replicas: 3\n  template:\n    metadata:\n      labels:\n        app: netexec\n    spec:\n      containers:\n      - name: netexec\n        image: registry.k8s.io/e2e-test-images/agnhost:2.68.0\n        command: [\"/agnhost\", \"netexec\"]\n        ports:\n        - containerPort: 8080\n          # This is to force these pods to land on different hosts.\n          # TODO: use the downward api",
+  "content_v2_sample": "apiVersion: v1\nkind: ReplicationController\nmetadata:\n  name: netexec\nspec:\n  # Assumes you have 3 nodes in your cluster.\n  replicas: 3\n  template:\n    metadata:\n      labels:\n        app: netexec\n    spec:\n      containers:\n      - name: netexec\n        image: registry.k8s.io/e2e-test-images/agnhost:2.67.0\n        command: [\"/agnhost\", \"netexec\"]\n        ports:\n        - containerPort: 8080\n          # This is to force these pods to land on different hosts.\n          # TODO: use the downward api"
+}

@@ -1,0 +1,492 @@
+{
+  "timestamp": "2026-12-10T06:24:45.141167",
+  "records_recovered": [
+    {
+      "repo_id": "argoproj/argo-cd",
+      "config_path": "applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml",
+      "environment": "production",
+      "head_sha": "a2e21e537948b5091480bce4f76f88b554b00856",
+      "collection_timestamp": "2026-12-10T08:13:31+02:00",
+      "verified": true
+    },
+    {
+      "repo_id": "argoproj/argo-cd",
+      "config_path": "reposerver\\repository\\testdata\\in-bounds-values-file-link\\values-2.yaml",
+      "environment": "2",
+      "head_sha": "a2e21e537948b5091480bce4f76f88b554b00856",
+      "collection_timestamp": "2026-12-10T08:13:31+02:00",
+      "verified": true
+    },
+    {
+      "repo_id": "argoproj/argo-cd",
+      "config_path": "util\\helm\\testdata\\dependency\\values-production.yaml",
+      "environment": "production",
+      "head_sha": "a2e21e537948b5091480bce4f76f88b554b00856",
+      "collection_timestamp": "2026-12-10T08:13:31+02:00",
+      "verified": true
+    },
+    {
+      "repo_id": "argoproj/argo-cd",
+      "config_path": "util\\helm\\testdata\\redis\\values-production.yaml",
+      "environment": "production",
+      "head_sha": "a2e21e537948b5091480bce4f76f88b554b00856",
+      "collection_timestamp": "2026-12-10T08:13:31+02:00",
+      "verified": true
+    },
+    {
+      "repo_id": "fluxcd/flux2",
+      "config_path": "cmd\\flux\\testdata\\debug_helmrelease\\values-from.golden.yaml",
+      "environment": "from.golden",
+      "head_sha": "a5f89e58fdd6ee4e803ab1694c96f7e5b9983a9f",
+      "collection_timestamp": "2026-12-09T13:04:05Z",
+      "verified": true
+    },
+    {
+      "repo_id": "fluxcd/flux2",
+      "config_path": "cmd\\flux\\testdata\\debug_helmrelease\\values-inline.golden.yaml",
+      "environment": "inline.golden",
+      "head_sha": "a5f89e58fdd6ee4e803ab1694c96f7e5b9983a9f",
+      "collection_timestamp": "2026-12-09T13:04:05Z",
+      "verified": true
+    },
+    {
+      "repo_id": "stefanprodan/podinfo",
+      "config_path": "charts\\podinfo\\values-prod.yaml",
+      "environment": "prod",
+      "head_sha": "1846c91c241ceee4f026ebfd90120ceff269f287",
+      "collection_timestamp": "2026-12-09T11:25:32Z",
+      "verified": true
+    }
+  ],
+  "records_unrecoverable": [
+    {
+      "repo_id": "stefanprodan/podinfo",
+      "config_path": "overlays/dev",
+      "environment": "dev",
+      "error": "Path not found at 1846c91c"
+    },
+    {
+      "repo_id": "stefanprodan/podinfo",
+      "config_path": "overlays/staging",
+      "environment": "staging",
+      "error": "Path not found at 1846c91c"
+    },
+    {
+      "repo_id": "stefanprodan/podinfo",
+      "config_path": "overlays/production",
+      "environment": "production",
+      "error": "Path not found at 1846c91c"
+    },
+    {
+      "repo_id": "kubernetes-sigs/kustomize",
+      "config_path": "overlays/staging",
+      "environment": "staging",
+      "error": "Path not found at 046e4a16"
+    },
+    {
+      "repo_id": "kubernetes-sigs/kustomize",
+      "config_path": "overlays/production",
+      "environment": "production",
+      "error": "Path not found at 046e4a16"
+    },
+    {
+      "repo_id": "kptdev/kpt",
+      "config_path": "overlays/prod",
+      "environment": "prod",
+      "error": "Path not found at be2bb921"
+    },
+    {
+      "repo_id": "kptdev/kpt",
+      "config_path": "overlays/dev",
+      "environment": "dev",
+      "error": "Path not found at be2bb921"
+    }
+  ],
+  "helm_charts_assessment": {
+    "repo_id": "helm/charts",
+    "eligibility": {
+      "repo_id": "helm/charts",
+      "is_eligible": true,
+      "helm_configs": 373,
+      "kustomize_overlays": 0,
+      "total_configs": 373,
+      "meets_criteria": {
+        "min_helm": true,
+        "min_kustomize": false,
+        "min_total": true
+      },
+      "reason": "Helm(373) Kustomize(0)"
+    },
+    "bias_assessment": {
+      "assessment": "deployment_config",
+      "values_files_count": 373,
+      "chart_dirs_count": 282,
+      "chart_dirs": [
+        "acs-engine-autoscaler",
+        "aerospike",
+        "airflow",
+        "ambassador",
+        "anchore-engine",
+        "apm-server",
+        "ark",
+        "artifactory",
+        "artifactory-ha",
+        "atlantis"
+      ],
+      "is_chart_distribution": false,
+      "reason": "Deployment-specific configuration repository"
+    }
+  },
+  "eligibility_verification": [],
+  "contamination_audit": [
+    {
+      "divergence_id": "argoproj/argo-cd:helm:production:0",
+      "repo_id": "argoproj/argo-cd",
+      "config_path": "applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml",
+      "environment": "production",
+      "is_test": true,
+      "path_contamination": true,
+      "environment_contamination": false,
+      "classification": "test/example",
+      "reason": "Path: applicationset\\examples\\git-generator-directory\\ex... | Env: production"
+    },
+    {
+      "divergence_id": "argoproj/argo-cd:helm:2:1",
+      "repo_id": "argoproj/argo-cd",
+      "config_path": "reposerver\\repository\\testdata\\in-bounds-values-file-link\\values-2.yaml",
+      "environment": "2",
+      "is_test": true,
+      "path_contamination": true,
+      "environment_contamination": false,
+      "classification": "test/example",
+      "reason": "Path: reposerver\\repository\\testdata\\in-bounds-values-fi... | Env: 2"
+    },
+    {
+      "divergence_id": "argoproj/argo-cd:helm:production:2",
+      "repo_id": "argoproj/argo-cd",
+      "config_path": "util\\helm\\testdata\\dependency\\values-production.yaml",
+      "environment": "production",
+      "is_test": true,
+      "path_contamination": true,
+      "environment_contamination": false,
+      "classification": "test/example",
+      "reason": "Path: util\\helm\\testdata\\dependency\\values-production.ya... | Env: production"
+    },
+    {
+      "divergence_id": "argoproj/argo-cd:helm:production:3",
+      "repo_id": "argoproj/argo-cd",
+      "config_path": "util\\helm\\testdata\\redis\\values-production.yaml",
+      "environment": "production",
+      "is_test": true,
+      "path_contamination": true,
+      "environment_contamination": false,
+      "classification": "test/example",
+      "reason": "Path: util\\helm\\testdata\\redis\\values-production.yaml... | Env: production"
+    },
+    {
+      "divergence_id": "fluxcd/flux2:helm:from.golden:0",
+      "repo_id": "fluxcd/flux2",
+      "config_path": "cmd\\flux\\testdata\\debug_helmrelease\\values-from.golden.yaml",
+      "environment": "from.golden",
+      "is_test": true,
+      "path_contamination": true,
+      "environment_contamination": true,
+      "classification": "test/example",
+      "reason": "Path: cmd\\flux\\testdata\\debug_helmrelease\\values-from.go... | Env: from.golden"
+    },
+    {
+      "divergence_id": "fluxcd/flux2:helm:inline.golden:1",
+      "repo_id": "fluxcd/flux2",
+      "config_path": "cmd\\flux\\testdata\\debug_helmrelease\\values-inline.golden.yaml",
+      "environment": "inline.golden",
+      "is_test": true,
+      "path_contamination": true,
+      "environment_contamination": true,
+      "classification": "test/example",
+      "reason": "Path: cmd\\flux\\testdata\\debug_helmrelease\\values-inline.... | Env: inline.golden"
+    },
+    {
+      "divergence_id": "stefanprodan/podinfo:helm:prod:0",
+      "repo_id": "stefanprodan/podinfo",
+      "config_path": "charts\\podinfo\\values-prod.yaml",
+      "environment": "prod",
+      "is_test": false,
+      "path_contamination": false,
+      "environment_contamination": false,
+      "classification": "production",
+      "reason": "Path: charts\\podinfo\\values-prod.yaml... | Env: prod"
+    },
+    {
+      "divergence_id": "stefanprodan/podinfo:kustomize:dev:1",
+      "repo_id": "stefanprodan/podinfo",
+      "config_path": "overlays/dev",
+      "environment": "dev",
+      "is_test": false,
+      "path_contamination": false,
+      "environment_contamination": false,
+      "classification": "production",
+      "reason": "Path: overlays/dev... | Env: dev"
+    },
+    {
+      "divergence_id": "stefanprodan/podinfo:kustomize:staging:2",
+      "repo_id": "stefanprodan/podinfo",
+      "config_path": "overlays/staging",
+      "environment": "staging",
+      "is_test": false,
+      "path_contamination": false,
+      "environment_contamination": false,
+      "classification": "production",
+      "reason": "Path: overlays/staging... | Env: staging"
+    },
+    {
+      "divergence_id": "stefanprodan/podinfo:kustomize:production:3",
+      "repo_id": "stefanprodan/podinfo",
+      "config_path": "overlays/production",
+      "environment": "production",
+      "is_test": false,
+      "path_contamination": false,
+      "environment_contamination": false,
+      "classification": "production",
+      "reason": "Path: overlays/production... | Env: production"
+    },
+    {
+      "divergence_id": "kubernetes-sigs/kustomize:kustomize:staging:0",
+      "repo_id": "kubernetes-sigs/kustomize",
+      "config_path": "overlays/staging",
+      "environment": "staging",
+      "is_test": false,
+      "path_contamination": false,
+      "environment_contamination": false,
+      "classification": "production",
+      "reason": "Path: overlays/staging... | Env: staging"
+    },
+    {
+      "divergence_id": "kubernetes-sigs/kustomize:kustomize:production:1",
+      "repo_id": "kubernetes-sigs/kustomize",
+      "config_path": "overlays/production",
+      "environment": "production",
+      "is_test": false,
+      "path_contamination": false,
+      "environment_contamination": false,
+      "classification": "production",
+      "reason": "Path: overlays/production... | Env: production"
+    },
+    {
+      "divergence_id": "kptdev/kpt:kustomize:prod:0",
+      "repo_id": "kptdev/kpt",
+      "config_path": "overlays/prod",
+      "environment": "prod",
+      "is_test": false,
+      "path_contamination": false,
+      "environment_contamination": false,
+      "classification": "production",
+      "reason": "Path: overlays/prod... | Env: prod"
+    },
+    {
+      "divergence_id": "kptdev/kpt:kustomize:dev:1",
+      "repo_id": "kptdev/kpt",
+      "config_path": "overlays/dev",
+      "environment": "dev",
+      "is_test": false,
+      "path_contamination": false,
+      "environment_contamination": false,
+      "classification": "production",
+      "reason": "Path: overlays/dev... | Env: dev"
+    },
+    {
+      "divergence_id": "argo-cd:helm:applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml:2e701b2",
+      "repo_id": "argoproj/argo-cd",
+      "config_path": "applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml",
+      "environment": "applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\production",
+      "is_test": true,
+      "path_contamination": true,
+      "environment_contamination": true,
+      "classification": "test/example",
+      "reason": "Path: applicationset\\examples\\git-generator-directory\\ex... | Env: applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\production"
+    },
+    {
+      "divergence_id": "argo-cd:helm:reposerver\\repository\\testdata\\in-bounds-values-file-link\\values-2.yaml:2e701b2",
+      "repo_id": "argoproj/argo-cd",
+      "config_path": "reposerver\\repository\\testdata\\in-bounds-values-file-link\\values-2.yaml",
+      "environment": "reposerver\\repository\\testdata\\in-bounds-file-link\\2",
+      "is_test": true,
+      "path_contamination": true,
+      "environment_contamination": true,
+      "classification": "test/example",
+      "reason": "Path: reposerver\\repository\\testdata\\in-bounds-values-fi... | Env: reposerver\\repository\\testdata\\in-bounds-file-link\\2"
+    },
+    {
+      "divergence_id": "argo-cd:helm:util\\helm\\testdata\\dependency\\values-production.yaml:2e701b2",
+      "repo_id": "argoproj/argo-cd",
+      "config_path": "util\\helm\\testdata\\dependency\\values-production.yaml",
+      "environment": "util\\helm\\testdata\\dependency\\production",
+      "is_test": true,
+      "path_contamination": true,
+      "environment_contamination": true,
+      "classification": "test/example",
+      "reason": "Path: util\\helm\\testdata\\dependency\\values-production.ya... | Env: util\\helm\\testdata\\dependency\\production"
+    },
+    {
+      "divergence_id": "argo-cd:helm:util\\helm\\testdata\\redis\\values-production.yaml:2e701b2",
+      "repo_id": "argoproj/argo-cd",
+      "config_path": "util\\helm\\testdata\\redis\\values-production.yaml",
+      "environment": "util\\helm\\testdata\\redis\\production",
+      "is_test": true,
+      "path_contamination": true,
+      "environment_contamination": true,
+      "classification": "test/example",
+      "reason": "Path: util\\helm\\testdata\\redis\\values-production.yaml... | Env: util\\helm\\testdata\\redis\\production"
+    },
+    {
+      "divergence_id": "charts:helm:stable\\external-dns\\values-production.yaml:390ee66",
+      "repo_id": "helm/charts",
+      "config_path": "stable\\external-dns\\values-production.yaml",
+      "environment": "stable\\external-dns\\production",
+      "is_test": false,
+      "path_contamination": false,
+      "environment_contamination": false,
+      "classification": "production",
+      "reason": "Path: stable\\external-dns\\values-production.yaml... | Env: stable\\external-dns\\production"
+    },
+    {
+      "divergence_id": "charts:helm:stable\\magento\\values-production.yaml:390ee66",
+      "repo_id": "helm/charts",
+      "config_path": "stable\\magento\\values-production.yaml",
+      "environment": "stable\\magento\\production",
+      "is_test": false,
+      "path_contamination": false,
+      "environment_contamination": false,
+      "classification": "production",
+      "reason": "Path: stable\\magento\\values-production.yaml... | Env: stable\\magento\\production"
+    },
+    {
+      "divergence_id": "charts:helm:stable\\mariadb\\values-production.yaml:390ee66",
+      "repo_id": "helm/charts",
+      "config_path": "stable\\mariadb\\values-production.yaml",
+      "environment": "stable\\mariadb\\production",
+      "is_test": false,
+      "path_contamination": false,
+      "environment_contamination": false,
+      "classification": "production",
+      "reason": "Path: stable\\mariadb\\values-production.yaml... | Env: stable\\mariadb\\production"
+    },
+    {
+      "divergence_id": "charts:helm:stable\\mongodb\\values-production.yaml:390ee66",
+      "repo_id": "helm/charts",
+      "config_path": "stable\\mongodb\\values-production.yaml",
+      "environment": "stable\\mongodb\\production",
+      "is_test": false,
+      "path_contamination": false,
+      "environment_contamination": false,
+      "classification": "production",
+      "reason": "Path: stable\\mongodb\\values-production.yaml... | Env: stable\\mongodb\\production"
+    },
+    {
+      "divergence_id": "charts:helm:stable\\nats\\values-production.yaml:390ee66",
+      "repo_id": "helm/charts",
+      "config_path": "stable\\nats\\values-production.yaml",
+      "environment": "stable\\nats\\production",
+      "is_test": false,
+      "path_contamination": false,
+      "environment_contamination": false,
+      "classification": "production",
+      "reason": "Path: stable\\nats\\values-production.yaml... | Env: stable\\nats\\production"
+    },
+    {
+      "divergence_id": "flux2:helm:cmd\\flux\\testdata\\debug_helmrelease\\values-from.golden.yaml:a5f89e5",
+      "repo_id": "fluxcd/flux2",
+      "config_path": "cmd\\flux\\testdata\\debug_helmrelease\\values-from.golden.yaml",
+      "environment": "cmd\\flux\\testdata\\debug_helmrelease\\from.golden",
+      "is_test": true,
+      "path_contamination": true,
+      "environment_contamination": true,
+      "classification": "test/example",
+      "reason": "Path: cmd\\flux\\testdata\\debug_helmrelease\\values-from.go... | Env: cmd\\flux\\testdata\\debug_helmrelease\\from.golden"
+    },
+    {
+      "divergence_id": "flux2:helm:cmd\\flux\\testdata\\debug_helmrelease\\values-inline.golden.yaml:a5f89e5",
+      "repo_id": "fluxcd/flux2",
+      "config_path": "cmd\\flux\\testdata\\debug_helmrelease\\values-inline.golden.yaml",
+      "environment": "cmd\\flux\\testdata\\debug_helmrelease\\inline.golden",
+      "is_test": true,
+      "path_contamination": true,
+      "environment_contamination": true,
+      "classification": "test/example",
+      "reason": "Path: cmd\\flux\\testdata\\debug_helmrelease\\values-inline.... | Env: cmd\\flux\\testdata\\debug_helmrelease\\inline.golden"
+    },
+    {
+      "divergence_id": "podinfo:helm:charts\\podinfo\\values-prod.yaml:1846c91",
+      "repo_id": "stefanprodan/podinfo",
+      "config_path": "charts\\podinfo\\values-prod.yaml",
+      "environment": "charts\\podinfo\\prod",
+      "is_test": false,
+      "path_contamination": false,
+      "environment_contamination": false,
+      "classification": "production",
+      "reason": "Path: charts\\podinfo\\values-prod.yaml... | Env: charts\\podinfo\\prod"
+    },
+    {
+      "divergence_id": "podinfo:kustomize:dev:1846c91",
+      "repo_id": "stefanprodan/podinfo",
+      "config_path": "deploy\\overlays\\dev\\kustomization.yaml",
+      "environment": "dev",
+      "is_test": false,
+      "path_contamination": false,
+      "environment_contamination": false,
+      "classification": "production",
+      "reason": "Path: deploy\\overlays\\dev\\kustomization.yaml... | Env: dev"
+    },
+    {
+      "divergence_id": "podinfo:kustomize:production:1846c91",
+      "repo_id": "stefanprodan/podinfo",
+      "config_path": "deploy\\overlays\\production\\kustomization.yaml",
+      "environment": "production",
+      "is_test": false,
+      "path_contamination": false,
+      "environment_contamination": false,
+      "classification": "production",
+      "reason": "Path: deploy\\overlays\\production\\kustomization.yaml... | Env: production"
+    },
+    {
+      "divergence_id": "podinfo:kustomize:staging:1846c91",
+      "repo_id": "stefanprodan/podinfo",
+      "config_path": "deploy\\overlays\\staging\\kustomization.yaml",
+      "environment": "staging",
+      "is_test": false,
+      "path_contamination": false,
+      "environment_contamination": false,
+      "classification": "production",
+      "reason": "Path: deploy\\overlays\\staging\\kustomization.yaml... | Env: staging"
+    },
+    {
+      "divergence_id": "kustomize:kustomize:production:046e4a1",
+      "repo_id": "kubernetes-sigs/kustomize",
+      "config_path": "examples\\ldap\\overlays\\production\\kustomization.yaml",
+      "environment": "production",
+      "is_test": true,
+      "path_contamination": true,
+      "environment_contamination": false,
+      "classification": "test/example",
+      "reason": "Path: examples\\ldap\\overlays\\production\\kustomization.ya... | Env: production"
+    },
+    {
+      "divergence_id": "kustomize:kustomize:staging:046e4a1",
+      "repo_id": "kubernetes-sigs/kustomize",
+      "config_path": "examples\\ldap\\overlays\\staging\\kustomization.yaml",
+      "environment": "staging",
+      "is_test": true,
+      "path_contamination": true,
+      "environment_contamination": false,
+      "classification": "test/example",
+      "reason": "Path: examples\\ldap\\overlays\\staging\\kustomization.yaml... | Env: staging"
+    }
+  ],
+  "statistics": {
+    "v3_records": 31,
+    "recovered_records": 7,
+    "unrecoverable_records": 7,
+    "v4_records": 24,
+    "excluded_repositories": 0,
+    "excluded_records": 7
+  }
+}

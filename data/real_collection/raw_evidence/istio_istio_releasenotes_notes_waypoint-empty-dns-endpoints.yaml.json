@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "releasenotes/notes/waypoint-empty-dns-endpoints.yaml",
+    "commit_sha_1": "944f5052a4bd1216c68be8c25d6fc5589f5b1794",
+    "commit_sha_2": "e22a6713da06105afe0e62d62a17dc86ee520da8",
+    "timestamp_1": "2026-12-08 17:16:29 -0700",
+    "timestamp_2": "2026-12-03 01:41:51 +0100",
+    "content_hash_1": "c16e82ce45d9f331c684aeeb05f85cba84bfc3c9733cd3a34e61a29ad8902547",
+    "content_hash_2": "65e00d72fbe4c2901bb7908f3b7b152d4efdd5cb64eff4399488655756836a95",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: traffic-management\nreleaseNotes:\n  - |\n    **Fixed** an issue where istiod could crash with a nil pointer dereference when generating waypoint\n    inbound clusters for a `DNS` or `DNS_ROUND_ROBIN` ServiceEntry without endpoints that is attached\n    to a waypoint. Such clusters are now skipped instead of being dereferenced.\n\nsecurityNotes:\n  - |\n    __[CVE-2026-145371](https://nvd.nist.gov/vuln/detail/CVE-2026-145371)__ / __[GHSA-g435-phf9-7g5",
+  "content_v2_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: traffic-management\nreleaseNotes:\n  - |\n    **Fixed** an issue where istiod could crash with a nil pointer dereference when generating waypoint\n    inbound clusters for a `DNS` or `DNS_ROUND_ROBIN` ServiceEntry without endpoints that is attached\n    to a waypoint. Such clusters are now skipped instead of being dereferenced.\n\nsecurityNotes:\n  - |\n    __[GHSA-g435-phf9-7g5m](https://github.com/istio/istio/security/advisories/GHSA-g435-phf9-7g5m)"
+}

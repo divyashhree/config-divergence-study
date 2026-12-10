@@ -1,0 +1,17 @@
+[
+  "ricsanfre/pi-cluster",
+  "amasen02/freshcart-backend",
+  "tuist/tuist",
+  "onexstack/onex",
+  "alibaba/SREWorks",
+  "openreplay/openreplay",
+  "ecamp/ecamp3",
+  "dagster-io/dagster",
+  "eclipse-hono/hono",
+  "hiero-ledger/hiero-mirror-node",
+  "mercedes-benz/DnA",
+  "linode/apl-core",
+  "suxess-it/kubriX",
+  "keptn/lifecycle-toolkit",
+  "googleforgames/open-match"
+]

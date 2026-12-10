@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "helm/helm",
+    "repo_path": ".repo_cache\\helm\\helm",
+    "file_path": ".github/dependabot.yml",
+    "commit_sha_1": "8edbd3cc1894e69fe0e7caa2f2e68fbf2ee476a8",
+    "commit_sha_2": "86612766c6fb617eabd73167832bd46c91390b04",
+    "timestamp_1": "2026-11-24 18:44:13 +0200",
+    "timestamp_2": "2026-10-25 18:19:58 -0600",
+    "content_hash_1": "d55c72b288901e41212bfe4fce55ad98a6fa416c20e30e3ff6ffe9adf431ccc4",
+    "content_hash_2": "5961d3445124211c8b888f6d5e995c09d41ebc8539ac3bbf11ba0fd714c4434b",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "version: 2\n\nupdates:\n  - # Keep dev-v3 branch dependencies up to date, while Helm v3 is within support\n    package-ecosystem: \"gomod\"\n    target-branch: \"dev-v3\"\n    directory: \"/\"\n    schedule:\n      interval: \"daily\"\n    groups:\n      k8s.io:\n        patterns:\n          - \"k8s.io/api\"\n          - \"k8s.io/apiextensions-apiserver\"\n          - \"k8s.io/apimachinery\"\n          - \"k8s.io/apiserver\"\n          - \"k8s.io/cli-runtime\"\n          - \"k8s.io/client-go\"\n          - \"k8s.io/component-base\"\n  ",
+  "content_v2_sample": "version: 2\n\nupdates:\n  - # Keep dev-v3 branch dependencies up to date, while Helm v3 is within support\n    package-ecosystem: \"gomod\"\n    target-branch: \"dev-v3\"\n    directory: \"/\"\n    schedule:\n      interval: \"daily\"\n    groups:\n      k8s.io:\n        patterns:\n          - \"k8s.io/api\"\n          - \"k8s.io/apiextensions-apiserver\"\n          - \"k8s.io/apimachinery\"\n          - \"k8s.io/apiserver\"\n          - \"k8s.io/cli-runtime\"\n          - \"k8s.io/client-go\"\n          - \"k8s.io/kubectl\"\n  - packa"
+}

@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "releasenotes/notes/istiod-gateway-name-label-crash.yaml",
+    "commit_sha_1": "944f5052a4bd1216c68be8c25d6fc5589f5b1794",
+    "commit_sha_2": "f36614deb086fb523922ed1a69ccfd2066e72bf7",
+    "timestamp_1": "2026-12-08 17:16:29 -0700",
+    "timestamp_2": "2026-12-03 01:42:01 +0100",
+    "content_hash_1": "1f8469a3dd9e50d7e8d4c9a2f2e571126965557fdc6b020ac68164b65a8dd9bc",
+    "content_hash_2": "94027f31c08bb6863d605b25a8921c121545439be508bb25976750e9d36fb84a",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: traffic-management\nreleaseNotes:\n  - |\n    **Fixed** istiod crashes when Kubernetes Gateway API support is disabled (`PILOT_ENABLE_GATEWAY_API=false`)\n    and either a workload pod carries the `gateway.networking.k8s.io/gateway-name` label, or an Istio `Gateway`\n    references a TLS credential in another namespace. The InferencePool ExtProc lookup in the sidecar inbound\n    listener is now skipped when the Gateway API controller is not initia",
+  "content_v2_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: traffic-management\nreleaseNotes:\n  - |\n    **Fixed** istiod crashes when Kubernetes Gateway API support is disabled (`PILOT_ENABLE_GATEWAY_API=false`)\n    and either a workload pod carries the `gateway.networking.k8s.io/gateway-name` label, or an Istio `Gateway`\n    references a TLS credential in another namespace. The InferencePool ExtProc lookup in the sidecar inbound\n    listener is now skipped when the Gateway API controller is not initia"
+}

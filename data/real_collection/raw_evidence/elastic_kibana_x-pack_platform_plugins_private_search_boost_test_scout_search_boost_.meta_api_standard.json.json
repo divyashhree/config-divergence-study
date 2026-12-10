@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/private/search_boost/test/scout_search_boost/.meta/api/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "b9761f00ed97bad25458619a9dae483dea4b39677e545a71624bfd7c50b39c0a",
+    "content_hash_2": "9bd414b06c901c20c6115a520d8b5f75ee7837c1ea449e1c4e82a5b893ceb45e",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"85abf35951d18b5cc7dfe386838525cf316f917b\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"bc504cf57815bb3-9e23bde9ad8f43d\",\n      \"title\": \"Search boost delete API lists what a rule applies to with the rule each falls back to\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-serverless-vectordb\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/private/search_boost/test/scout_search_boost/api/tests/boost_delete.spec.",
+  "content_v2_sample": "{\n  \"sha1\": \"ca428a1ecb1aa0567201bbc64cf29dce89248521\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"bc504cf57815bb3-9e23bde9ad8f43d\",\n      \"title\": \"Search boost delete API lists what a rule applies to with the rule each falls back to\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-serverless-vectordb\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/private/search_boost/test/scout_search_boost/api/tests/boost_delete.spec."
+}

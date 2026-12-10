@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "hashicorp/terraform",
+    "repo_path": ".repo_cache\\hashicorp\\terraform",
+    "file_path": ".github/workflows/build-terraform-cli.yml",
+    "commit_sha_1": "443ebd734f18bd3a2344e66ed6cadc5de184c6a4",
+    "commit_sha_2": "c887658e0c55939e0ca76bd9035944f1e47bf239",
+    "timestamp_1": "2026-12-01 08:30:45 +0000",
+    "timestamp_2": "2026-11-09 11:14:16 +0000",
+    "content_hash_1": "f734e4237ec45bd6df8d2f447842489c575f3918b0474c79189b43e297f6e5b9",
+    "content_hash_2": "0b987e8e69c2df4df269f7e460242de120f273ee7a53171eae376c881b9bec2f",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "---\nname: build_terraform\n\n# This workflow is intended to be called by the build workflow. The crt make\n# targets that are utilized automatically determine build metadata and\n# handle building and packing Terraform.\n\non:\n  workflow_call:\n    inputs:\n      cgo-enabled:\n        type: string\n        required: true\n      goos:\n        required: true\n        type: string\n      goarch:\n        required: true\n        type: string\n      go-version:\n        type: string\n      package-name:\n        type: ",
+  "content_v2_sample": "---\nname: build_terraform\n\n# This workflow is intended to be called by the build workflow. The crt make\n# targets that are utilized automatically determine build metadata and\n# handle building and packing Terraform.\n\non:\n  workflow_call:\n    inputs:\n      cgo-enabled:\n        type: string\n        required: true\n      goos:\n        required: true\n        type: string\n      goarch:\n        required: true\n        type: string\n      go-version:\n        type: string\n      package-name:\n        type: "
+}

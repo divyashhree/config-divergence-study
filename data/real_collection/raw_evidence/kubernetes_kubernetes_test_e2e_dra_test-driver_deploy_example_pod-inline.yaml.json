@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "kubernetes/kubernetes",
+    "repo_path": ".repo_cache\\kubernetes\\kubernetes",
+    "file_path": "test/e2e/dra/test-driver/deploy/example/pod-inline.yaml",
+    "commit_sha_1": "130b1951a44c2455682d25b8c1ae6c0b345dbc40",
+    "commit_sha_2": "e33f7a63a72e13c305cf53e54b474c74d51e8794",
+    "timestamp_1": "2026-12-06 07:05:11 -0500",
+    "timestamp_2": "2026-11-25 12:01:15 -0500",
+    "content_hash_1": "a0fb7b804b59cd2b0468a1bcb775b2280ee8ef181666c06681ca7e105c625ec6",
+    "content_hash_2": "c1e7caa9f0e746446339827040340dc609133a6ea37750b3cbf57d2cd64df4c0",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "# One inline resource claim, one pod, two containers.\n# One container uses resource, one does not.\napiVersion: resource.k8s.io/v1\nkind: ResourceClaimTemplate\nmetadata:\n  name: test-inline-claim-template\n  namespace: default\nspec:\n  metadata:\n    labels:\n      app: inline-resource\n  spec:\n    devices:\n      requests:\n      - name: my-device\n        exactly:\n          deviceClassName: example\n      config:\n      - opaque:\n          driver: test-driver.cdi.k8s.io\n          parameters:\n            a",
+  "content_v2_sample": "# One inline resource claim, one pod, two containers.\n# One container uses resource, one does not.\napiVersion: resource.k8s.io/v1\nkind: ResourceClaimTemplate\nmetadata:\n  name: test-inline-claim-template\n  namespace: default\nspec:\n  metadata:\n    labels:\n      app: inline-resource\n  spec:\n    devices:\n      requests:\n      - name: my-device\n        exactly:\n          deviceClassName: example\n      config:\n      - opaque:\n          driver: test-driver.cdi.k8s.io\n          parameters:\n            a"
+}

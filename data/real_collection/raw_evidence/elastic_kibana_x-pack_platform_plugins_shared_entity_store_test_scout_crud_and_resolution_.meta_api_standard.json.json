@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/shared/entity_store/test/scout/crud_and_resolution/.meta/api/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "a74fdf9e151353612a7d48cc02046def37d7252575debd72a295321617642b6e",
+    "content_hash_2": "7c2ee537bf41a8d578925f41e660aafb2f44628e9c5abb0a83e4e45f1d389c34",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"8fd78d12ef6a46543ddb15404f85a8ac360f53d2\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"10fb9ae82735fb7-d4d8cfea3b99ae9\",\n      \"title\": \"Install Entity Store once for CRUD and resolution API suite\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/shared/entity_store/test/scout/crud_and_resolution/api/tests/global.setup.ts\",\n        \"line\": 5,\n        \"column\": 1\n      }\n    },\n    {\n    ",
+  "content_v2_sample": "{\n  \"sha1\": \"901ea14309fb63caeb99bd5ad28b749d8d80a196\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"10fb9ae82735fb7-d4d8cfea3b99ae9\",\n      \"title\": \"Install Entity Store once for CRUD and resolution API suite\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/shared/entity_store/test/scout/crud_and_resolution/api/tests/global.setup.ts\",\n        \"line\": 5,\n        \"column\": 1\n      }\n    },\n    {\n    "
+}

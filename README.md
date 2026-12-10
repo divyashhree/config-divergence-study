@@ -27,7 +27,7 @@ The system emphasizes **methodological validity, transparency, and statistical r
 - Never fabricates data, simulated annotations, or statistical results.
 - Uses real Git commit timestamps in UTC for longitudinal snapshot recovery.
 - Employs Negative Binomial and Poisson Generalized Linear Models (GLMs) with exposure offsets and cluster-robust standard errors grouped by repository.
-- Provides a comprehensive 7-tab Streamlit research exploration dashboard.
+- Provides two Streamlit dashboards: a five-section research dashboard and a seven-page research console.
 
 ---
 
@@ -82,21 +82,17 @@ pytest tests/ -v
 ### 4. Launch Interactive Research Dashboard
 
 ```bash
-streamlit run dashboard/app.py
+streamlit run dashboard/interactive_app.py
 ```
 
-Open `http://localhost:8501` to explore:
-1. 📊 **Research Overview**: Manifests, stage status, dataset metrics.
-2. 🏛️ **Repository Explorer**: Criteria breakdown, exclusion audits.
-3. 🕵️ **Drift Detective (Flagship)**: Interactive side-by-side comparison, explainable risk & root cause analysis.
-4. ⏳ **Time Machine (Flagship)**: Historical snapshot evolution replay, newly introduced vs resolved drift, commit chains.
-5. 🕸️ **Impact Graph (Flagship)**: Pure SVG dependency graph linking repos, manifests, resources, and drift nodes.
-6. 🤖 **Research Copilot (Flagship)**: Zero-hallucination empirical Q&A powered by pipeline data & methodological boundaries.
-7. 🔍 **Divergence Explorer**: Category distributions, heuristic evidence flags.
-8. 📝 **Annotation & Reliability**: Task management, Cohen's kappa inter-rater agreement.
-9. 🔧 **Maintenance Analysis**: Mined commit categories, episode timelines, linkage statistics.
-10. 📈 **Statistical Results**: Descriptive metrics, GLM regressions, robustness checks, survival models.
-11. 🛡️ **Data Quality**: Validity audit, schema inspection, reproduction details.
+Open `http://localhost:8501` for the research dashboard:
+1. **Overview** — Study scope, verified counts, timeline, and workstream status.
+2. **Divergences** — Filterable observations with the Helm/Kustomize layer caveat.
+3. **Lifecycle** — Persistent signatures by comparison layer, with censoring stated.
+4. **Classification** — Quarantined AI-provisional labels, history labels, and human-annotation blockers.
+5. **Maintenance** — Mined events, automatic categories, evidence ledger, and non-estimable hypotheses.
+
+The earlier seven-page research console remains available at `streamlit run dashboard/app.py`.
 
 ---
 
@@ -145,7 +141,15 @@ config-divergence-study/
 
 ---
 
-## Complete Documentation Index
+## Annotation Workflow (Two-Reviewer Design)
+
+The study implements a two-reviewer annotation protocol over all 3,762 divergence observations (164 unique signatures):
+
+- **Human annotation:** Blank worksheets are prepared for two independent human reviewers. Completing both enables genuine L2 ground truth and a human Cohen's κ via the dashboard upload tool.
+- **No simulated agreement is reported.** AI-generated reviewer labels and the old 10-case agreement file were removed from results and quarantined under `data/quarantine/simulated_agreement/`. They are not human labels and are never cited.
+- **Status:** Human inter-rater reliability is pending. No κ value is produced unless every input row is `source_type=human` and comes from two distinct reviewers.
+
+---
 
 - [Architecture & Module Dependencies](ARCHITECTURE.md)
 - [Research Methodology & Hypotheses](METHODOLOGY.md)

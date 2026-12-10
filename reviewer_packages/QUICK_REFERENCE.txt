@@ -1,0 +1,192 @@
+================================================================================
+QUICK REFERENCE CARD - ConfigDrift Annotation Task
+================================================================================
+
+YOUR TASK:
+Classify 20 configuration divergences from open-source Kubernetes projects
+
+CLASSIFICATION CATEGORIES:
+
+  INTENTIONAL
+  └─ Environment-specific configuration deliberately designed
+  └─ Pattern repeats; documented; aligns with operational needs
+  └─ Examples: 3 replicas prod vs 1 staging; prod TLS vs dev disabled
+
+  ACCIDENTAL
+  └─ Configuration drift from human error or oversight
+  └─ Typo, incomplete update, stale reference
+  └─ Examples: Hardcoded IP in one env vs variable in another
+
+  SUSPICIOUS_UNCONFIRMED
+  └─ Could be either; insufficient evidence
+  └─ Ambiguous intent but no clear error
+  └─ Examples: Different timeout values; unclear if tuning or oversight
+
+  UNDETERMINED
+  └─ Cannot classify; insufficient information
+  └─ Corrupted file; missing context; multiple valid interpretations
+  └─ Examples: Unreadable YAML; deleted referenced files
+
+YOUR WORKSHEET COLUMNS:
+
+  divergence_id      | Unique divergence ID (do NOT modify)
+  repo_id           | GitHub repository
+  config_tool       | Helm or Kustomize
+  environment       | Target environment (dev/prod/staging/etc)
+  config_path       | File path in repository
+  reviewer_id       | Your ID: reviewer_A or reviewer_B
+  
+  FILL THESE:
+  category          | intentional / accidental / suspicious_unconfirmed / undetermined
+  confidence        | 1 (uncertain) to 5 (confident)
+  rationale         | 1-2 sentences explaining your choice
+
+HOW TO INVESTIGATE:
+
+  1. Clone: git clone https://github.com/[repo_id].git
+  2. Checkout: git checkout [commit_sha]
+  3. Examine: Look at the config_path file
+  4. Compare: Check other environment values files
+  5. Research: Review git history, README, comments
+  6. Classify: Apply guidelines and decision tree
+
+QUICK DECISION TREE:
+
+  Is there explicit documentation of environment-specific logic?
+    YES → INTENTIONAL
+    NO  → Continue
+
+  Does this divergence pattern repeat elsewhere?
+    YES → INTENTIONAL
+    NO  → Continue
+
+  Are there signs of error (typo, old version, missing config)?
+    YES → ACCIDENTAL
+    NO  → Continue
+
+  Is classification clearly ambiguous?
+    YES → SUSPICIOUS_UNCONFIRMED
+    NO  → Continue
+
+  Can you determine intent with available evidence?
+    YES → INTENTIONAL, ACCIDENTAL, or SUSPICIOUS_UNCONFIRMED
+    NO  → UNDETERMINED
+
+TIMING ESTIMATE:
+
+  Per divergence: 15-45 minutes
+  Total (20): 5-15 hours
+  Recommendation: Spread over 2-3 sessions
+
+SUBMISSION:
+
+  Save as: reviewer_[YOUR_ID]_worksheet.csv
+  Format: CSV (Excel or text editor OK)
+  Email to: [coordinator email]
+  Include: Your name and reviewer ID
+  Note: Any particularly difficult divergences
+
+CRITICAL RULES:
+
+  ✅ DO:
+     - Investigate thoroughly
+     - Apply consistent logic
+     - Document your reasoning
+     - Ask for clarification
+     - Mark UNDETERMINED if unsure
+
+  ❌ DON'T:
+     - Look at other reviewer's worksheet
+     - Discuss with other reviewer before submission
+     - Modify divergence IDs
+     - Pre-fill from classifiers
+     - Fabricate or guess
+
+HELP RESOURCES:
+
+  REVIEWER_INSTRUCTIONS.txt  → Full instructions
+  DIVERGENCE_CONTEXT.md       → Context for each divergence
+  README.md                   → Package overview
+
+QUESTIONS?
+
+  Acceptable:
+    - "How do I investigate this?"
+    - "Can I look at git history?"
+    - "Is this an error in the data?"
+    - "Can I mark UNDETERMINED?"
+
+  Unacceptable:
+    - "What did the other reviewer put?"
+    - "What do the classifiers predict?"
+
+COLUMNS IN SPREADSHEET:
+
+  Read-Only (Pre-filled):
+    1. divergence_id
+    2. repo_id
+    3. config_tool
+    4. environment
+    5. config_path
+    6. reviewer_id
+
+  Fill In:
+    7. category (choose one)
+    8. confidence (1-5)
+    9. rationale (explanation)
+
+CATEGORIES: QUICK GUIDE
+
+  INTENTIONAL if:
+    ✓ Documented as environment-specific
+    ✓ Pattern repeats in similar configs
+    ✓ Aligns with operational requirements
+    ✓ Explicit override/patch in code
+
+  ACCIDENTAL if:
+    ✓ Typo or syntax error
+    ✓ Incomplete or partial update
+    ✓ Config missing unexpectedly
+    ✓ References old/stale information
+
+  SUSPICIOUS_UNCONFIRMED if:
+    ✓ Could be either intentional or accidental
+    ✓ Insufficient evidence to classify
+    ✓ Ambiguous but not clearly erroneous
+
+  UNDETERMINED if:
+    ✓ Corrupted or unreadable
+    ✓ Missing critical context
+    ✓ Multiple conflicting interpretations
+
+BEFORE YOU SUBMIT:
+
+  ☐ All 20 divergences classified
+  ☐ All categories valid
+  ☐ All confidence 1-5
+  ☐ All rationales present
+  ☐ Divergence IDs unmodified
+  ☐ Saved as CSV
+  ☐ Did NOT look at other reviewer's work
+  ☐ Ready to email to coordinator
+
+WHAT HAPPENS NEXT:
+
+  1. Both reviewers submit
+  2. Coordinator imports and validates
+  3. Any disagreements adjudicated
+  4. Consensus dataset built
+  5. Inter-rater agreement calculated (Cohen's kappa)
+  6. Classifiers evaluated against consensus
+  7. Research report published with limitations
+
+YOUR WORK IS CRITICAL:
+
+  ✓ Establishes ground truth
+  ✓ Enables classifier evaluation
+  ✓ Informs best practices for configuration management
+  ✓ Contributes to open-source research
+
+THANK YOU FOR PARTICIPATING IN CONFIGDRIFT RESEARCH!
+
+================================================================================

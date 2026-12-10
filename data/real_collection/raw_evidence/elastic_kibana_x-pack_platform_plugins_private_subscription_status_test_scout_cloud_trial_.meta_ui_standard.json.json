@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/private/subscription_status/test/scout_cloud_trial/.meta/ui/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "3e8be2ca5974c3f20b705c2ad0bd19bcd468a9e207a8ce5f678e8236a8af06d1",
+    "content_hash_2": "4f9174838f78698c28798b5c92b5875aedd08d833f5a2df271253b2d3a9900c2",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"223782f1c5448f03d53ac5f59ea83a05b0f04e1d\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"6cb21ca8e3593d9-41306a7a46b1773\",\n      \"title\": \"Subscription status badge for billing admins shows the trial popover with subscribe and trial summary links\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-serverless-search\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/private/subscription_status/test/scout_cloud_trial/ui",
+  "content_v2_sample": "{\n  \"sha1\": \"eaeff194c4b57293bbb58e971cb1837b0464edd9\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"6cb21ca8e3593d9-41306a7a46b1773\",\n      \"title\": \"Subscription status badge for billing admins shows the trial popover with subscribe and trial summary links\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-serverless-search\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/private/subscription_status/test/scout_cloud_trial/ui"
+}

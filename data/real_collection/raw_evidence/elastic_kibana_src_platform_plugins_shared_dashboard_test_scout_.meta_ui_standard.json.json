@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "src/platform/plugins/shared/dashboard/test/scout/.meta/ui/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "af44ff8b13403c309fee110d0227fd38642867d0529e042301232154dbc0029c",
+    "content_hash_2": "512b084696317f5a7bd59fb5817f27d2ff7012d741c8d5c8a238833deded2b54",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"2e003ad1425a310e4abb3a681e2d5e254ad8e26e\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"d79feb3b2b05635-662d3f4ec99a053\",\n      \"title\": \"Install sample data needed for Dashboard sample data tests\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"src/platform/plugins/shared/dashboard/test/scout/ui/tests/global.setup.ts\",\n        \"line\": ",
+  "content_v2_sample": "{\n  \"sha1\": \"85195eb74f4f7b023eece0211c11b8c19f7c1efd\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"d79feb3b2b05635-662d3f4ec99a053\",\n      \"title\": \"Install sample data needed for Dashboard sample data tests\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"src/platform/plugins/shared/dashboard/test/scout/ui/tests/global.setup.ts\",\n        \"line\": "
+}

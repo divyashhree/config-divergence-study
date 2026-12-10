@@ -1,12 +1,15 @@
 {
   "research_question": "RQ2: How reliably can configuration divergence be classified into intentional vs accidental?",
-  "h3_status": "pending_human_annotations",
+  "h3_status": "not_estimable",
   "agreement_report": {
+    "status": "pending_human_annotation",
     "n_cases": 0,
-    "status": "pending_human_annotations",
-    "kappa": null,
-    "raw_agreement": null,
-    "interpretation": "Pending completion of sample_reviewer_A_worksheet.csv and sample_reviewer_B_worksheet.csv (164 cases each)",
-    "note": "Worksheets prepared with 164 unique divergence configurations across two independent reviewers."
+    "error": "No human annotations. Simulated agreement outputs were removed."
+  },
+  "annotation_disclosure": "No human inter-rater labels exist. AI-simulated reviewer labels and agreement values are not results and are quarantined under data/quarantine/simulated_agreement/. Human double annotation remains future work.",
+  "planned_validation": {
+    "method": "Two independent human reviewers, blind to each other, label the same divergence items.",
+    "metric": "Cohen's kappa with bootstrap 95% CI",
+    "status": "pending"
   }
 }

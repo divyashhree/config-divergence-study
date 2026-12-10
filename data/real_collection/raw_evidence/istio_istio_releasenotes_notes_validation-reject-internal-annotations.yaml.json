@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "releasenotes/notes/validation-reject-internal-annotations.yaml",
+    "commit_sha_1": "944f5052a4bd1216c68be8c25d6fc5589f5b1794",
+    "commit_sha_2": "02f27003a69de864963ddb495caa199af459183b",
+    "timestamp_1": "2026-12-08 17:16:29 -0700",
+    "timestamp_2": "2026-12-02 23:45:00 +0100",
+    "content_hash_1": "e3e222381fdf72b3b3a6ad20cb48bebc13dd23adbd95d2a1c53c1d798930790d",
+    "content_hash_2": "423be800d7f26d4b4b439796c9fed3fce8606d89deed430445426bd13500d056",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: release-notes/v2\n\nkind: security-fix\n\narea: security\n\nreleaseNotes:\n- |\n  **Fixed** config validation to reject the internal-only `internal.istio.io/gateway-semantics` and\n  `internal.istio.io/service-account-name` annotations when set by users, matching the existing behavior for\n  the internal parent annotations. These annotations are generated internally by the Kubernetes Gateway API\n  controller and could otherwise be used to alter validation behavior or escalate privileges.\n  The",
+  "content_v2_sample": "apiVersion: release-notes/v2\n\nkind: security-fix\n\narea: security\n\nreleaseNotes:\n- |\n  **Fixed** config validation to reject the internal-only `internal.istio.io/gateway-semantics` and\n  `internal.istio.io/service-account-name` annotations when set by users, matching the existing behavior for\n  the internal parent annotations. These annotations are generated internally by the Kubernetes Gateway API\n  controller and could otherwise be used to alter validation behavior or escalate privileges.\n  The"
+}

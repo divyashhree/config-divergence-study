@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "src/platform/plugins/shared/data_view_management/test/scout/.meta/ui/parallel.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "8b471949f96c216636b54f8aafcd15e588d6a94807c2269c97bfb5f201772c36",
+    "content_hash_2": "27e6f22bb1f62636031462d17baeec49b2513dedb577d5b4fa591159e906f7b7",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"f944e4bd6f8b108ede97bd99a558d2e2f8ac5a0c\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"b67022d9b012554-700cbdee2f2b4ba\",\n      \"title\": \"Load ES data for data view management Scout tests\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\",\n        \"@local-serverless-search\",\n        \"@cloud-serverless-search\",\n        \"@local-serverless-observability_complete\",\n        \"@cloud-server",
+  "content_v2_sample": "{\n  \"sha1\": \"baa6938b30822c62ff26137b1e7888384c2a788e\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"b67022d9b012554-700cbdee2f2b4ba\",\n      \"title\": \"Load ES data for data view management Scout tests\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\",\n        \"@local-serverless-search\",\n        \"@cloud-serverless-search\",\n        \"@local-serverless-observability_complete\",\n        \"@cloud-server"
+}

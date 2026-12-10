@@ -1,0 +1,32 @@
+{
+  "n_events": 44,
+  "n_commits_exist": 44,
+  "n_date_matches_committer": 44,
+  "n_category_review_flags": 3,
+  "category_review_counts": {
+    "no_obvious_conflict": 41,
+    "config_files_present_but_labeled_unrelated": 2,
+    "title_reads_as_feature_but_labeled_corrective_fix": 1
+  },
+  "flagged": [
+    {
+      "source_id": "5751cab6b398c0390a0a0b27f6c3f33d46b79ce3",
+      "category": "unrelated",
+      "title": "Update docs to Cosign v3",
+      "category_review": "config_files_present_but_labeled_unrelated"
+    },
+    {
+      "source_id": "9ff5470ff4b7d8c92907824cd634941e60236526",
+      "category": "unrelated",
+      "title": "chart: add SPIFFE mTLS with an e2e test on SPIRE",
+      "category_review": "config_files_present_but_labeled_unrelated"
+    },
+    {
+      "source_id": "637c0edc01813ea9c2ae5140c56b3b929e2af1d7",
+      "category": "corrective_fix",
+      "title": "feat: opt-in SPIFFE mTLS for https backends",
+      "category_review": "title_reads_as_feature_but_labeled_corrective_fix"
+    }
+  ],
+  "method": "git cat-file + author/committer dates; category conflicts detected from title/body vs assigned label; PR bodies fetched from GitHub for 4 commits"
+}

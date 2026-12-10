@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/solutions/security/plugins/security_solution/test/scout/edr_artifacts/.meta/api/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "ac29c3e7f476c67b9bc61cfc2648b527e0e5b8ab668c77e673dbc66998fd4cba",
+    "content_hash_2": "860c0fefc156952c53e7da8c99c3a8e631112030859f7443e6588891df1b7b8a",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"932015ed23f920213b6b6c825f6c60edee84ed89\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"6a8f4a63d199255-71d9d97376276b4\",\n      \"title\": \"Endpoint artifact list ensure-created route (serverless read-only role) a viewer can ensure the endpoint exceptions list exists\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-serverless-security_complete\",\n        \"@cloud-serverless-security_complete\"\n      ],\n      \"location\": {\n        \"file\": ",
+  "content_v2_sample": "{\n  \"sha1\": \"fc2ceb3245235a2277d547d2e8b1fb52a28c0fd7\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"f5dfc643e9e3f7f-7110173ad329646\",\n      \"title\": \"Endpoint artifact changes bump the package policy revision creating and deleting a global trusted application bumps the revision\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\",\n        \"@local-serverless-security_complete\",\n        \"@cloud-serv"
+}

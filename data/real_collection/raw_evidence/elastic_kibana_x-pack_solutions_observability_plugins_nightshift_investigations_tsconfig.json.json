@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/solutions/observability/plugins/nightshift_investigations/tsconfig.json",
+    "commit_sha_1": "7949fb3e35afdc62fc8e8b8d28bcd9ab4c12bb37",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-09 17:13:40 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "8111c38ae28741dacbcdb48f230caaf7f162398a59d2335096b31056b741f881",
+    "content_hash_2": "0a45b967e505fcdc9f89bafab14d0b2929020f5917820604c33e7b16ca5298b6",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"extends\": \"@kbn/tsconfig-base/tsconfig.json\",\n  \"compilerOptions\": {\n    \"outDir\": \"target/types\"\n  },\n  \"include\": [\n    \"common/**/*\",\n    \"server/**/*\",\n    \"public/**/*\",\n    \"integration_tests/**/*\",\n    \"scripts/**/*\",\n    \"test/scout*/**/*\"\n  ],\n  \"exclude\": [\"target/**/*\"],\n  \"kbn_references\": [\n    \"@kbn/elastic-apps-common\",\n    \"@kbn/dev-cli-runner\",\n    \"@kbn/share-plugin\",\n    \"@kbn/deeplinks-observability\",\n    \"@kbn/nightshift-decision-trees\",\n    \"@kbn/nightshift-investigati",
+  "content_v2_sample": "{\n  \"extends\": \"@kbn/tsconfig-base/tsconfig.json\",\n  \"compilerOptions\": {\n    \"outDir\": \"target/types\"\n  },\n  \"include\": [\n    \"common/**/*\",\n    \"server/**/*\",\n    \"public/**/*\",\n    \"integration_tests/**/*\",\n    \"scripts/**/*\",\n    \"test/scout*/**/*\"\n  ],\n  \"exclude\": [\"target/**/*\"],\n  \"kbn_references\": [\n    \"@kbn/elastic-apps-common\",\n    \"@kbn/dev-cli-runner\",\n    \"@kbn/share-plugin\",\n    \"@kbn/deeplinks-observability\",\n    \"@kbn/nightshift-decision-trees\",\n    \"@kbn/nightshift-investigati"
+}

@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "helm/helm",
+    "repo_path": ".repo_cache\\helm\\helm",
+    "file_path": ".github/workflows/release.yml",
+    "commit_sha_1": "56199eb9f7b02729058e020d5d7c049322a1992b",
+    "commit_sha_2": "86612766c6fb617eabd73167832bd46c91390b04",
+    "timestamp_1": "2026-11-20 14:41:48 -0700",
+    "timestamp_2": "2026-10-25 18:19:58 -0600",
+    "content_hash_1": "e46a434db7aec779c322952975a16fed068b5c520741c62f261052c9fce356ea",
+    "content_hash_2": "cd13fe216d6f14bfacf8567e386f69dd86869076981d91ad85714503f41cf287",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "name: release\non:\n  create:\n    tags:\n      - v*\n  push:\n    branches:\n      - main\n\npermissions: read-all\n\n# Note the only differences between release and canary-release jobs are:\n# - only canary passes --overwrite flag\n# - the VERSION make variable passed to 'make dist checksum' is expected to\n#   be \"canary\" if the job is triggered by a push to \"main\" branch. If the\n#   job is triggered by a tag push, VERSION should be the tag ref.\njobs:\n  release:\n    if: startsWith(github.ref, 'refs/tags/v'",
+  "content_v2_sample": "name: release\non:\n  create:\n    tags:\n      - v*\n  push:\n    branches:\n      - main\n\npermissions: read-all\n\n# Note the only differences between release and canary-release jobs are:\n# - only canary passes --overwrite flag\n# - the VERSION make variable passed to 'make dist checksum' is expected to\n#   be \"canary\" if the job is triggered by a push to \"main\" branch. If the\n#   job is triggered by a tag push, VERSION should be the tag ref.\njobs:\n  release:\n    if: startsWith(github.ref, 'refs/tags/v'"
+}

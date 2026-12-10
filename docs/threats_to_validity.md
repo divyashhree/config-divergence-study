@@ -20,10 +20,10 @@
 - **Threat:** Intent classification (intentional vs accidental) is subjective.
 - **Mitigation:** Two independent reviewers with Cohen's kappa measurement. Annotation
   guide with worked examples. Adjudication process for disagreements.
-- **Observed Result:** Kappa paradox observed (κ=0.0 with 70% raw agreement) due to 
-  extreme label skew — nearly all observed divergences fall in typically-env-specific 
-  categories and are classified as intentional. This is itself a finding: in well-maintained
-  Helm charts, most configuration differences between environments are deliberate.
+- **Observed Result:** No human reliability estimate exists. A legacy 10-case file
+  (κ=0.0 with 70% raw agreement, no provenance) and AI-simulated labels are not results
+  and are quarantined under `data/quarantine/simulated_agreement/`. No kappa is reported
+  until two independent human reviewers complete the blank worksheets.
 
 ### Confounding Variables
 - **Threat:** Association between divergence and maintenance could be driven by project
@@ -31,8 +31,8 @@
 - **Mitigation:** Baseline maintenance rate computed as a control. Count regression includes
   repo-level controls (stars, contributors, age). Robustness checks with alternative
   specifications.
-- **Residual Risk:** With only 2 eligible repositories, regression analysis was not feasible.
-  Results are descriptive, not inferential.
+- **Residual Risk:** With only 1 eligible repository, confirmatory regression analysis is
+  not feasible. Results are descriptive or exploratory ($K=1$), not confirmatory.
 
 ### Temporal Ordering
 - **Threat:** Using future information to predict outcomes (data leakage).
@@ -87,13 +87,11 @@
 - **Recommended:** Future work should target ≥30 repositories with ≥100 divergences
   for meaningful regression analysis.
 
-### Kappa Paradox
-- **Threat:** Cohen's κ=0.0 despite 70% agreement is misleading if interpreted naively.
-- **Mitigation:** Kappa paradox explicitly documented. Occurs because reviewer A labels
-  all cases as "intentional" (reflecting that all observed divergences are in env-specific
-  categories), making expected agreement = observed agreement. The paradox itself is
-  informative: it suggests that in well-maintained charts, finding accidental divergences
-  is rare, which limits the applicability of intent classification schemes.
+### No Human Kappa
+- **Threat:** No human inter-rater reliability estimate exists yet.
+- **Mitigation:** No kappa is reported. Simulated agreement values were removed from
+  result files, the dashboard, and the paper. The blank two-reviewer worksheets are the
+  only route to a human kappa, which remains future work.
 
 ### Multiple Comparisons
 - **Threat:** Not applicable with current sample size, but would be relevant at scale.
@@ -111,6 +109,6 @@
 
 ### Tool Reliability
 - **Threat:** Bugs in parsing, classification, or analysis code.
-- **Mitigation:** 131 automated tests covering parsing, taxonomy, agreement, metrics,
+- **Mitigation:** 194 automated tests (1 skipped) covering parsing, taxonomy, agreement, metrics,
   longitudinal dataset construction, event categorization, deduplication, and 
   end-to-end pipeline execution. All tests pass.

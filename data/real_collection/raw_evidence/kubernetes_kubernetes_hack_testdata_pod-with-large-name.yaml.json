@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "kubernetes/kubernetes",
+    "repo_path": ".repo_cache\\kubernetes\\kubernetes",
+    "file_path": "hack/testdata/pod-with-large-name.yaml",
+    "commit_sha_1": "130b1951a44c2455682d25b8c1ae6c0b345dbc40",
+    "commit_sha_2": "e33f7a63a72e13c305cf53e54b474c74d51e8794",
+    "timestamp_1": "2026-12-06 07:05:11 -0500",
+    "timestamp_2": "2026-11-25 12:01:15 -0500",
+    "content_hash_1": "5cf1372d5512044ad319779faad4bbf6948163eeddda19cb1fe4135f2ab355e5",
+    "content_hash_2": "dc6a757106d747e438d0c296d7045862dbc73646f7ce2a527eaa260770fe004a",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "# Used for testing name truncation in kubectl expose\napiVersion: v1\nkind: Pod\nmetadata:\n  name: kubernetes-serve-hostname-testing-sixty-three-characters-in-length\n  labels:\n    name: kubernetes-serve-hostname\nspec:\n  containers:\n  - name: kubernetes-serve-hostname\n    image: registry.k8s.io/e2e-test-images/agnhost:2.68.0\n    command: [\"/agnhost\", \"serve-hostname\"]\n",
+  "content_v2_sample": "# Used for testing name truncation in kubectl expose\napiVersion: v1\nkind: Pod\nmetadata:\n  name: kubernetes-serve-hostname-testing-sixty-three-characters-in-length\n  labels:\n    name: kubernetes-serve-hostname\nspec:\n  containers:\n  - name: kubernetes-serve-hostname\n    image: registry.k8s.io/e2e-test-images/agnhost:2.67.0\n    command: [\"/agnhost\", \"serve-hostname\"]\n"
+}

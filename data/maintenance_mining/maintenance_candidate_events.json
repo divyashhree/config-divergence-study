@@ -1,0 +1,128 @@
+[
+  {
+    "divergence_id": "argoproj/argo-cd:helm:production:0",
+    "repo_id": "argoproj/argo-cd",
+    "config_path": "applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml",
+    "commit_sha": "b8e254411b07d1e15c5c455bbab03ccc40993e08",
+    "maintenance_events_found": 0,
+    "status": "pending_mining",
+    "notes": "Git access required to complete mining from actual repository clones"
+  },
+  {
+    "divergence_id": "argoproj/argo-cd:helm:2:1",
+    "repo_id": "argoproj/argo-cd",
+    "config_path": "reposerver\\repository\\testdata\\in-bounds-values-file-link\\values-2.yaml",
+    "commit_sha": "b8e254411b07d1e15c5c455bbab03ccc40993e08",
+    "maintenance_events_found": 0,
+    "status": "pending_mining",
+    "notes": "Git access required to complete mining from actual repository clones"
+  },
+  {
+    "divergence_id": "argoproj/argo-cd:helm:production:2",
+    "repo_id": "argoproj/argo-cd",
+    "config_path": "util\\helm\\testdata\\dependency\\values-production.yaml",
+    "commit_sha": "b8e254411b07d1e15c5c455bbab03ccc40993e08",
+    "maintenance_events_found": 0,
+    "status": "pending_mining",
+    "notes": "Git access required to complete mining from actual repository clones"
+  },
+  {
+    "divergence_id": "argoproj/argo-cd:helm:production:3",
+    "repo_id": "argoproj/argo-cd",
+    "config_path": "util\\helm\\testdata\\redis\\values-production.yaml",
+    "commit_sha": "b8e254411b07d1e15c5c455bbab03ccc40993e08",
+    "maintenance_events_found": 0,
+    "status": "pending_mining",
+    "notes": "Git access required to complete mining from actual repository clones"
+  },
+  {
+    "divergence_id": "fluxcd/flux2:helm:from.golden:0",
+    "repo_id": "fluxcd/flux2",
+    "config_path": "cmd\\flux\\testdata\\debug_helmrelease\\values-from.golden.yaml",
+    "commit_sha": "a5f89e58fdd6ee4e803ab1694c96f7e5b9983a9f",
+    "maintenance_events_found": 0,
+    "status": "pending_mining",
+    "notes": "Git access required to complete mining from actual repository clones"
+  },
+  {
+    "divergence_id": "fluxcd/flux2:helm:inline.golden:1",
+    "repo_id": "fluxcd/flux2",
+    "config_path": "cmd\\flux\\testdata\\debug_helmrelease\\values-inline.golden.yaml",
+    "commit_sha": "a5f89e58fdd6ee4e803ab1694c96f7e5b9983a9f",
+    "maintenance_events_found": 0,
+    "status": "pending_mining",
+    "notes": "Git access required to complete mining from actual repository clones"
+  },
+  {
+    "divergence_id": "stefanprodan/podinfo:helm:prod:0",
+    "repo_id": "stefanprodan/podinfo",
+    "config_path": "charts\\podinfo\\values-prod.yaml",
+    "commit_sha": "1846c91c241ceee4f026ebfd90120ceff269f287",
+    "maintenance_events_found": 0,
+    "status": "pending_mining",
+    "notes": "Git access required to complete mining from actual repository clones"
+  },
+  {
+    "divergence_id": "stefanprodan/podinfo:kustomize:dev:1",
+    "repo_id": "stefanprodan/podinfo",
+    "config_path": "overlays/dev",
+    "commit_sha": "1846c91c241ceee4f026ebfd90120ceff269f287",
+    "maintenance_events_found": 0,
+    "status": "pending_mining",
+    "notes": "Git access required to complete mining from actual repository clones"
+  },
+  {
+    "divergence_id": "stefanprodan/podinfo:kustomize:staging:2",
+    "repo_id": "stefanprodan/podinfo",
+    "config_path": "overlays/staging",
+    "commit_sha": "1846c91c241ceee4f026ebfd90120ceff269f287",
+    "maintenance_events_found": 0,
+    "status": "pending_mining",
+    "notes": "Git access required to complete mining from actual repository clones"
+  },
+  {
+    "divergence_id": "stefanprodan/podinfo:kustomize:production:3",
+    "repo_id": "stefanprodan/podinfo",
+    "config_path": "overlays/production",
+    "commit_sha": "1846c91c241ceee4f026ebfd90120ceff269f287",
+    "maintenance_events_found": 0,
+    "status": "pending_mining",
+    "notes": "Git access required to complete mining from actual repository clones"
+  },
+  {
+    "divergence_id": "kubernetes-sigs/kustomize:kustomize:staging:0",
+    "repo_id": "kubernetes-sigs/kustomize",
+    "config_path": "overlays/staging",
+    "commit_sha": "046e4a1610746b2c8223985b1190463f56c9f2f7",
+    "maintenance_events_found": 0,
+    "status": "pending_mining",
+    "notes": "Git access required to complete mining from actual repository clones"
+  },
+  {
+    "divergence_id": "kubernetes-sigs/kustomize:kustomize:production:1",
+    "repo_id": "kubernetes-sigs/kustomize",
+    "config_path": "overlays/production",
+    "commit_sha": "046e4a1610746b2c8223985b1190463f56c9f2f7",
+    "maintenance_events_found": 0,
+    "status": "pending_mining",
+    "notes": "Git access required to complete mining from actual repository clones"
+  },
+  {
+    "divergence_id": "kptdev/kpt:kustomize:prod:0",
+    "repo_id": "kptdev/kpt",
+    "config_path": "overlays/prod",
+    "commit_sha": "be2bb9213af8de9c75f3b2fd76bd23a3d823a54c",
+    "maintenance_events_found": 0,
+    "status": "pending_mining",
+    "notes": "Git access required to complete mining from actual repository clones"
+  },
+  {
+    "divergence_id": "kptdev/kpt:kustomize:dev:1",
+    "repo_id": "kptdev/kpt",
+    "config_path": "overlays/dev",
+    "commit_sha": "be2bb9213af8de9c75f3b2fd76bd23a3d823a54c",
+    "maintenance_events_found": 0,
+    "status": "pending_mining",
+    "notes": "Git access required to complete mining from actual repository clones"
+  }
+]

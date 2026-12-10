@@ -1,0 +1,129 @@
+{
+  "task_set_id": "configdrift_phase2_simulated_initial",
+  "annotation_date": "2026-12-10T02:35:15.896626",
+  "annotator_id": "heuristic_simulation",
+  "annotations": [
+    {
+      "item_id": "ITEM_7AE57450",
+      "original_id": "argoproj/argo-cd:helm:production:0",
+      "label": "accidental",
+      "confidence": "high",
+      "reasoning": "Divergence found in test/fixture path; likely infrastructure artifact",
+      "based_on_heuristic": true
+    },
+    {
+      "item_id": "ITEM_6A23AB99",
+      "original_id": "argoproj/argo-cd:helm:2:1",
+      "label": "accidental",
+      "confidence": "high",
+      "reasoning": "Divergence found in test/fixture path; likely infrastructure artifact",
+      "based_on_heuristic": true
+    },
+    {
+      "item_id": "ITEM_5FA1B039",
+      "original_id": "argoproj/argo-cd:helm:production:2",
+      "label": "accidental",
+      "confidence": "high",
+      "reasoning": "Divergence found in test/fixture path; likely infrastructure artifact",
+      "based_on_heuristic": true
+    },
+    {
+      "item_id": "ITEM_AC2345E6",
+      "original_id": "argoproj/argo-cd:helm:production:3",
+      "label": "accidental",
+      "confidence": "high",
+      "reasoning": "Divergence found in test/fixture path; likely infrastructure artifact",
+      "based_on_heuristic": true
+    },
+    {
+      "item_id": "ITEM_21B2E6EC",
+      "original_id": "fluxcd/flux2:helm:from.golden:0",
+      "label": "accidental",
+      "confidence": "high",
+      "reasoning": "Divergence found in test/fixture path; likely infrastructure artifact",
+      "based_on_heuristic": true
+    },
+    {
+      "item_id": "ITEM_33A2B45B",
+      "original_id": "fluxcd/flux2:helm:inline.golden:1",
+      "label": "accidental",
+      "confidence": "high",
+      "reasoning": "Divergence found in test/fixture path; likely infrastructure artifact",
+      "based_on_heuristic": true
+    },
+    {
+      "item_id": "ITEM_6DE5D54D",
+      "original_id": "stefanprodan/podinfo:helm:prod:0",
+      "label": "undetermined",
+      "confidence": "low",
+      "reasoning": "Insufficient context from path; requires content analysis",
+      "based_on_heuristic": true
+    },
+    {
+      "item_id": "ITEM_66B98193",
+      "original_id": "stefanprodan/podinfo:kustomize:dev:1",
+      "label": "undetermined",
+      "confidence": "low",
+      "reasoning": "Insufficient context from path; requires content analysis",
+      "based_on_heuristic": true
+    },
+    {
+      "item_id": "ITEM_7979C9E0",
+      "original_id": "stefanprodan/podinfo:kustomize:staging:2",
+      "label": "intentional",
+      "confidence": "medium",
+      "reasoning": "Version/image pinning typically intentional for environment stability",
+      "based_on_heuristic": true
+    },
+    {
+      "item_id": "ITEM_9913A34D",
+      "original_id": "stefanprodan/podinfo:kustomize:production:3",
+      "label": "undetermined",
+      "confidence": "low",
+      "reasoning": "Insufficient context from path; requires content analysis",
+      "based_on_heuristic": true
+    },
+    {
+      "item_id": "ITEM_D3EBFCFB",
+      "original_id": "kubernetes-sigs/kustomize:kustomize:staging:0",
+      "label": "intentional",
+      "confidence": "medium",
+      "reasoning": "Version/image pinning typically intentional for environment stability",
+      "based_on_heuristic": true
+    },
+    {
+      "item_id": "ITEM_6224B4B0",
+      "original_id": "kubernetes-sigs/kustomize:kustomize:production:1",
+      "label": "undetermined",
+      "confidence": "low",
+      "reasoning": "Insufficient context from path; requires content analysis",
+      "based_on_heuristic": true
+    },
+    {
+      "item_id": "ITEM_70AC3BFA",
+      "original_id": "kptdev/kpt:kustomize:prod:0",
+      "label": "undetermined",
+      "confidence": "low",
+      "reasoning": "Insufficient context from path; requires content analysis",
+      "based_on_heuristic": true
+    },
+    {
+      "item_id": "ITEM_EE5A755A",
+      "original_id": "kptdev/kpt:kustomize:dev:1",
+      "label": "undetermined",
+      "confidence": "low",
+      "reasoning": "Insufficient context from path; requires content analysis",
+      "based_on_heuristic": true
+    }
+  ],
+  "metadata": {
+    "total_items": 14,
+    "based_on_heuristics": true,
+    "note": "These annotations are simulated for validation. Real annotations will be collected from human reviewers.",
+    "label_distribution": {
+      "intentional": 2,
+      "accidental": 6,
+      "undetermined": 6
+    }
+  }
+}

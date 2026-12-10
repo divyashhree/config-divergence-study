@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "src/platform/plugins/shared/dashboard/tsconfig.json",
+    "commit_sha_1": "86b7ee6919a14e5c55a64e0bfd761f779887bd8e",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 06:13:57 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "ee13a6fc9a7513fa2f485d053374874c38b1d21eaab9e6da50164f45e46c48ee",
+    "content_hash_2": "2559ed43402e19f0c2212f5032f4005c5267c7a50bd5e0fec3f7a1ad7f907f56",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"extends\": \"@kbn/tsconfig-base/tsconfig.json\",\n  \"compilerOptions\": {\n    \"outDir\": \"target/types\"\n  },\n  \"include\": [\n    \"*.ts\",\n    \"common/**/*\",\n    \"public/**/*\",\n    \"server/**/*\",\n    \"test/scout/**/*\",\n    \"test/scout_oas_schema/**/*\",\n    \"test/scout_oas_schema/**/*.json\",\n    \"test/scout_anonymous_authc/**/*\",\n    \"test/scout_search_sessions/**/*\",\n    \"test/scout_test_plugins/**/*\"\n  ],\n  \"kbn_references\": [\n    \"@kbn/data-source\",\n    \"@kbn/search-sessions-management-plugin\",\n  ",
+  "content_v2_sample": "{\n  \"extends\": \"@kbn/tsconfig-base/tsconfig.json\",\n  \"compilerOptions\": {\n    \"outDir\": \"target/types\"\n  },\n  \"include\": [\n    \"*.ts\",\n    \"common/**/*\",\n    \"public/**/*\",\n    \"server/**/*\",\n    \"test/scout/**/*\",\n    \"test/scout_oas_schema/**/*\",\n    \"test/scout_oas_schema/**/*.json\",\n    \"test/scout_anonymous_authc/**/*\",\n    \"test/scout_search_sessions/**/*\",\n    \"test/scout_test_plugins/**/*\"\n  ],\n  \"kbn_references\": [\n    \"@kbn/data-source\",\n    \"@kbn/search-sessions-management-plugin\",\n  "
+}

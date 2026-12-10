@@ -1,0 +1,394 @@
+{
+  "phase": 2,
+  "stage": "complete_config_scan",
+  "date": "2026-12-10T04:40:35.809806",
+  "total_repos": 24,
+  "successfully_scanned": 19,
+  "scan_errors": 5,
+  "multi_env_repos": 6,
+  "single_env_repos": 13,
+  "suitable_repos": [
+    {
+      "repo_id": "argoproj/argo-cd",
+      "url": "https://github.com/argoproj/argo-cd",
+      "stars": 24787,
+      "language": "Go",
+      "configs": {
+        "helm_values": [
+          "applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml",
+          "reposerver\\repository\\testdata\\in-bounds-values-file-link\\values-2.yaml",
+          "util\\helm\\testdata\\dependency\\values-production.yaml",
+          "util\\helm\\testdata\\redis\\values-production.yaml"
+        ],
+        "helm_values_count": 4,
+        "kustomize_overlays": [],
+        "kustomize_overlays_count": 0,
+        "has_chart": true,
+        "has_helmfile": false
+      },
+      "multi_env": true,
+      "helm_values": 4,
+      "kustomize_overlays": 0
+    },
+    {
+      "repo_id": "helm/charts",
+      "url": "https://github.com/helm/charts",
+      "stars": 15392,
+      "language": "Go",
+      "configs": {
+        "helm_values": [
+          "stable\\external-dns\\values-production.yaml",
+          "stable\\magento\\values-production.yaml",
+          "stable\\mariadb\\values-production.yaml",
+          "stable\\mongodb\\values-production.yaml",
+          "stable\\nats\\values-production.yaml",
+          "stable\\nextcloud\\values-mariadb.yaml",
+          "stable\\postgresql\\values-production.yaml",
+          "stable\\rabbitmq\\values-production.yaml",
+          "stable\\redis\\values-production.yaml",
+          "stable\\wordpress\\values-production.yaml"
+        ],
+        "helm_values_count": 10,
+        "kustomize_overlays": [],
+        "kustomize_overlays_count": 0,
+        "has_chart": true,
+        "has_helmfile": false
+      },
+      "multi_env": true,
+      "helm_values": 10,
+      "kustomize_overlays": 0
+    },
+    {
+      "repo_id": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "stars": 8775,
+      "language": "Go",
+      "configs": {
+        "helm_values": [
+          "cmd\\flux\\testdata\\debug_helmrelease\\values-from.golden.yaml",
+          "cmd\\flux\\testdata\\debug_helmrelease\\values-inline.golden.yaml"
+        ],
+        "helm_values_count": 2,
+        "kustomize_overlays": [],
+        "kustomize_overlays_count": 0,
+        "has_chart": false,
+        "has_helmfile": false
+      },
+      "multi_env": true,
+      "helm_values": 2,
+      "kustomize_overlays": 0
+    },
+    {
+      "repo_id": "stefanprodan/podinfo",
+      "url": "https://github.com/stefanprodan/podinfo",
+      "stars": 6058,
+      "language": "Go",
+      "configs": {
+        "helm_values": [
+          "charts\\podinfo\\values-prod.yaml"
+        ],
+        "helm_values_count": 1,
+        "kustomize_overlays": [
+          "staging",
+          "dev",
+          "production"
+        ],
+        "kustomize_overlays_count": 3,
+        "has_chart": true,
+        "has_helmfile": false
+      },
+      "multi_env": true,
+      "helm_values": 1,
+      "kustomize_overlays": 3
+    },
+    {
+      "repo_id": "kubernetes-sigs/kustomize",
+      "url": "https://github.com/kubernetes-sigs/kustomize",
+      "stars": 12229,
+      "language": "Go",
+      "configs": {
+        "helm_values": [],
+        "helm_values_count": 0,
+        "kustomize_overlays": [
+          "staging",
+          "production"
+        ],
+        "kustomize_overlays_count": 2,
+        "has_chart": true,
+        "has_helmfile": false
+      },
+      "multi_env": true,
+      "helm_values": 0,
+      "kustomize_overlays": 2
+    },
+    {
+      "repo_id": "kptdev/kpt",
+      "url": "https://github.com/kptdev/kpt",
+      "stars": 1914,
+      "language": "Go",
+      "configs": {
+        "helm_values": [],
+        "helm_values_count": 0,
+        "kustomize_overlays": [
+          "dev",
+          "prod"
+        ],
+        "kustomize_overlays_count": 2,
+        "has_chart": false,
+        "has_helmfile": false
+      },
+      "multi_env": true,
+      "helm_values": 0,
+      "kustomize_overlays": 2
+    }
+  ],
+  "unsuitable_repos": [
+    {
+      "repo_id": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "stars": 30822,
+      "language": "Go",
+      "configs": {
+        "helm_values": [],
+        "helm_values_count": 0,
+        "kustomize_overlays": [],
+        "kustomize_overlays_count": 0,
+        "has_chart": true,
+        "has_helmfile": false
+      },
+      "multi_env": false,
+      "helm_values": 0,
+      "kustomize_overlays": 0
+    },
+    {
+      "repo_id": "goharbor/harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "stars": 30147,
+      "language": "Go",
+      "configs": {
+        "helm_values": [],
+        "helm_values_count": 0,
+        "kustomize_overlays": [],
+        "kustomize_overlays_count": 0,
+        "has_chart": true,
+        "has_helmfile": false
+      },
+      "multi_env": false,
+      "helm_values": 0,
+      "kustomize_overlays": 0
+    },
+    {
+      "repo_id": "verdaccio/verdaccio",
+      "url": "https://github.com/verdaccio/verdaccio",
+      "stars": 18042,
+      "language": "TypeScript",
+      "configs": {
+        "helm_values": [],
+        "helm_values_count": 0,
+        "kustomize_overlays": [],
+        "kustomize_overlays_count": 0,
+        "has_chart": false,
+        "has_helmfile": false
+      },
+      "multi_env": false,
+      "helm_values": 0,
+      "kustomize_overlays": 0
+    },
+    {
+      "repo_id": "bitnami/charts",
+      "url": "https://github.com/bitnami/charts",
+      "stars": 10443,
+      "language": "Go Template",
+      "configs": {
+        "helm_values": [
+          ".github\\workflows\\values-ascii-check.yml"
+        ],
+        "helm_values_count": 1,
+        "kustomize_overlays": [],
+        "kustomize_overlays_count": 0,
+        "has_chart": true,
+        "has_helmfile": false
+      },
+      "multi_env": false,
+      "helm_values": 1,
+      "kustomize_overlays": 0
+    },
+    {
+      "repo_id": "khuedoan/homelab",
+      "url": "https://github.com/khuedoan/homelab",
+      "stars": 9767,
+      "language": "HCL",
+      "configs": {
+        "helm_values": [],
+        "helm_values_count": 0,
+        "kustomize_overlays": [],
+        "kustomize_overlays_count": 0,
+        "has_chart": false,
+        "has_helmfile": false
+      },
+      "multi_env": false,
+      "helm_values": 0,
+      "kustomize_overlays": 0
+    },
+    {
+      "repo_id": "mikel-brostrom/boxmot",
+      "url": "https://github.com/mikel-brostrom/boxmot",
+      "stars": 8340,
+      "language": "Python",
+      "configs": {
+        "helm_values": [],
+        "helm_values_count": 0,
+        "kustomize_overlays": [],
+        "kustomize_overlays_count": 0,
+        "has_chart": true,
+        "has_helmfile": false
+      },
+      "multi_env": false,
+      "helm_values": 0,
+      "kustomize_overlays": 0
+    },
+    {
+      "repo_id": "kubevela/kubevela",
+      "url": "https://github.com/kubevela/kubevela",
+      "stars": 7935,
+      "language": "Go",
+      "configs": {
+        "helm_values": [
+          "pkg\\definition\\cuetest\\testdata\\golden\\component\\helmchart\\values-and-a-cache-key-pass-through.yaml"
+        ],
+        "helm_values_count": 1,
+        "kustomize_overlays": [],
+        "kustomize_overlays_count": 0,
+        "has_chart": true,
+        "has_helmfile": false
+      },
+      "multi_env": false,
+      "helm_values": 1,
+      "kustomize_overlays": 0
+    },
+    {
+      "repo_id": "prometheus-community/helm-charts",
+      "url": "https://github.com/prometheus-community/helm-charts",
+      "stars": 6243,
+      "language": "Mustache",
+      "configs": {
+        "helm_values": [],
+        "helm_values_count": 0,
+        "kustomize_overlays": [],
+        "kustomize_overlays_count": 0,
+        "has_chart": true,
+        "has_helmfile": false
+      },
+      "multi_env": false,
+      "helm_values": 0,
+      "kustomize_overlays": 0
+    },
+    {
+      "repo_id": "komodorio/helm-dashboard",
+      "url": "https://github.com/komodorio/helm-dashboard",
+      "stars": 5871,
+      "language": "TypeScript",
+      "configs": {
+        "helm_values": [],
+        "helm_values_count": 0,
+        "kustomize_overlays": [],
+        "kustomize_overlays_count": 0,
+        "has_chart": true,
+        "has_helmfile": false
+      },
+      "multi_env": false,
+      "helm_values": 0,
+      "kustomize_overlays": 0
+    },
+    {
+      "repo_id": "helmfile/helmfile",
+      "url": "https://github.com/helmfile/helmfile",
+      "stars": 5242,
+      "language": "Go",
+      "configs": {
+        "helm_values": [],
+        "helm_values_count": 0,
+        "kustomize_overlays": [],
+        "kustomize_overlays_count": 0,
+        "has_chart": true,
+        "has_helmfile": true
+      },
+      "multi_env": false,
+      "helm_values": 0,
+      "kustomize_overlays": 0
+    },
+    {
+      "repo_id": "arttor/helmify",
+      "url": "https://github.com/arttor/helmify",
+      "stars": 1743,
+      "language": "Go",
+      "configs": {
+        "helm_values": [],
+        "helm_values_count": 0,
+        "kustomize_overlays": [],
+        "kustomize_overlays_count": 0,
+        "has_chart": true,
+        "has_helmfile": false
+      },
+      "multi_env": false,
+      "helm_values": 0,
+      "kustomize_overlays": 0
+    },
+    {
+      "repo_id": "jeremykross/konstellate",
+      "url": "https://github.com/jeremykross/konstellate",
+      "stars": 1455,
+      "language": "Clojure",
+      "configs": {
+        "helm_values": [],
+        "helm_values_count": 0,
+        "kustomize_overlays": [],
+        "kustomize_overlays_count": 0,
+        "has_chart": false,
+        "has_helmfile": false
+      },
+      "multi_env": false,
+      "helm_values": 0,
+      "kustomize_overlays": 0
+    },
+    {
+      "repo_id": "learning-cloud-native-go/myapp",
+      "url": "https://github.com/learning-cloud-native-go/myapp",
+      "stars": 1104,
+      "language": "Go",
+      "configs": {
+        "helm_values": [],
+        "helm_values_count": 0,
+        "kustomize_overlays": [],
+        "kustomize_overlays_count": 0,
+        "has_chart": false,
+        "has_helmfile": false
+      },
+      "multi_env": false,
+      "helm_values": 0,
+      "kustomize_overlays": 0
+    }
+  ],
+  "errors": [
+    {
+      "repo_id": "loft-sh/vcluster",
+      "error": "Timeout"
+    },
+    {
+      "repo_id": "philippemerle/KubeDiagrams",
+      "error": "Timeout"
+    },
+    {
+      "repo_id": "kubeshop/monokle",
+      "error": "Timeout"
+    },
+    {
+      "repo_id": "zarf-dev/zarf",
+      "error": "Timeout"
+    },
+    {
+      "repo_id": "prom3theu5/aspirational-manifests",
+      "error": "Clone failed"
+    }
+  ]
+}

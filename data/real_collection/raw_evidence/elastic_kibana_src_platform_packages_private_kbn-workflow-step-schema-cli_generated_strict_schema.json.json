@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "src/platform/packages/private/kbn-workflow-step-schema-cli/generated/strict/schema.json",
+    "commit_sha_1": "593a7c570d8c75eed7b66ad3555a89c691f71c1e",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-09 17:03:06 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "68e93d8027a45a1c9ce65dc950084f7529d73cbcfff9d79c1511ee63712ef737",
+    "content_hash_2": "603bd6bbd0dafd149c9be979db0db92ea8dff8b24e6841ba1ae21c0defd8c27c",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"definitions\":{\"__schema0\":{\"anyOf\":[{\"$ref\":\"#/definitions/__workflowTemplateValue\"},{\"const\":\"1\",\"type\":\"string\"}]},\"__schema1\":{\"anyOf\":[{\"$ref\":\"#/definitions/__workflowTemplateValue\"},{\"maxLength\":1024,\"type\":\"string\"}]},\"__schema10\":{\"anyOf\":[{\"$ref\":\"#/definitions/__workflowTemplateValue\"},{\"description\":\"KQL condition that controls whether this step runs, e.g. \\\"steps.prev.output.status : 'success'\\\"\",\"mark",
+  "content_v2_sample": "{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"definitions\":{\"__schema0\":{\"anyOf\":[{\"$ref\":\"#/definitions/__workflowTemplateValue\"},{\"const\":\"1\",\"type\":\"string\"}]},\"__schema1\":{\"anyOf\":[{\"$ref\":\"#/definitions/__workflowTemplateValue\"},{\"maxLength\":1024,\"type\":\"string\"}]},\"__schema10\":{\"anyOf\":[{\"$ref\":\"#/definitions/__workflowTemplateValue\"},{\"description\":\"KQL condition that controls whether this step runs, e.g. \\\"steps.prev.output.status : 'success'\\\"\",\"mark"
+}

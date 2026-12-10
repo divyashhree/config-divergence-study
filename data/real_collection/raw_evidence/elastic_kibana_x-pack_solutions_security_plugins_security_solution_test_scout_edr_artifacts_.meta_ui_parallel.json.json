@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/solutions/security/plugins/security_solution/test/scout/edr_artifacts/.meta/ui/parallel.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "2dae2bb3dddf61c0e5e09c8f82c7c42e6ca1371e880268c90a417c81341e7b1d",
+    "content_hash_2": "a39eb65f6ca5920da7eadb210eee1572ff9f82406a275a9955a0c30a91c850b7",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"b54572d094c1e080dbe5ac43648c22da94f86515\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"10bea6e16965131-f0ef246bfe8ddaa\",\n      \"title\": \"Prepare Fleet for EDR artifact policy-tab tests\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [],\n      \"location\": {\n        \"file\": \"x-pack/solutions/security/plugins/security_solution/test/scout/edr_artifacts/ui/parallel_tests/global.setup.ts\",\n        \"line\": 5,\n        \"column\": 1\n      }\n    },\n    {\n      ",
+  "content_v2_sample": "{\n  \"sha1\": \"97f93bb55b0dc53224bcfbb93eccdb33751b321d\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"10bea6e16965131-f0ef246bfe8ddaa\",\n      \"title\": \"Prepare Fleet for EDR artifact policy-tab tests\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [],\n      \"location\": {\n        \"file\": \"x-pack/solutions/security/plugins/security_solution/test/scout/edr_artifacts/ui/parallel_tests/global.setup.ts\",\n        \"line\": 5,\n        \"column\": 1\n      }\n    },\n    {\n      "
+}

@@ -1,0 +1,278 @@
+═══════════════════════════════════════════════════════════════════════════════
+  ConfigDrift Research Explorer - Application Structure
+═══════════════════════════════════════════════════════════════════════════════
+
+PAGE LOAD: http://localhost:8501
+══════════════════════════════════════════════════════════════════════════════
+
+HEADER
+├─ Title: "ConfigDrift" (large, light typography)
+├─ Subtitle: "Research exploration of configuration divergences..."
+└─ Metric: "Empirical Divergences: 14"
+
+CONTENT AREA
+└─ Two Tabs: [Divergence Investigation] [Annotation Explorer]
+
+════════════════════════════════════════════════════════════════════════════════
+TAB 1: DIVERGENCE INVESTIGATION
+════════════════════════════════════════════════════════════════════════════════
+
+SECTION: Divergence Landscape
+┌─────────────────────────────────────────────────────────┐
+│ Four Key Metrics:                                       │
+│ ┌──────────┬──────────────┬────────────────┬──────────┐ │
+│ │   14     │       5      │       3        │    2     │ │
+│ │ Total    │  Repositories│ Configuration │ Environ. │ │
+│ │Divergence│              │ Tools          │ Types    │ │
+│ └──────────┴──────────────┴────────────────┴──────────┘ │
+└─────────────────────────────────────────────────────────┘
+
+VISUALIZATION: Repository × Tool Heatmap
+┌──────────────────────────────────────────────────────────┐
+│ Distribution by Repository and Tool                     │
+│                                                          │
+│ Large heatmap (350px height):                           │
+│ - X-axis: Configuration tools (helm, kustomize, etc.)  │
+│ - Y-axis: Repository names (5 repos)                   │
+│ - Color scale: Blue intensity = divergence count       │
+│ - Hover: Shows exact counts                            │
+│ - Data: 14 empirical divergences                       │
+└──────────────────────────────────────────────────────────┘
+
+SIDEBAR: Category Summary
+┌────────────────┐
+│ Category Summary│
+├────────────────┤
+│ Security:   7  │
+│ Persistence: 3 │
+│ Other:      4  │
+└────────────────┘
+
+SECTION: Investigate Divergences
+┌────────────────────────────────────────────────────────────┐
+│ Left Column: Refine    │   Right Column: Records          │
+├────────────────────────┼───────────────────────────────────┤
+│                        │                                   │
+│ Category Filter        │ Interactive Record List:          │
+│ ┌──────────────────┐   │ ┌─────────────────────────────┐   │
+│ │ All  ▼           │   │ │ 📌 argoproj/argo-cd · HELM │   │
+│ └──────────────────┘   │ │    · production             │   │
+│                        │ ├─────────────────────────────┤   │
+│ Tool Filter            │ │ 📌 fluxcd/flux2 · HELM      │   │
+│ ┌──────────────────┐   │ │    · from.golden            │   │
+│ │ All  ▼           │   │ ├─────────────────────────────┤   │
+│ └──────────────────┘   │ │ 📌 kubernetes/kubernetes    │   │
+│                        │ │    · KUSTOMIZE · prod       │   │
+│ Results: 14            │ │                             │   │
+│                        │ │ [Shows up to 20 records]    │   │
+│                        │ └─────────────────────────────┘   │
+└────────────────────────┴───────────────────────────────────┘
+
+SECTION: Divergence Details (when record selected)
+┌────────────────────────────────────────────────────────────┐
+│ Left Panel: Record Details │ Right Panel: Annotations     │
+├─────────────────────────────┼──────────────────────────────┤
+│                             │                              │
+│ Repository:                 │ Related Annotations          │
+│ ┌──────────────────────┐    │ (from demonstration dataset) │
+│ │ argoproj/argo-cd     │    │                              │
+│ └──────────────────────┘    │ Found 2 annotation(s):       │
+│                             │                              │
+│ Configuration Path:         │ 🟢 likely_intentional        │
+│ ┌──────────────────────┐    │    (high confidence)         │
+│ │ helm/values.yaml     │    │ Detailed rationale text...   │
+│ └──────────────────────┘    │                              │
+│                             │ 🔴 suspicious_review_needed  │
+│ Environment Pair:           │    (low confidence)          │
+│ production:staging          │ Another rationale preview... │
+│                             │                              │
+│ Category:                   │                              │
+│ security                    │                              │
+│                             │                              │
+└─────────────────────────────┴──────────────────────────────┘
+
+════════════════════════════════════════════════════════════════════════════════
+TAB 2: ANNOTATION EXPLORER
+════════════════════════════════════════════════════════════════════════════════
+
+SECTION: Annotation Landscape
+┌─────────────────────────────────────────────────────────┐
+│ Four Key Metrics:                                       │
+│ ┌──────────┬──────────┬──────────────┬──────────────┐  │
+│ │   164    │    8     │     133      │      7       │  │
+│ │ Total    │  High    │  Flagged for │   Unique     │  │
+│ │Annotations│Confidence│  Review      │ Categories   │  │
+│ └──────────┴──────────┴──────────────┴──────────────┘  │
+└─────────────────────────────────────────────────────────┘
+
+VISUALIZATION GRID: Four Charts
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│ Left Column (1.2 width):        Right Column (1.8 width):  │
+│                                                              │
+│ Chart 1: Classification         Chart 3: Category Dist.    │
+│ (Pie Chart)                     (Horizontal Bar)           │
+│ • Suspicious: 132               • unknown: 133             │
+│ • Accidental: 17                • security: 15             │
+│ • Intentional: 14               • persistence: 6           │
+│ • Ambiguous: 1                  • replica_scaling: 5       │
+│ Interactive legend              • resource_limits: 3       │
+│ Hover: exact counts             • feature_flag: 1          │
+│                                                              │
+│ Chart 2: Confidence             Chart 4: Resource Types    │
+│ (Vertical Bar)                  (Vertical Bar)             │
+│ • High: 8                       • Deployment: 45           │
+│ • Medium: 23                    • Service: 38              │
+│ • Low: 133                      • ConfigMap: 32            │
+│ Color-coded: green, amber, red  • StatefulSet: 28          │
+│ Hover: exact counts             • DaemonSet: 12            │
+│                                 • Other: 9                 │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+
+SECTION: Browse & Explore
+┌──────────────────────────────────────────────────────────────┐
+│ Search Box:                                                  │
+│ ┌────────────────────────────────────────────────────────┐  │
+│ │ Search by config path, rationale, or resource    │ All│  │
+│ └────────────────────────────────────────────────────────┘  │
+│ (Filters across config_path, rationale, resource_name)      │
+│                                                              │
+│ Annotation Browser Results:                                 │
+│ ┌────────────────────────────────────────────────────────┐  │
+│ │ 🟢 likely_intentional                                 │  │
+│ │ 📄 config/kustomization.yaml:spec.replicas           │  │
+│ │ 🏷️ Deployment/app-frontend                            │  │
+│ │          ✓ High    │ replica_scaling    │ View      │  │
+│ ├────────────────────────────────────────────────────────┤  │
+│ │ 🔴 suspicious_review_needed                           │  │
+│ │ 📄 helm/values.yaml:image.tag                         │  │
+│ │ 🏷️ StatefulSet/prometheus-server                      │  │
+│ │          ? Low     │ unknown            │ View      │  │
+│ ├────────────────────────────────────────────────────────┤  │
+│ │ 🟡 potentially_accidental                             │  │
+│ │ 📄 kustomize/base/deployment.yaml                     │  │
+│ │ 🏷️ ConfigMap/app-config                               │  │
+│ │          ~ Medium  │ persistence        │ View      │  │
+│ │                                                        │  │
+│ │ [Showing 10 of 164 results]                            │  │
+│ └────────────────────────────────────────────────────────┘  │
+│                                                              │
+│ Annotation badges:                                          │
+│ 🟢 Intentional  🟡 Accidental  🔴 Suspicious  🟣 Ambiguous │
+│ ✓ High  ~ Medium  ? Low (confidence)                        │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+
+════════════════════════════════════════════════════════════════════════════════
+GLOBAL DESIGN ELEMENTS
+════════════════════════════════════════════════════════════════════════════════
+
+Color Scheme:
+  • Primary: #0066cc (professional blue)
+  • Background: #fafafa → #f5f5f5 (subtle gradient)
+  • Text: #1a1a1a (dark), #666 (secondary), #888 (muted)
+  • Semantic:
+    - 🟢 #10b981 (intentional, high confidence)
+    - 🟡 #f59e0b (accidental, medium confidence)
+    - 🔴 #ef4444 (suspicious, low confidence)
+    - 🟣 #8b5cf6 (ambiguous)
+  • Borders: #e0e0e0 (light grey)
+
+Typography:
+  • Font Stack: -apple-system, BlinkMacSystemFont, 'Segoe UI'
+  • Sizes: H1 (2.5rem, 300) → H2 (1.5rem, 400) → H3 (1.1rem, 500)
+  • Letter-spacing: -0.02em (titles), -0.01em (subtitles)
+
+Interactions:
+  • Hover: Subtle shadow + border shift to primary blue
+  • Transitions: 150-200ms ease
+  • Selected: Light blue background + darker border
+  • Feedback: Clear visual states for all interactive elements
+
+Spacing:
+  • Section dividers: 2rem vertical
+  • Component margins: 1.2rem
+  • Card padding: 1.5rem
+  • Intentional white space throughout
+
+════════════════════════════════════════════════════════════════════════════════
+DATA FLOW
+════════════════════════════════════════════════════════════════════════════════
+
+User Opens Application
+    ↓
+Page Load:
+    • Load divergences (14 records) from divergences.csv
+    • Load annotations (164 records) from ai_provisional_labels.csv
+    • Cache data for performance
+    • Display header metrics
+    ↓
+Divergence Tab:
+    User Filters by Category/Tool
+        ↓
+    Record List Updates Live
+        ↓
+    User Clicks Divergence Record
+        ↓
+    Details Panel Loads
+        ↓
+    Related Annotations Fetched
+        ↓
+    Display Details + Related Annotations
+    ↓
+Annotation Tab:
+    Charts Display Distributions
+    User Types Search Query
+        ↓
+    Annotation List Filters Live
+    User Selects Classification Filter
+        ↓
+    Results Update
+        ↓
+    Browse Filtered Annotations
+
+════════════════════════════════════════════════════════════════════════════════
+RESPONSIVE BEHAVIOR
+════════════════════════════════════════════════════════════════════════════════
+
+Desktop (Full Width):
+  • Heatmap: Full width, 350px height
+  • Charts: 4-column grid (1.2 + 1.8 layout)
+  • Records: 2-column layout (filters + records)
+  • Optimal for wide screens
+
+Tablet/Mobile:
+  • Columns stack vertically
+  • Full-width record list
+  • Charts adjust proportionally
+  • Still readable and functional
+
+════════════════════════════════════════════════════════════════════════════════
+PERFORMANCE CHARACTERISTICS
+════════════════════════════════════════════════════════════════════════════════
+
+Load Time: < 2 seconds
+  • Data cached with @st.cache_data
+  • CSV parsing optimized
+  • No N+1 queries
+
+Interaction Latency: < 200ms
+  • Streamlit re-renders entire page
+  • Acceptable for research workflows
+  • Smooth enough for demonstrations
+
+Data Volume:
+  • 14 divergences + 164 annotations = small
+  • No performance issues at current scale
+  • Could handle 10x more without issues
+  • 100x would need optimization (database, pagination)
+
+Browser Support:
+  • Chrome, Firefox, Safari, Edge (all modern versions)
+  • Responsive design works on all screen sizes
+  • Plotly interactive charts supported universally
+
+════════════════════════════════════════════════════════════════════════════════
+END OF STRUCTURE DOCUMENT
+════════════════════════════════════════════════════════════════════════════════

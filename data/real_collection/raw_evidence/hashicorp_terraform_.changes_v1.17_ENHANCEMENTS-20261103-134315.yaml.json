@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "hashicorp/terraform",
+    "repo_path": ".repo_cache\\hashicorp\\terraform",
+    "file_path": ".changes/v1.17/ENHANCEMENTS-20261103-134315.yaml",
+    "commit_sha_1": "19b17fff16b04f9056c688c8c53f647f92113ea6",
+    "commit_sha_2": "b724b175783c1316919566c2835f279775f42f5d",
+    "timestamp_1": "2026-11-16 11:11:36 -0800",
+    "timestamp_2": "2026-11-03 13:44:54 -0800",
+    "content_hash_1": "7dcc2144c49f7b843233f49e63c02ca3a5808d89af6aa63e64cc648fad0e14e6",
+    "content_hash_2": "5950faba94519cb6f85b7318294eba14a6eb71001f03c51bd1462c190e85df71",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "kind: ENHANCEMENTS\nbody: 'query: Reduce time and memory used to render generated configuration in JSON output for large query results.'\ntime: 2026-11-03T13:43:15.901059-08:00\ncustom:\n    Issue: \"39489\"\n",
+  "content_v2_sample": "kind: ENHANCEMENTS\nbody: 'query: Improve performance and reduce allocations when generating configuration for large query results.'\ntime: 2026-11-03T13:43:15.901059-08:00\ncustom:\n    Issue: \"39489\"\n"
+}

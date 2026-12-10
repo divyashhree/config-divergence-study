@@ -147,9 +147,9 @@ def compute_agreement_report(
     """
     Generate an inter-rater reliability report from independent human annotations.
 
-    If `source_type` is present and not `'human'`, rejects simulated labels.
-    If fewer than 1 overlapping human-annotated pair exists, returns explicit
-    `status='pending_human_annotation'`.
+    Requires every input row to carry `source_type='human'` and requires two
+    distinct reviewer IDs. Anything else returns `status='pending_human_annotation'`
+    with no kappa. Simulated or unprovenanced labels must never produce a value.
     """
     if annotations.empty:
         return {
@@ -159,14 +159,24 @@ def compute_agreement_report(
         }
 
     human_df = annotations.copy()
-    if "source_type" in human_df.columns:
-        human_df = human_df[human_df["source_type"] == "human"]
-        if human_df.empty:
-            return {
-                "status": "pending_human_annotation",
-                "error": "No genuine human annotations found (synthetic annotations excluded)",
-                "n_cases": 0,
-            }
+    if "source_type" not in human_df.columns:
+        return {
+            "status": "pending_human_annotation",
+            "error": "Annotations lack source_type; provenance cannot be verified as human",
+            "n_cases": 0,
+        }
+    if not (human_df["source_type"].astype(str) == "human").all():
+        return {
+            "status": "pending_human_annotation",
+            "error": "Input contains non-human rows (simulated or unverified); kappa not computed",
+            "n_cases": 0,
+        }
+    if reviewer_a_id == reviewer_b_id:
+        return {
+            "status": "pending_human_annotation",
+            "error": "Reviewer IDs must be distinct",
+            "n_cases": 0,
+        }
 
     a_rows = human_df[human_df["reviewer_id"] == reviewer_a_id].drop_duplicates("divergence_id")
     b_rows = human_df[human_df["reviewer_id"] == reviewer_b_id].drop_duplicates("divergence_id")

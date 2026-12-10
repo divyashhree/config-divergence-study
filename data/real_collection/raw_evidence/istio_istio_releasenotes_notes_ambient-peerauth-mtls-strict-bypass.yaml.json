@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "releasenotes/notes/ambient-peerauth-mtls-strict-bypass.yaml",
+    "commit_sha_1": "944f5052a4bd1216c68be8c25d6fc5589f5b1794",
+    "commit_sha_2": "d7bcf1d434fc60556b8c62464b723a16663e1274",
+    "timestamp_1": "2026-12-08 17:16:29 -0700",
+    "timestamp_2": "2026-12-01 14:36:47 -0800",
+    "content_hash_1": "0a5bbbee82959521e7861df511c8095daf8253883993e76f1dd600f68a579cad",
+    "content_hash_2": "6c710e73c85a21422d05d36e2e92e39897e11a36f3746bdc49e133e62895663d",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: security\nissue: []\nreleaseNotes:\n  - |\n    **Fixed** an mTLS bypass in ambient mode where a port-level `STRICT`\n    `PeerAuthentication` could be left unenforced. An operator-precedence error caused\n    the mesh-wide `STRICT` check to be evaluated without the guard requiring the\n    workload-level mode to be unset, so a STRICT port on a workload whose top-level\n    mode was `PERMISSIVE` or `DISABLE`, in a namespace with no STRICT policy and u",
+  "content_v2_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: security\nissue: []\nreleaseNotes:\n  - |\n    **Fixed** an mTLS bypass in ambient mode where a port-level `STRICT`\n    `PeerAuthentication` could be left unenforced. An operator-precedence error caused\n    the mesh-wide `STRICT` check to be evaluated without the guard requiring the\n    workload-level mode to be unset, so a STRICT port on a workload whose top-level\n    mode was `PERMISSIVE` or `DISABLE`, in a namespace with no STRICT policy and u"
+}

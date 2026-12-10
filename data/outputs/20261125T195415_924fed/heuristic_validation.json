@@ -1,0 +1,23 @@
+{
+  "status": "not_estimable",
+  "reason": "Insufficient positive labels for publication (accidental: 0 items (threshold: 20), intentional: 2 items (threshold: 20))",
+  "threshold": 20,
+  "n_common_items": 2,
+  "class_counts": {
+    "intentional": 2
+  },
+  "note": "Counts only. The validation gate refused to compute precision, recall, or F1 because at least one positive class has fewer than 20 history labels. The L1 assessment is an automated heuristic, not a human label.",
+  "descriptive_confusion_counts": {
+    "intentional": {
+      "ambiguous": 0,
+      "insufficient_evidence": 0,
+      "likely_intentional": 2
+    },
+    "undetermined": {
+      "ambiguous": 153,
+      "insufficient_evidence": 1,
+      "likely_intentional": 8
+    }
+  },
+  "n_signatures_compared": 164
+}

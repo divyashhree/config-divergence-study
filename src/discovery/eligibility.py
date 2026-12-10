@@ -21,6 +21,7 @@ from typing import Any
 
 import pandas as pd
 
+from src.parsing.filters import filter_deployment_files
 from src.parsing.helm import discover_chart_directories, discover_env_values_files
 from src.parsing.kustomize import discover_kustomize_structures
 from src.storage.duckdb_store import save_table
@@ -92,6 +93,7 @@ def _find_first_multi_env_commit(
             files = list_files_at_commit(repo_path, sha)
         except Exception:
             return 0
+        files = filter_deployment_files(files)
         envs: set[str] = set()
         for cd in discover_chart_directories(repo_path, files):
             envs.update(discover_env_values_files(files, cd).keys())
@@ -247,8 +249,15 @@ def assess_eligibility(
     yaml_files = [f for f in file_list if f.endswith((".yaml", ".yml"))]
     assessment["config_file_count"] = len(yaml_files)
 
+    deployment_files = filter_deployment_files(file_list)
+    excluded_count = len(file_list) - len(deployment_files)
+    if excluded_count:
+        assessment["warnings"].append(
+            f"Excluded {excluded_count} test/example/vendor files from environment detection"
+        )
+
     # Helm charts
-    chart_dirs = discover_chart_directories(repo_path, file_list) if file_list else []
+    chart_dirs = discover_chart_directories(repo_path, deployment_files) if deployment_files else []
     assessment["charts_found"] = chart_dirs
     assessment["total_charts"] = len(chart_dirs)
 
@@ -256,7 +265,7 @@ def assess_eligibility(
     all_envs: set[str] = set()
     has_helm_defaults = False
     for cd in chart_dirs:
-        env_files = discover_env_values_files(file_list, cd)
+        env_files = discover_env_values_files(deployment_files, cd)
         if env_files:
             env_details[f"helm:{cd or 'root'}"] = {
                 "type": "helm",
@@ -265,11 +274,11 @@ def assess_eligibility(
             }
             all_envs.update(env_files.keys())
         default_v = f"{cd}/values.yaml" if cd else "values.yaml"
-        if default_v in file_list:
+        if default_v in deployment_files:
             has_helm_defaults = True
 
     # Kustomize overlays
-    kustomize_overlays = discover_kustomize_structures(file_list) if file_list else []
+    kustomize_overlays = discover_kustomize_structures(deployment_files) if deployment_files else []
     assessment["kustomize_overlays_found"] = [ov.root_name for ov in kustomize_overlays]
     for ov in kustomize_overlays:
         env_details[f"kustomize:{ov.root_name}"] = {

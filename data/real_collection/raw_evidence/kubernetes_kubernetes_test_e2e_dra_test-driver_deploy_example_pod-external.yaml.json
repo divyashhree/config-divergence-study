@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "kubernetes/kubernetes",
+    "repo_path": ".repo_cache\\kubernetes\\kubernetes",
+    "file_path": "test/e2e/dra/test-driver/deploy/example/pod-external.yaml",
+    "commit_sha_1": "130b1951a44c2455682d25b8c1ae6c0b345dbc40",
+    "commit_sha_2": "e33f7a63a72e13c305cf53e54b474c74d51e8794",
+    "timestamp_1": "2026-12-06 07:05:11 -0500",
+    "timestamp_2": "2026-11-25 12:01:15 -0500",
+    "content_hash_1": "dac9a434eadb1f149670bbd3fa51422e1913712d69776ac305fc5f019d394952",
+    "content_hash_2": "2597809029c69b4fcc259d864ea0ea49fdc379df10b66344d1304ae1043fc2cc",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "# One external resource claim, one pod, two containers.\n# One container uses resource, one does not.\napiVersion: resource.k8s.io/v1\nkind: ResourceClaim\nmetadata:\n  name: external-claim\nspec:\n  devices:\n    requests:\n    - name: my-device\n      exactly:\n        deviceClassName: example\n    config:\n    - opaque:\n        driver: test-driver.cdi.k8s.io\n        parameters:\n          a: b\n---\napiVersion: v1\nkind: Pod\nmetadata:\n  name: test-external-claim\nspec:\n  restartPolicy: Never\n  containers:\n  - ",
+  "content_v2_sample": "# One external resource claim, one pod, two containers.\n# One container uses resource, one does not.\napiVersion: resource.k8s.io/v1\nkind: ResourceClaim\nmetadata:\n  name: external-claim\nspec:\n  devices:\n    requests:\n    - name: my-device\n      exactly:\n        deviceClassName: example\n    config:\n    - opaque:\n        driver: test-driver.cdi.k8s.io\n        parameters:\n          a: b\n---\napiVersion: v1\nkind: Pod\nmetadata:\n  name: test-external-claim\nspec:\n  restartPolicy: Never\n  containers:\n  - "
+}

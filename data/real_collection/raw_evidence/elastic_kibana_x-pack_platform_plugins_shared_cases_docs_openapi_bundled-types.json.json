@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/shared/cases/docs/openapi/bundled-types.json",
+    "commit_sha_1": "9d1613396622d85af32a131d5639e81e754fadc6",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-09 16:20:50 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "bbb24fbcf4536fde3aa155f456cb6e4ccfc089f1c8103e4509cd49f94fc4457f",
+    "content_hash_2": "668670bfcabaca48a64490eaf2dbcf3db164553ebf8c2f7e840679e5edfb0fcd",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"openapi\": \"3.0.1\",\n  \"info\": {\n    \"title\": \"Cases\",\n    \"description\": \"OpenAPI schema for Cases endpoints\",\n    \"version\": \"0.1\",\n    \"contact\": {\n      \"name\": \"Cases Team\"\n    },\n    \"license\": {\n      \"name\": \"Elastic License 2.0\",\n      \"url\": \"https://www.elastic.co/licensing/elastic-license\"\n    }\n  },\n  \"servers\": [\n    {\n      \"url\": \"/\"\n    }\n  ],\n  \"tags\": [\n    {\n      \"name\": \"cases\",\n      \"description\": \"Case APIs enable you to open and track issues.\"\n    }\n  ],\n  \"paths\": {",
+  "content_v2_sample": "{\n  \"openapi\": \"3.0.1\",\n  \"info\": {\n    \"title\": \"Cases\",\n    \"description\": \"OpenAPI schema for Cases endpoints\",\n    \"version\": \"0.1\",\n    \"contact\": {\n      \"name\": \"Cases Team\"\n    },\n    \"license\": {\n      \"name\": \"Elastic License 2.0\",\n      \"url\": \"https://www.elastic.co/licensing/elastic-license\"\n    }\n  },\n  \"servers\": [\n    {\n      \"url\": \"/\"\n    }\n  ],\n  \"tags\": [\n    {\n      \"name\": \"cases\",\n      \"description\": \"Case APIs enable you to open and track issues.\"\n    }\n  ],\n  \"paths\": {"
+}

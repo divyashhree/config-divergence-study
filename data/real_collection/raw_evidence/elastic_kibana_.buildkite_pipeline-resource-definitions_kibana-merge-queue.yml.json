@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": ".buildkite/pipeline-resource-definitions/kibana-merge-queue.yml",
+    "commit_sha_1": "6c4e532d172011393f1ffdf82345e3ba3f6f712c",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 01:01:13 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "9b076799a0e2cc9195d77771d597960d6875714fde9c8631b9785a37e842b417",
+    "content_hash_2": "ecb1c7b1577b201e8220d74955e54f3f2669e4cbeefeb28134cacac62bbf61e9",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "# yaml-language-server: $schema=https://gist.githubusercontent.com/elasticmachine/988b80dae436cafea07d9a4a460a011d/raw/rre.schema.json\napiVersion: backstage.io/v1alpha1\nkind: Resource\nmetadata:\n  name: bk-kibana-merge-queue\n  description: 'Runs the fast (non-e2e) checks for each GitHub merge queue group before its PRs land'\n  links:\n    - url: 'https://buildkite.com/elastic/kibana-merge-queue'\n      title: Pipeline link\nspec:\n  type: buildkite-pipeline\n  owner: 'group:kibana-operations'\n  system",
+  "content_v2_sample": "# yaml-language-server: $schema=https://gist.githubusercontent.com/elasticmachine/988b80dae436cafea07d9a4a460a011d/raw/rre.schema.json\napiVersion: backstage.io/v1alpha1\nkind: Resource\nmetadata:\n  name: bk-kibana-merge-queue\n  description: 'Runs the fast (non-e2e) checks for each GitHub merge queue group before its PRs land'\n  links:\n    - url: 'https://buildkite.com/elastic/kibana-merge-queue'\n      title: Pipeline link\nspec:\n  type: buildkite-pipeline\n  owner: 'group:kibana-operations'\n  system"
+}

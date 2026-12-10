@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "src/platform/packages/private/kbn-workflow-step-schema-cli/generated/index.json",
+    "commit_sha_1": "593a7c570d8c75eed7b66ad3555a89c691f71c1e",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-09 17:03:06 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "b48acee411dce6df11b16e6281b5582ab3809c033bfa9bf606da74d602d80aa6",
+    "content_hash_2": "927633b5bf80141b4cdd46373aa238bcfb452765cb985294ca75888ae0650f52",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"connectorTypes\": [\n    \".1password\",\n    \".abuseipdb\",\n    \".active_directory\",\n    \".alienvault-otx\",\n    \".amazon_s3\",\n    \".ansible_controller\",\n    \".argocd\",\n    \".aws\",\n    \".aws_cloudwatch\",\n    \".aws_eks\",\n    \".aws_lambda\",\n    \".aws_rds\",\n    \".aws_ssm\",\n    \".aws_x_ray\",\n    \".azure-blob\",\n    \".azure_aks\",\n    \".azure_functions\",\n    \".azure_monitor\",\n    \".azure_sql\",\n    \".bedrock\",\n    \".bigquery\",\n    \".bitbucket\",\n    \".bitdefender_gravityzone\",\n    \".box\",\n    \".brave-sear",
+  "content_v2_sample": "{\n  \"connectorTypes\": [\n    \".1password\",\n    \".abuseipdb\",\n    \".active_directory\",\n    \".alienvault-otx\",\n    \".amazon_s3\",\n    \".ansible_controller\",\n    \".argocd\",\n    \".aws\",\n    \".aws_cloudwatch\",\n    \".aws_eks\",\n    \".aws_lambda\",\n    \".aws_rds\",\n    \".aws_ssm\",\n    \".aws_x_ray\",\n    \".azure-blob\",\n    \".azure_aks\",\n    \".azure_functions\",\n    \".azure_monitor\",\n    \".azure_sql\",\n    \".bedrock\",\n    \".bigquery\",\n    \".bitbucket\",\n    \".bitdefender_gravityzone\",\n    \".box\",\n    \".brave-sear"
+}

@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/private/feedback/tsconfig.json",
+    "commit_sha_1": "5ed1b67fcb0036fe45a6a87f4aa8ccd693c44dea",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-09 16:07:02 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "34ea6ef48cf6a23cafca9045e36e2ae603686292a28417f3d09f09c17bf804da",
+    "content_hash_2": "58181562f62ef484474faea937917cd7f3bba91221eea6c79b07ec65e44d383a",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"extends\": \"@kbn/tsconfig-base/tsconfig.json\",\n  \"compilerOptions\": {\n    \"outDir\": \"target/types\",\n  },\n  \"include\": [\n    \"public/**/*\",\n    \"server/**/*\",\n    \"common/**/*\"\n  ],\n  \"kbn_references\": [\n    \"@kbn/core\",\n    \"@kbn/cloud-plugin\",\n    \"@kbn/spaces-plugin\",\n    \"@kbn/telemetry-plugin\",\n    \"@kbn/config-schema\",\n    \"@kbn/projects-solutions-groups\",\n    \"@kbn/feedback-registry\",\n    \"@kbn/ui-feedback\",\n    \"@kbn/core-http-router-server-mocks\",\n    \"@kbn/react-kibana-mount\",\n    \"",
+  "content_v2_sample": "{\n  \"extends\": \"@kbn/tsconfig-base/tsconfig.json\",\n  \"compilerOptions\": {\n    \"outDir\": \"target/types\",\n  },\n  \"include\": [\n    \"public/**/*\",\n    \"server/**/*\",\n    \"common/**/*\"\n  ],\n  \"kbn_references\": [\n    \"@kbn/core\",\n    \"@kbn/cloud-plugin\",\n    \"@kbn/spaces-plugin\",\n    \"@kbn/telemetry-plugin\",\n    \"@kbn/config-schema\",\n    \"@kbn/feedback-registry\",\n    \"@kbn/ui-feedback\",\n    \"@kbn/core-http-router-server-mocks\",\n    \"@kbn/react-kibana-mount\",\n    \"@kbn/i18n\",\n    \"@kbn/core-http-router"
+}

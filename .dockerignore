@@ -1,0 +1,14 @@
+.git/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+data/repos/
+data/raw/
+data/checkpoints/
+data/logs/
+*.log
+.DS_Store
+Thumbs.db

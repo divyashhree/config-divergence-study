@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "prometheus/prometheus",
+    "repo_path": ".repo_cache\\prometheus\\prometheus",
+    "file_path": ".github/workflows/ci.yml",
+    "commit_sha_1": "e6fe850e27b2a30f1d74254ac62efa46df2f3fb3",
+    "commit_sha_2": "01a8d0869778874fbb48fc73675c1a154004b904",
+    "timestamp_1": "2026-12-03 22:16:09 +0100",
+    "timestamp_2": "2026-12-03 12:54:16 +0000",
+    "content_hash_1": "4efeb24879063b031286c1f3b40164256db9d9318f526bf361cbe9c9123f3d9c",
+    "content_hash_2": "d7c208849adccbd17e883f5e61743c712b80302c954d47cdc045a07c32449d15",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "---\nname: CI\non:\n  pull_request:\n  push:\n    branches: [main, 'release-*']\n    tags: ['v*']\n\npermissions:\n  contents: read\n\njobs:\n  test_go:\n    name: Go tests\n    runs-on: ubuntu-latest\n    container:\n      # Whenever the Go version is updated here, .promu.yml\n      # should also be updated.\n      image: quay.io/prometheus/golang-builder:1.27-base\n    steps:\n      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1\n        with:\n          persist-credentials: false\n      ",
+  "content_v2_sample": "---\nname: CI\non:\n  pull_request:\n  push:\n    branches: [main, 'release-*']\n    tags: ['v*']\n\npermissions:\n  contents: read\n\njobs:\n  test_go:\n    name: Go tests\n    runs-on: ubuntu-latest\n    container:\n      # Whenever the Go version is updated here, .promu.yml\n      # should also be updated.\n      image: quay.io/prometheus/golang-builder:1.27-base\n    steps:\n      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1\n        with:\n          persist-credentials: false\n      "
+}

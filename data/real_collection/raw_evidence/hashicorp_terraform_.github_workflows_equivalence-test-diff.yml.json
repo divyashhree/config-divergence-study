@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "hashicorp/terraform",
+    "repo_path": ".repo_cache\\hashicorp\\terraform",
+    "file_path": ".github/workflows/equivalence-test-diff.yml",
+    "commit_sha_1": "443ebd734f18bd3a2344e66ed6cadc5de184c6a4",
+    "commit_sha_2": "c887658e0c55939e0ca76bd9035944f1e47bf239",
+    "timestamp_1": "2026-12-01 08:30:45 +0000",
+    "timestamp_2": "2026-11-09 11:14:16 +0000",
+    "content_hash_1": "b6f7405efdd1b26572276c46e9d12fcfd00cd25ead67cc36743db11f1456f427",
+    "content_hash_2": "1679a16b4e8045c02fa7abe4edc7697cba17ec7d21249438232d3635a7c82702",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "name: equivalence-test-diff\n\non:\n  pull_request:\n    types:\n      - opened\n      - synchronize\n      - ready_for_review\n      - reopened\n\npermissions:\n  contents: read\n  pull-requests: write\n\njobs:\n  equivalence-test-diff:\n    name: \"Equivalence Test Diff\"\n    runs-on: ubuntu-latest\n\n    steps:\n      - name: Fetch source code\n        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1\n\n      - name: Determine Go version\n        id: go\n        uses: ./.github/actions/go-versi",
+  "content_v2_sample": "name: equivalence-test-diff\n\non:\n  pull_request:\n    types:\n      - opened\n      - synchronize\n      - ready_for_review\n      - reopened\n\npermissions:\n  contents: read\n  pull-requests: write\n\njobs:\n  equivalence-test-diff:\n    name: \"Equivalence Test Diff\"\n    runs-on: ubuntu-latest\n\n    steps:\n      - name: Fetch source code\n        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1\n\n      - name: Determine Go version\n        id: go\n        uses: ./.github/actions/go-versi"
+}

@@ -1,0 +1,38 @@
+{
+  "run_id": "20261210_113434_verify_collect",
+  "timestamp": "2026-12-10T11:42:33.829046",
+  "phase_1_verification": {
+    "candidates_checked": 15,
+    "verified": 5,
+    "verification_results_file": "D:\\config-divergence-study\\data\\outputs\\20261210_113434_verify_collect\\eligibility_verification.json"
+  },
+  "phase_2_collection": {
+    "repositories_processed": 5,
+    "total_divergences_collected": 19,
+    "divergences_file": "D:\\config-divergence-study\\data\\outputs\\20261210_113434_verify_collect\\collected_divergences.csv"
+  },
+  "phase_3_quality": {
+    "total_records": 19,
+    "missing_divergence_id": 0,
+    "missing_repo_id": 0,
+    "missing_config_path": 0,
+    "duplicate_divergence_ids": 2,
+    "unique_repos": 5,
+    "unique_tools": 2,
+    "tools": {
+      "helm": 12,
+      "kustomize": 7
+    },
+    "categories": {
+      "helm_values": 12,
+      "kustomize_overlay": 7
+    }
+  },
+  "output_directory": "D:\\config-divergence-study\\data\\outputs\\20261210_113434_verify_collect",
+  "next_steps": [
+    "Review verified repositories in eligibility_verification.json",
+    "Analyze collected divergences in collected_divergences.csv",
+    "Run quality checks with: python -m pytest tests/",
+    "Merge verified data with existing pilot dataset"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "task_set_id": "configdrift_phase2_ff4e1cc4",
+  "annotation_date": null,
+  "annotator_id": null,
+  "annotations": [
+    {
+      "item_id": "ITEM_????????",
+      "label": "intentional | accidental | undetermined",
+      "confidence": "high | medium | low",
+      "notes": "Optional notes/justification"
+    }
+  ],
+  "metadata": {
+    "total_items": 14,
+    "grouped_items": 0,
+    "annotation_guidelines": "See annotation_tasks.json for detailed instructions"
+  }
+}

@@ -1,0 +1,46 @@
+================================================================================
+                   CONFIGDRIFT PILOT DEMO - READY
+                            10-MINUTE WALKTHROUGH
+================================================================================
+
+STEP 1: TEST SUITE (2 min)
+─ Command: python -m pytest -q
+─ Output: 152 passed, 1 skipped, 1 warning in 12.50s
+
+STEP 2: PIPELINE STAGES 1-9 (2 min)
+─ File: data/outputs/20261209T220722_c25ece/divergences.csv
+─ Total: 9,778 divergences
+─ L1 Flags: 606 (0 flags), 892 (1), 6840 (2), 1440 (3)
+
+STEP 3: VALIDATION JSON (1 min)
+─ File: data/outputs/20261209T220722_c25ece/heuristic_validation.json
+─ Status: "not_estimable" (gate working correctly)
+─ Reason: 0 accidental labels (threshold: 20)
+
+STEP 4: ELIGIBILITY CSV (1 min)
+─ File: data/outputs/20261209T220722_c25ece/eligibility_assessment_step5.csv
+─ Result: 3 assessed, 1 eligible (podinfo)
+─ Exclusions: tutorials, insufficient environments, low commit count
+
+STEP 5A: LABELLING PROTOCOL (2 min)
+─ File: docs/labelling_protocol.md
+─ Intentional: 2 labels (hpa.enabled, redis.enabled)
+─ Accidental: 0 labels
+─ Undetermined: 162 labels (no explicit evidence)
+
+STEP 5B: VALIDATION GATE CODE (2 min)
+─ File: scripts/validate_labels.py
+─ Threshold: 20 items per class
+─ Gate logic: Refuse metrics if insufficient data
+─ Bootstrap: 95% CIs (1,000 resamples) when gate passes
+
+================================================================================
+KEY MESSAGE
+===========
+"This pilot is designed to refuse unreliable conclusions. All results shown
+are honest measurements, not invented data."
+
+================================================================================
+TOTAL TIME: 10 minutes
+STATUS: ✓ READY FOR LIVE DEMO
+================================================================================

@@ -1,0 +1,65 @@
+{
+  "phase": "Phase 2 - Multi-Repository Data Collection",
+  "timestamp": "2026-12-10 08:04:55.829987",
+  "total_divergences": 14,
+  "repositories": 5,
+  "environments": 7,
+  "configuration_tools": 2,
+  "test_fixture_divergences": 6,
+  "sample_adequacy": {
+    "by_repository": {
+      "total_observations": 14,
+      "total_groups": 5,
+      "mean_obs_per_group": 2.8,
+      "adequate_for_anova": false,
+      "adequate_for_chi_square": false,
+      "adequate_for_regression": false,
+      "limitations": {
+        "small_sample": true,
+        "imbalanced_groups": false,
+        "dependent_observations": "May exist - same repo/environment",
+        "selection_bias": "Repositories self-selected based on multi-env configs"
+      }
+    },
+    "by_environment": {
+      "total_observations": 14,
+      "total_groups": 7,
+      "mean_obs_per_group": 2.0,
+      "adequate_for_anova": false,
+      "adequate_for_chi_square": false,
+      "adequate_for_regression": false,
+      "limitations": {
+        "small_sample": true,
+        "imbalanced_groups": false,
+        "dependent_observations": "May exist - same repo/environment",
+        "selection_bias": "Repositories self-selected based on multi-env configs"
+      }
+    },
+    "by_tool": {
+      "total_observations": 14,
+      "total_groups": 2,
+      "mean_obs_per_group": 7.0,
+      "adequate_for_anova": false,
+      "adequate_for_chi_square": false,
+      "adequate_for_regression": false,
+      "limitations": {
+        "small_sample": true,
+        "imbalanced_groups": false,
+        "dependent_observations": "May exist - same repo/environment",
+        "selection_bias": "Repositories self-selected based on multi-env configs"
+      }
+    }
+  },
+  "research_questions": {
+    "answerable": 4,
+    "requires_annotation": 3,
+    "requires_maintenance_mining": 3,
+    "unanswerable": 2
+  },
+  "recommendations": [
+    "Prioritize annotation collection for 14 divergences",
+    "Filter out test/fixture divergences for production analysis",
+    "Phase 3 should focus on larger sample (> 100 divergences)",
+    "Consider longitudinal analysis (Phase 1 temporal + Phase 2 cross-repo)"
+  ]
+}

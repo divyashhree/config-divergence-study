@@ -1,0 +1,7 @@
+{
+  "status": "not_run",
+  "reason": "L1 heuristic flags not present in current pipeline outputs",
+  "details": "The classification stage that produces L1 flags (suspicious_flag column) has not been re-run with the current pipeline. Available outputs show old schema without L1 flags.",
+  "next_step": "Re-run pipeline stage 7 (heuristic classification) to populate L1 flags on all 164 divergence signatures, then apply validation gate.",
+  "gate": "If L1 flags exist and have <20 items in suspicious class, report 'not estimable'."
+}

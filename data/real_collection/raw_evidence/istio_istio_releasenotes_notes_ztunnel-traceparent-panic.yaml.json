@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "releasenotes/notes/ztunnel-traceparent-panic.yaml",
+    "commit_sha_1": "944f5052a4bd1216c68be8c25d6fc5589f5b1794",
+    "commit_sha_2": "d7bcf1d434fc60556b8c62464b723a16663e1274",
+    "timestamp_1": "2026-12-08 17:16:29 -0700",
+    "timestamp_2": "2026-12-01 14:36:47 -0800",
+    "content_hash_1": "70accabc13faa11757052f9c747d37302eb1bd33847ca4bdf841d185235de0b2",
+    "content_hash_2": "8ab2d9c7655bd52d0e1bffc58a4fcb0872010780a0600b53150ce94c1d730d95",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: security\nreleaseNotes:\n  - |\n    **Fixed** a crash in ztunnel where an inbound HBONE request with a malformed `traceparent` header caused an\n    index-out-of-bounds panic, dropping all streams on that connection. Invalid `traceparent` headers are now\n    ignored and a new trace ID is generated.\nsecurityNotes:\n  - |\n    __[CVE-2026-145365](https://nvd.nist.gov/vuln/detail/CVE-2026-145365)__ / __[GHSA-77vw-rg85-wx5x](https://github.com/istio/is",
+  "content_v2_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: security\nreleaseNotes:\n  - |\n    **Fixed** a crash in ztunnel where an inbound HBONE request with a malformed `traceparent` header caused an\n    index-out-of-bounds panic, dropping all streams on that connection. Invalid `traceparent` headers are now\n    ignored and a new trace ID is generated.\nsecurityNotes:\n  - |\n    __[GHSA-77vw-rg85-wx5x](https://github.com/istio/istio/security/advisories/GHSA-77vw-rg85-wx5x)__:\n    Ztunnel panicked when "
+}

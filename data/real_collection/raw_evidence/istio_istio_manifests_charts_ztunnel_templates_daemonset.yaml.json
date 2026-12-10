@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "manifests/charts/ztunnel/templates/daemonset.yaml",
+    "commit_sha_1": "7cfe59c5abf63e71158e78001d40430f10d564a6",
+    "commit_sha_2": "d7bcf1d434fc60556b8c62464b723a16663e1274",
+    "timestamp_1": "2026-12-08 16:00:29 +0500",
+    "timestamp_2": "2026-12-01 14:36:47 -0800",
+    "content_hash_1": "2ea9a3531e7aee7ba8ea704ebb3f304c1afab461fa36954345ce624d76f6f685",
+    "content_hash_2": "cd3ae43def300f2a782e9d12c95b3144289a8a7dcf647388ca175add6d6b135a",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{{- if or (eq .Values.resourceScope \"all\") (eq .Values.resourceScope \"namespace\") }}\napiVersion: apps/v1\nkind: DaemonSet\nmetadata:\n  name: {{ include \"ztunnel.release-name\" . }}\n  namespace: {{ .Release.Namespace | quote }}\n  labels:\n    app.kubernetes.io/name: ztunnel\n    {{- include \"istio.labels\" . | nindent 4}}\n    {{ with .Values.labels -}}{{ toYaml . | nindent 4}}{{ end }}\n  annotations:\n{{- if .Values.revision }}\n    {{- $annos := set $.Values.annotations \"istio.io/rev\" .Values.revision }",
+  "content_v2_sample": "{{- if or (eq .Values.resourceScope \"all\") (eq .Values.resourceScope \"namespace\") }}\napiVersion: apps/v1\nkind: DaemonSet\nmetadata:\n  name: {{ include \"ztunnel.release-name\" . }}\n  namespace: {{ .Release.Namespace | quote }}\n  labels:\n    app.kubernetes.io/name: ztunnel\n    {{- include \"istio.labels\" . | nindent 4}}\n    {{ with .Values.labels -}}{{ toYaml . | nindent 4}}{{ end }}\n  annotations:\n{{- if .Values.revision }}\n    {{- $annos := set $.Values.annotations \"istio.io/rev\" .Values.revision }"
+}

@@ -43,6 +43,11 @@ def build_analysis_dataset(
     snaps["_dt"] = snaps["commit_date"].apply(_ensure_datetime)
     snaps = snaps[snaps["_dt"].notna()].sort_values(["repo_id", "_dt"]).reset_index(drop=True)
 
+    # Fallback observation end when repository metadata is missing (e.g. single-repo
+    # mode). The latest known snapshot commit is the last date at which follow-up can
+    # be observed; treating it as a full window would overstate exposure.
+    snapshot_last_dates = snaps.groupby("repo_id")["_dt"].max().to_dict()
+
     ann_map: dict[str, str] = {}
     if resolved_annotations is not None and not resolved_annotations.empty:
         col = "final_label" if "final_label" in resolved_annotations.columns else "label"
@@ -66,6 +71,8 @@ def build_analysis_dataset(
         last_commit = None
         if not repo_info.empty:
             last_commit = _ensure_datetime(repo_info.iloc[0].get("last_commit_date"))
+        if last_commit is None:
+            last_commit = snapshot_last_dates.get(repo_id)
 
         if last_commit is not None:
             available_days = (last_commit - snapshot_date).days

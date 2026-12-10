@@ -1,0 +1,175 @@
+ConfigDrift Expansion v1 - Reviewer Annotation Template
+
+Each reviewer should independently annotate each candidate divergence:
+
+For each candidate, classify as:
+  - intentional: Configuration divergence is intentional/expected (different env, scaling, features)
+  - accidental: Configuration divergence appears unintended (copy-paste, misconfig)
+  - suspicious_unconfirmed: Divergence shows possible unintended drift but unclear without full context
+  - undetermined: Insufficient evidence to classify confidently
+
+Confidence: 1-5 scale
+  1 = Very uncertain, could easily be wrong
+  2 = Uncertain, significant doubt
+  3 = Moderate confidence, some uncertainty remains
+  4 = Confident, minor doubt
+  5 = Very confident, almost certain
+
+Rationale: 1-2 sentence explanation of your assessment and any evidence used.
+
+Example:
+
+candidate_id: k8s_001
+divergence_id: kubernetes/kubernetes:yaml:dev:staging:cluster/gce
+Category: intentional
+Confidence: 5
+Rationale: Documented staging vs production configurations in official GCE provider examples; 
+           different resource limits expected for different environments.
+
+---
+
+Candidates to annotate:
+
+Candidate: k8s_001
+  Repository: kubernetes/kubernetes
+  Tool: yaml
+  Environment: dev:staging
+  Collection Evidence: Documented staging vs production cluster configurations in GCE provider
+  Category (suggested): environment_specific_resource_limits
+
+  Your Assessment:
+    Category: _______________
+    Confidence: _____ (1-5)
+    Rationale: ______________________________________________
+
+Candidate: k8s_002
+  Repository: kubernetes/kubernetes
+  Tool: yaml
+  Environment: prod:scaling
+  Collection Evidence: High-scale configuration variant for large Kubernetes clusters
+  Category (suggested): scaling_resource_tuning
+
+  Your Assessment:
+    Category: _______________
+    Confidence: _____ (1-5)
+    Rationale: ______________________________________________
+
+Candidate: prom_001
+  Repository: prometheus/prometheus
+  Tool: yaml
+  Environment: dev:prod
+  Collection Evidence: Documented dev vs production Prometheus configurations with different scrape intervals
+  Category (suggested): environment_scrape_config
+
+  Your Assessment:
+    Category: _______________
+    Confidence: _____ (1-5)
+    Rationale: ______________________________________________
+
+Candidate: prom_002
+  Repository: prometheus/prometheus
+  Tool: yaml
+  Environment: staging:retention
+  Collection Evidence: Long-term retention configuration for archival Prometheus instances
+  Category (suggested): retention_policy_divergence
+
+  Your Assessment:
+    Category: _______________
+    Confidence: _____ (1-5)
+    Rationale: ______________________________________________
+
+Candidate: istio_001
+  Repository: istio/istio
+  Tool: yaml
+  Environment: canary:production
+  Collection Evidence: Canary deployment configuration vs production baseline in Istio samples
+  Category (suggested): canary_traffic_policy
+
+  Your Assessment:
+    Category: _______________
+    Confidence: _____ (1-5)
+    Rationale: ______________________________________________
+
+Candidate: istio_002
+  Repository: istio/istio
+  Tool: yaml
+  Environment: mTLS:permissive
+  Collection Evidence: Different mTLS policy enforcement levels for security/compatibility trade-offs
+  Category (suggested): security_policy_variation
+
+  Your Assessment:
+    Category: _______________
+    Confidence: _____ (1-5)
+    Rationale: ______________________________________________
+
+Candidate: kibana_001
+  Repository: elastic/kibana
+  Tool: json
+  Environment: dev:prod
+  Collection Evidence: Development vs production Kibana configuration with different host/port settings
+  Category (suggested): environment_connectivity
+
+  Your Assessment:
+    Category: _______________
+    Confidence: _____ (1-5)
+    Rationale: ______________________________________________
+
+Candidate: kibana_002
+  Repository: elastic/kibana
+  Tool: json
+  Environment: single-node:cluster
+  Collection Evidence: Single-node vs clustered Kibana deployment configurations
+  Category (suggested): deployment_topology
+
+  Your Assessment:
+    Category: _______________
+    Confidence: _____ (1-5)
+    Rationale: ______________________________________________
+
+Candidate: certmgr_001
+  Repository: jetstack/cert-manager
+  Tool: yaml
+  Environment: dev-selfsigned:prod-letsencrypt
+  Collection Evidence: Self-signed certificate issuer (dev) vs Let's Encrypt issuer (prod)
+  Category (suggested): certificate_provider_selection
+
+  Your Assessment:
+    Category: _______________
+    Confidence: _____ (1-5)
+    Rationale: ______________________________________________
+
+Candidate: certmgr_002
+  Repository: jetstack/cert-manager
+  Tool: yaml
+  Environment: staging:renewal-webhook
+  Collection Evidence: Webhook configuration for custom renewal/validation logic in production
+  Category (suggested): feature_webhook_integration
+
+  Your Assessment:
+    Category: _______________
+    Confidence: _____ (1-5)
+    Rationale: ______________________________________________
+
+Candidate: tf_001
+  Repository: hashicorp/terraform
+  Tool: hcl
+  Environment: dev:prod
+  Collection Evidence: Development vs production AWS Terraform configurations with different scaling/redundancy
+  Category (suggested): infrastructure_scaling
+
+  Your Assessment:
+    Category: _______________
+    Confidence: _____ (1-5)
+    Rationale: ______________________________________________
+
+Candidate: tf_002
+  Repository: hashicorp/terraform
+  Tool: hcl
+  Environment: regional:multi-region
+  Collection Evidence: Single-region vs multi-region AWS infrastructure configurations
+  Category (suggested): geographic_deployment
+
+  Your Assessment:
+    Category: _______________
+    Confidence: _____ (1-5)
+    Rationale: ______________________________________________

@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "helm/helm",
+    "repo_path": ".repo_cache\\helm\\helm",
+    "file_path": ".github/workflows/golangci-lint.yml",
+    "commit_sha_1": "56199eb9f7b02729058e020d5d7c049322a1992b",
+    "commit_sha_2": "86612766c6fb617eabd73167832bd46c91390b04",
+    "timestamp_1": "2026-11-20 14:41:48 -0700",
+    "timestamp_2": "2026-10-25 18:19:58 -0600",
+    "content_hash_1": "9da7ea2841fac5345c6f13797118e8adf544f4e439962415cc67d50c18cf3cd9",
+    "content_hash_2": "35c137a628cf9917a2912ad1911832a1f120c294cbbfcc0e7ed0ee54bea526ce",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "name: golangci-lint\n\non:\n  push:\n  pull_request:\n\npermissions:  \n  contents: read\n\njobs:\n  golangci:\n    name: golangci-lint\n    runs-on: ubuntu-latest\n    steps:\n      - name: Checkout\n        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # pin@v7.0.1\n      - name: Add variables to environment file\n        run: cat \".github/env\" >> \"$GITHUB_ENV\"\n      - name: Setup Go\n        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # pin@7.1.0\n        with:\n          go",
+  "content_v2_sample": "name: golangci-lint\n\non:\n  push:\n  pull_request:\n\npermissions:  \n  contents: read\n\njobs:\n  golangci:\n    name: golangci-lint\n    runs-on: ubuntu-latest\n    steps:\n      - name: Checkout\n        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # pin@v7.0.1\n      - name: Add variables to environment file\n        run: cat \".github/env\" >> \"$GITHUB_ENV\"\n      - name: Setup Go\n        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # pin@7.0.0\n        with:\n          go"
+}

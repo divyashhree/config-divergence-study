@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "releasenotes/notes/jwks-unbounded-response-dos.yaml",
+    "commit_sha_1": "944f5052a4bd1216c68be8c25d6fc5589f5b1794",
+    "commit_sha_2": "323fcd3afbb9fdc443e430093c478adaf34cdb86",
+    "timestamp_1": "2026-12-08 17:16:29 -0700",
+    "timestamp_2": "2026-12-02 23:44:51 +0100",
+    "content_hash_1": "9aabd879b99a12010b155e49b69ed6be35576457513a08585eaa1c82bfa30dbf",
+    "content_hash_2": "732e3c10fb2179253520d9bbf58c4f9dcec5e0fe8251ea6321ea264c4885b3fa",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: security\nissue: []\nreleaseNotes:\n  - |\n    **Fixed** an issue where istiod read JWKS and OpenID discovery HTTP responses without a size\n    limit, allowing a principal able to configure a `RequestAuthentication` to exhaust control-plane\n    memory. Responses are now bounded by `PILOT_JWKS_RESOLVER_MAX_RESPONSE_BYTES` (default 1 MiB).\nsecurityNotes:\n  - |\n    __[CVE-2026-145370](https://nvd.nist.gov/vuln/detail/CVE-2026-145370)__ / __[GHSA-7vw",
+  "content_v2_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: security\nissue: []\nreleaseNotes:\n  - |\n    **Fixed** an issue where istiod read JWKS and OpenID discovery HTTP responses without a size\n    limit, allowing a principal able to configure a `RequestAuthentication` to exhaust control-plane\n    memory. Responses are now bounded by `PILOT_JWKS_RESOLVER_MAX_RESPONSE_BYTES` (default 1 MiB).\nsecurityNotes:\n  - |\n    __[GHSA-7vw6-2xxx-fch6](https://github.com/istio/istio/security/advisories/GHSA-7vw6-"
+}

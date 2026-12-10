@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "operator/cmd/mesh/testdata/manifest-generate/output/pilot_cluster_trust_bundle.golden.yaml",
+    "commit_sha_1": "7cfe59c5abf63e71158e78001d40430f10d564a6",
+    "commit_sha_2": "d7bcf1d434fc60556b8c62464b723a16663e1274",
+    "timestamp_1": "2026-12-08 16:00:29 +0500",
+    "timestamp_2": "2026-12-01 14:36:47 -0800",
+    "content_hash_1": "eab816dc5410f1a6de5c484655354c66059b0e596a4f365e3d0d85d35567d9e7",
+    "content_hash_2": "ed9d530ae92e04a0087c2c33cebdb0adfe6d84ffe46507037969be959fb87518",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: apps/v1\nkind: DaemonSet\nmetadata:\n  annotations: {}\n  labels:\n    app.kubernetes.io/instance: istio\n    app.kubernetes.io/managed-by: Helm\n    app.kubernetes.io/name: ztunnel\n    app.kubernetes.io/part-of: istio\n    app.kubernetes.io/version: 1.0.0\n    helm.sh/chart: ztunnel-1.0.0\n  name: ztunnel\n  namespace: istio-system\nspec:\n  selector:\n    matchLabels:\n      app: ztunnel\n  template:\n    metadata:\n      annotations:\n        prometheus.io/port: \"15020\"\n        prometheus.io/scrape:",
+  "content_v2_sample": "apiVersion: apps/v1\nkind: DaemonSet\nmetadata:\n  annotations: {}\n  labels:\n    app.kubernetes.io/instance: istio\n    app.kubernetes.io/managed-by: Helm\n    app.kubernetes.io/name: ztunnel\n    app.kubernetes.io/part-of: istio\n    app.kubernetes.io/version: 1.0.0\n    helm.sh/chart: ztunnel-1.0.0\n  name: ztunnel\n  namespace: istio-system\nspec:\n  selector:\n    matchLabels:\n      app: ztunnel\n  template:\n    metadata:\n      annotations:\n        prometheus.io/port: \"15020\"\n        prometheus.io/scrape:"
+}

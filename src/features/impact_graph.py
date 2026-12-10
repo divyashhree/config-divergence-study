@@ -6,6 +6,7 @@ configuration paths, Kubernetes resources, environment overlays, and maintenance
 """
 
 from typing import Any
+import html
 import pandas as pd
 
 
@@ -233,13 +234,16 @@ def generate_svg_impact_graph(graph_data: dict[str, Any], width: int = 900, heig
         else:
             columns[NODE_CONFIG_PATH].append(n)
 
-    # Compute (x, y) coordinates
+    # Compute (x, y) coordinates with dynamic height so dense columns stay readable
+    max_col_nodes = max((len(v) for v in columns.values()), default=1)
+    effective_height = max(height, max_col_nodes * 32 + 90)
+
     col_x_offsets = {
-        NODE_ENVIRONMENT: 80,
-        NODE_FILE: 220,
-        NODE_DIVERGENCE: 380,
-        NODE_CONFIG_PATH: 540,
-        NODE_RESOURCE: 700,
+        NODE_ENVIRONMENT: 90,
+        NODE_FILE: 235,
+        NODE_DIVERGENCE: 395,
+        NODE_CONFIG_PATH: 555,
+        NODE_RESOURCE: 710,
         NODE_MAINTENANCE: 840,
     }
 
@@ -247,17 +251,17 @@ def generate_svg_impact_graph(graph_data: dict[str, Any], width: int = 900, heig
     for t, col_nodes in columns.items():
         x = col_x_offsets.get(t, 450)
         n_count = len(col_nodes)
-        y_step = (height - 80) / max(n_count, 1)
+        y_step = (effective_height - 90) / max(n_count, 1)
         for i, node in enumerate(col_nodes):
-            y = 50 + i * y_step + (y_step / 2 if n_count == 1 else 0)
-            pos[node["id"]] = (x, min(y, height - 30))
+            y = 55 + i * y_step + (y_step / 2 if n_count == 1 else 0)
+            pos[node["id"]] = (x, min(y, effective_height - 30))
 
     # Build SVG
     svg_lines = [
-        f'<svg width="100%" height="{height}" viewBox="0 0 {width} {height}" xmlns="http://www.w3.org/2000/svg" style="background:#0E1117; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;">',
+        f'<svg width="100%" height="{effective_height}" viewBox="0 0 {width} {effective_height}" xmlns="http://www.w3.org/2000/svg" style="background:#0f172a; border-radius:10px; font-family: Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;">',
         '<defs>',
         '  <marker id="arrow" viewBox="0 0 10 10" refX="16" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">',
-        '    <path d="M 0 0 L 10 5 L 0 10 z" fill="#555" />',
+        '    <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b" />',
         '  </marker>',
         '  <marker id="arrow-high" viewBox="0 0 10 10" refX="16" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">',
         '    <path d="M 0 0 L 10 5 L 0 10 z" fill="#FFD54F" />',
@@ -267,8 +271,8 @@ def generate_svg_impact_graph(graph_data: dict[str, Any], width: int = 900, heig
 
     # Draw column guide labels
     for t, x in col_x_offsets.items():
-        title = t.replace("_", " ").title().replace("Kubernetes", "K8s")
-        svg_lines.append(f'<text x="{x}" y="25" fill="#888" font-size="11" font-weight="bold" text-anchor="middle">{title}</text>')
+        title = html.escape(t.replace("_", " ").title().replace("Kubernetes", "K8s"))
+        svg_lines.append(f'<text x="{x}" y="25" fill="#94a3b8" font-size="11" font-weight="bold" text-anchor="middle">{title}</text>')
 
     # Draw edges
     for e in edges:
@@ -278,12 +282,12 @@ def generate_svg_impact_graph(graph_data: dict[str, Any], width: int = 900, heig
             x1, y1 = pos[src]
             x2, y2 = pos[dst]
             is_hl = e.get("is_highlighted", False)
-            color = "#FFD54F" if is_hl else ("#444" if e.get("type") == EDGE_TEMPORAL_ASSOCIATION else "#666")
-            width_val = "2.5" if is_hl else "1.0"
+            color = "#FFD54F" if is_hl else ("#475569" if e.get("type") == EDGE_TEMPORAL_ASSOCIATION else "#64748b")
+            width_val = "2.5" if is_hl else "1.1"
             stroke_dash = 'stroke-dasharray="4,4"' if e.get("type") in (EDGE_TEMPORAL_ASSOCIATION, EDGE_INFERRED) else ""
             marker = 'marker-end="url(#arrow-high)"' if is_hl else 'marker-end="url(#arrow)"'
-            tooltip = f'{e.get("label", "")} ({e.get("type")})'
-            svg_lines.append(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{color}" stroke-width="{width_val}" {stroke_dash} {marker}><title>{tooltip}</title></line>')
+            tooltip = html.escape(f'{e.get("label", "")} ({e.get("type")})')
+            svg_lines.append(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{color}" stroke-opacity="0.75" stroke-width="{width_val}" {stroke_dash} {marker}><title>{tooltip}</title></line>')
 
     # Draw nodes
     for n in nodes:
@@ -294,20 +298,20 @@ def generate_svg_impact_graph(graph_data: dict[str, Any], width: int = 900, heig
         t = n.get("type", NODE_CONFIG_PATH)
         fill = colors.get(t, "#888")
         is_hl = n.get("is_highlighted", False)
-        stroke = "#FFD54F" if is_hl else "#FFF"
-        stroke_width = "3" if is_hl else "1"
+        stroke = "#FFD54F" if is_hl else "#f8fafc"
+        stroke_width = "3" if is_hl else "1.2"
         radius = 9 if is_hl else 6
-        label = n.get("label", nid)
-        if len(label) > 16:
-            label = label[:14] + "…"
+        raw_label = str(n.get("label", nid))
+        short_label = raw_label[:16] + "…" if len(raw_label) > 18 else raw_label
+        label = html.escape(short_label)
 
-        tip = f"{n.get('label')} | Type: {t}"
+        tip = html.escape(f"{raw_label} | Type: {t}")
         svg_lines.append(f'<g transform="translate({x},{y})">')
         svg_lines.append(f'  <circle r="{radius}" fill="{fill}" stroke="{stroke}" stroke-width="{stroke_width}"><title>{tip}</title></circle>')
         text_anchor = "end" if x > width - 120 else ("start" if x < 120 else "middle")
         dy = -10 if text_anchor == "middle" else 3
         dx = -12 if text_anchor == "end" else (12 if text_anchor == "start" else 0)
-        svg_lines.append(f'  <text x="{dx}" y="{dy}" fill="{stroke}" font-size="9" text-anchor="{text_anchor}">{label}</text>')
+        svg_lines.append(f'  <text x="{dx}" y="{dy}" fill="{stroke}" font-size="9.5" text-anchor="{text_anchor}">{label}</text>')
         svg_lines.append('</g>')
 
     svg_lines.append('</svg>')

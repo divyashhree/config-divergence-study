@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "releasenotes/notes/stop-crashing-istiod-on-waypoint-address-collision.yaml",
+    "commit_sha_1": "944f5052a4bd1216c68be8c25d6fc5589f5b1794",
+    "commit_sha_2": "d7bcf1d434fc60556b8c62464b723a16663e1274",
+    "timestamp_1": "2026-12-08 17:16:29 -0700",
+    "timestamp_2": "2026-12-01 14:36:47 -0800",
+    "content_hash_1": "d1cdf5860ff013dd17f1137f2a3f2663641b605836b53c610f997f51a4513f13",
+    "content_hash_2": "17966b9908d9cd68aa4da2087978b707e6beeb635b2a6c7534020feccd88bb40",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: traffic-management\nreleaseNotes:\n  - |\n    **Fixed** a crash in istiod when the address of an IP-addressed waypoint was also claimed by another service\n    (for example, a `ServiceEntry` in a different namespace). Colliding addresses are now skipped with a warning\n    instead of panicking, which previously allowed a low-privileged tenant to crash the control plane. \n    See [CVE-2026-144420](https://nvd.nist.gov/vuln/detail/CVE-2026-144420) /",
+  "content_v2_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: traffic-management\nreleaseNotes:\n  - |\n    **Fixed** a crash in istiod when the address of an IP-addressed waypoint was also claimed by another service\n    (for example, a `ServiceEntry` in a different namespace). Colliding addresses are now skipped with a warning\n    instead of panicking, which previously allowed a low-privileged tenant to crash the control plane. \n    See [GHSA-7p2q-4xvg-vxc6](https://github.com/istio/istio/security/advisor"
+}

@@ -179,6 +179,15 @@
     "divergences_start": 163,
     "divergences_end": 164,
     "resolved_count": 0,
-    "maintenance_events": 44
-  }
+    "newly_introduced": 1,
+    "persistent": 163,
+    "maintenance_events": 44,
+    "finding": "163 of 164 unique divergence signatures persisted across the full 858-day observation window (100% right-censored). One new divergence was introduced at a mid-period snapshot. Zero resolution events were observed.",
+    "interpretation": "Configuration divergences in stefanprodan/podinfo are highly stable. The absence of resolution events means survival analysis (H5) cannot be estimated from this data alone."
+  },
+  "h5_status": "not_estimable",
+  "h6_status": "not_estimable",
+  "h5_note": "H5 (accidental divergences resolved sooner) requires >= 3 resolution events each for accidental and intentional categories. Observed: 0 resolution events across 164 tracked signatures over 858 days.",
+  "h6_note": "H6 (divergence introduction rate varies by environment pair) requires multi-repository longitudinal variance. Single-repository study with K=1 cluster is insufficient for inferential comparison.",
+  "scientific_note": "All 164 tracked divergence signatures were 100% right-censored at day 858. No divergences were resolved during the observation period. This is a genuine empirical finding: Helm-based multi-environment configuration divergences in this repository are structurally stable, not subject to active remediation."
 }

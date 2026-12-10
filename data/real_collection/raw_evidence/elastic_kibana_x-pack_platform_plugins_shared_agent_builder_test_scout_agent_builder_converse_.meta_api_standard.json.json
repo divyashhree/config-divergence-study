@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/shared/agent_builder/test/scout_agent_builder/converse/.meta/api/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "224889abd1ae8b28783df1e9180af42e7369c9aeac6c23293f97c2791e78dec4",
+    "content_hash_2": "3ac83ec6c64367c53c4ca28e5164ce9c73d5d3ca95c6fd0b778b47c1a0ee4b4c",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"8a8f5464452bdc2ea6655b88b6894021d361a7f1\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"48ab216d52a1644-c503fd972778af9\",\n      \"title\": \"Agent Builder \u00e2\u20ac\u201d conversation attachments API PUT origin updates attachment\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\",\n        \"@local-serverless-search\",\n        \"@cloud-serverless-search\"\n      ],\n      \"location\": {\n        \"file\": \"x-",
+  "content_v2_sample": "{\n  \"sha1\": \"946880e46ab8939ecb551078520e443bf3d737d7\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"48ab216d52a1644-c503fd972778af9\",\n      \"title\": \"Agent Builder \u00e2\u20ac\u201d conversation attachments API PUT origin updates attachment\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\",\n        \"@local-serverless-search\",\n        \"@cloud-serverless-search\"\n      ],\n      \"location\": {\n        \"file\": \"x-"
+}

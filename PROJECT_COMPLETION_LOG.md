@@ -1,8 +1,12 @@
 # ConfigDrift: Project Completion Log
 
+> **Superseded 2026-12-09.** See `AUDIT_STATUS_20261209.md`. The suite now has
+> 147 passing tests; simulated agreement is quarantined; human annotation and the
+> 8-cluster cohort remain outstanding.
+
 **Project Title:** ConfigDrift: Same App, Different Configs – An Empirical Study of Cross-Environment Configuration Divergence and Maintenance in Kubernetes Projects  
 **Date:** 2026-11-26  
-**Status:** Complete & Validated (131/131 Tests Passing, End-to-End Pipeline Verified)
+**Status:** Software Complete & Validated (147/147 Tests Passing, End-to-End Pipeline Verified); Empirical Study Pending Human Data
 
 ---
 

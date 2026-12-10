@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "manifests/charts/ztunnel/values.yaml",
+    "commit_sha_1": "7cfe59c5abf63e71158e78001d40430f10d564a6",
+    "commit_sha_2": "d7bcf1d434fc60556b8c62464b723a16663e1274",
+    "timestamp_1": "2026-12-08 16:00:29 +0500",
+    "timestamp_2": "2026-12-01 14:36:47 -0800",
+    "content_hash_1": "0194e389550179557d598c6970f084fd049da4ee2cdae340053857b7f147306f",
+    "content_hash_2": "42e72aea5e68ab16b04134c701ac79f41dd4ab0c783ae3c7857ac340952b1a3c",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "# \"_internal_defaults_do_not_set\" is a workaround for Helm limitations. Users should NOT set \"._internal_defaults_do_not_set\" explicitly, but rather directly set the fields internally.\n# For instance, instead of `--set _internal_defaults_do_not_set.foo=bar``, just set `--set foo=bar`.\n_internal_defaults_do_not_set:\n  # Hub to pull from. Image will be `Hub/Image:Tag-Variant`\n  hub: registry.istio.io/testing\n  # Tag to pull from. Image will be `Hub/Image:Tag-Variant`\n  tag: latest\n  # Variant to p",
+  "content_v2_sample": "# \"_internal_defaults_do_not_set\" is a workaround for Helm limitations. Users should NOT set \"._internal_defaults_do_not_set\" explicitly, but rather directly set the fields internally.\n# For instance, instead of `--set _internal_defaults_do_not_set.foo=bar``, just set `--set foo=bar`.\n_internal_defaults_do_not_set:\n  # Hub to pull from. Image will be `Hub/Image:Tag-Variant`\n  hub: registry.istio.io/testing\n  # Tag to pull from. Image will be `Hub/Image:Tag-Variant`\n  tag: latest\n  # Variant to p"
+}

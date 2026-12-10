@@ -1,0 +1,396 @@
+[
+  {
+    "item_id": "ITEM_7AE57450",
+    "original_id": "argoproj/argo-cd:helm:production:0",
+    "repository": "argoproj/argo-cd",
+    "configuration_tool": "helm",
+    "environment_name": "production",
+    "config_path": "applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml",
+    "category": "environment_specific",
+    "source": "helm_values",
+    "heuristic_classification": {
+      "likely_intent": "unintended_test_divergence",
+      "impact_level": "low",
+      "operational_category": "test_or_example",
+      "heuristic_flags": [
+        "test_fixture_path"
+      ],
+      "confidence": "medium"
+    },
+    "context": {
+      "description": "Helm configuration divergence between environments in argoproj/argo-cd",
+      "question": "Is this divergence intentional, accidental, or undetermined?"
+    },
+    "label_options": {
+      "intentional": "Divergence is intentional (deliberately maintained across environments)",
+      "accidental": "Divergence is accidental (unintended/unnoticed difference)",
+      "undetermined": "Cannot determine from available information"
+    },
+    "annotator_instructions": "\nReview the divergence details above. Based on your understanding of the repository,\nconfiguration tool, and environment names, classify the divergence as:\n\nINTENTIONAL: The divergence appears to be intentional. Examples:\n  - Security hardening in production vs relaxed settings in dev/test\n  - Performance tuning (resource limits, replicas) for production scale\n  - Feature flags enabled only in specific environments\n  - Debug logging disabled in production\n\nACCIDENTAL: The divergence appears to be accidental. Examples:\n  - Test fixture values deployed to production\n  - Local development settings not reverted before commit\n  - Copy-paste errors with environment-specific values\n  - Values that should have been parameterized\n\nUNDETERMINED: You cannot determine intentionality from the information provided.\n  - The difference could plausibly be either intentional or accidental\n  - Requires additional context (commit history, PR review, team documentation)\n"
+  },
+  {
+    "item_id": "ITEM_6A23AB99",
+    "original_id": "argoproj/argo-cd:helm:2:1",
+    "repository": "argoproj/argo-cd",
+    "configuration_tool": "helm",
+    "environment_name": "2",
+    "config_path": "reposerver\\repository\\testdata\\in-bounds-values-file-link\\values-2.yaml",
+    "category": "environment_specific",
+    "source": "helm_values",
+    "heuristic_classification": {
+      "likely_intent": "unintended_test_divergence",
+      "impact_level": "low",
+      "operational_category": "test_or_example",
+      "heuristic_flags": [
+        "test_fixture_path"
+      ],
+      "confidence": "medium"
+    },
+    "context": {
+      "description": "Helm configuration divergence between environments in argoproj/argo-cd",
+      "question": "Is this divergence intentional, accidental, or undetermined?"
+    },
+    "label_options": {
+      "intentional": "Divergence is intentional (deliberately maintained across environments)",
+      "accidental": "Divergence is accidental (unintended/unnoticed difference)",
+      "undetermined": "Cannot determine from available information"
+    },
+    "annotator_instructions": "\nReview the divergence details above. Based on your understanding of the repository,\nconfiguration tool, and environment names, classify the divergence as:\n\nINTENTIONAL: The divergence appears to be intentional. Examples:\n  - Security hardening in production vs relaxed settings in dev/test\n  - Performance tuning (resource limits, replicas) for production scale\n  - Feature flags enabled only in specific environments\n  - Debug logging disabled in production\n\nACCIDENTAL: The divergence appears to be accidental. Examples:\n  - Test fixture values deployed to production\n  - Local development settings not reverted before commit\n  - Copy-paste errors with environment-specific values\n  - Values that should have been parameterized\n\nUNDETERMINED: You cannot determine intentionality from the information provided.\n  - The difference could plausibly be either intentional or accidental\n  - Requires additional context (commit history, PR review, team documentation)\n"
+  },
+  {
+    "item_id": "ITEM_5FA1B039",
+    "original_id": "argoproj/argo-cd:helm:production:2",
+    "repository": "argoproj/argo-cd",
+    "configuration_tool": "helm",
+    "environment_name": "production",
+    "config_path": "util\\helm\\testdata\\dependency\\values-production.yaml",
+    "category": "environment_specific",
+    "source": "helm_values",
+    "heuristic_classification": {
+      "likely_intent": "unintended_test_divergence",
+      "impact_level": "low",
+      "operational_category": "test_or_example",
+      "heuristic_flags": [
+        "test_fixture_path"
+      ],
+      "confidence": "medium"
+    },
+    "context": {
+      "description": "Helm configuration divergence between environments in argoproj/argo-cd",
+      "question": "Is this divergence intentional, accidental, or undetermined?"
+    },
+    "label_options": {
+      "intentional": "Divergence is intentional (deliberately maintained across environments)",
+      "accidental": "Divergence is accidental (unintended/unnoticed difference)",
+      "undetermined": "Cannot determine from available information"
+    },
+    "annotator_instructions": "\nReview the divergence details above. Based on your understanding of the repository,\nconfiguration tool, and environment names, classify the divergence as:\n\nINTENTIONAL: The divergence appears to be intentional. Examples:\n  - Security hardening in production vs relaxed settings in dev/test\n  - Performance tuning (resource limits, replicas) for production scale\n  - Feature flags enabled only in specific environments\n  - Debug logging disabled in production\n\nACCIDENTAL: The divergence appears to be accidental. Examples:\n  - Test fixture values deployed to production\n  - Local development settings not reverted before commit\n  - Copy-paste errors with environment-specific values\n  - Values that should have been parameterized\n\nUNDETERMINED: You cannot determine intentionality from the information provided.\n  - The difference could plausibly be either intentional or accidental\n  - Requires additional context (commit history, PR review, team documentation)\n"
+  },
+  {
+    "item_id": "ITEM_AC2345E6",
+    "original_id": "argoproj/argo-cd:helm:production:3",
+    "repository": "argoproj/argo-cd",
+    "configuration_tool": "helm",
+    "environment_name": "production",
+    "config_path": "util\\helm\\testdata\\redis\\values-production.yaml",
+    "category": "environment_specific",
+    "source": "helm_values",
+    "heuristic_classification": {
+      "likely_intent": "unintended_test_divergence",
+      "impact_level": "low",
+      "operational_category": "test_or_example",
+      "heuristic_flags": [
+        "test_fixture_path"
+      ],
+      "confidence": "medium"
+    },
+    "context": {
+      "description": "Helm configuration divergence between environments in argoproj/argo-cd",
+      "question": "Is this divergence intentional, accidental, or undetermined?"
+    },
+    "label_options": {
+      "intentional": "Divergence is intentional (deliberately maintained across environments)",
+      "accidental": "Divergence is accidental (unintended/unnoticed difference)",
+      "undetermined": "Cannot determine from available information"
+    },
+    "annotator_instructions": "\nReview the divergence details above. Based on your understanding of the repository,\nconfiguration tool, and environment names, classify the divergence as:\n\nINTENTIONAL: The divergence appears to be intentional. Examples:\n  - Security hardening in production vs relaxed settings in dev/test\n  - Performance tuning (resource limits, replicas) for production scale\n  - Feature flags enabled only in specific environments\n  - Debug logging disabled in production\n\nACCIDENTAL: The divergence appears to be accidental. Examples:\n  - Test fixture values deployed to production\n  - Local development settings not reverted before commit\n  - Copy-paste errors with environment-specific values\n  - Values that should have been parameterized\n\nUNDETERMINED: You cannot determine intentionality from the information provided.\n  - The difference could plausibly be either intentional or accidental\n  - Requires additional context (commit history, PR review, team documentation)\n"
+  },
+  {
+    "item_id": "ITEM_21B2E6EC",
+    "original_id": "fluxcd/flux2:helm:from.golden:0",
+    "repository": "fluxcd/flux2",
+    "configuration_tool": "helm",
+    "environment_name": "from.golden",
+    "config_path": "cmd\\flux\\testdata\\debug_helmrelease\\values-from.golden.yaml",
+    "category": "environment_specific",
+    "source": "helm_values",
+    "heuristic_classification": {
+      "likely_intent": "unintended_test_divergence",
+      "impact_level": "low",
+      "operational_category": "test_or_example",
+      "heuristic_flags": [
+        "test_fixture_path"
+      ],
+      "confidence": "medium"
+    },
+    "context": {
+      "description": "Helm configuration divergence between environments in fluxcd/flux2",
+      "question": "Is this divergence intentional, accidental, or undetermined?"
+    },
+    "label_options": {
+      "intentional": "Divergence is intentional (deliberately maintained across environments)",
+      "accidental": "Divergence is accidental (unintended/unnoticed difference)",
+      "undetermined": "Cannot determine from available information"
+    },
+    "annotator_instructions": "\nReview the divergence details above. Based on your understanding of the repository,\nconfiguration tool, and environment names, classify the divergence as:\n\nINTENTIONAL: The divergence appears to be intentional. Examples:\n  - Security hardening in production vs relaxed settings in dev/test\n  - Performance tuning (resource limits, replicas) for production scale\n  - Feature flags enabled only in specific environments\n  - Debug logging disabled in production\n\nACCIDENTAL: The divergence appears to be accidental. Examples:\n  - Test fixture values deployed to production\n  - Local development settings not reverted before commit\n  - Copy-paste errors with environment-specific values\n  - Values that should have been parameterized\n\nUNDETERMINED: You cannot determine intentionality from the information provided.\n  - The difference could plausibly be either intentional or accidental\n  - Requires additional context (commit history, PR review, team documentation)\n"
+  },
+  {
+    "item_id": "ITEM_33A2B45B",
+    "original_id": "fluxcd/flux2:helm:inline.golden:1",
+    "repository": "fluxcd/flux2",
+    "configuration_tool": "helm",
+    "environment_name": "inline.golden",
+    "config_path": "cmd\\flux\\testdata\\debug_helmrelease\\values-inline.golden.yaml",
+    "category": "environment_specific",
+    "source": "helm_values",
+    "heuristic_classification": {
+      "likely_intent": "unintended_test_divergence",
+      "impact_level": "low",
+      "operational_category": "test_or_example",
+      "heuristic_flags": [
+        "test_fixture_path"
+      ],
+      "confidence": "medium"
+    },
+    "context": {
+      "description": "Helm configuration divergence between environments in fluxcd/flux2",
+      "question": "Is this divergence intentional, accidental, or undetermined?"
+    },
+    "label_options": {
+      "intentional": "Divergence is intentional (deliberately maintained across environments)",
+      "accidental": "Divergence is accidental (unintended/unnoticed difference)",
+      "undetermined": "Cannot determine from available information"
+    },
+    "annotator_instructions": "\nReview the divergence details above. Based on your understanding of the repository,\nconfiguration tool, and environment names, classify the divergence as:\n\nINTENTIONAL: The divergence appears to be intentional. Examples:\n  - Security hardening in production vs relaxed settings in dev/test\n  - Performance tuning (resource limits, replicas) for production scale\n  - Feature flags enabled only in specific environments\n  - Debug logging disabled in production\n\nACCIDENTAL: The divergence appears to be accidental. Examples:\n  - Test fixture values deployed to production\n  - Local development settings not reverted before commit\n  - Copy-paste errors with environment-specific values\n  - Values that should have been parameterized\n\nUNDETERMINED: You cannot determine intentionality from the information provided.\n  - The difference could plausibly be either intentional or accidental\n  - Requires additional context (commit history, PR review, team documentation)\n"
+  },
+  {
+    "item_id": "ITEM_6DE5D54D",
+    "original_id": "stefanprodan/podinfo:helm:prod:0",
+    "repository": "stefanprodan/podinfo",
+    "configuration_tool": "helm",
+    "environment_name": "prod",
+    "config_path": "charts\\podinfo\\values-prod.yaml",
+    "category": "environment_specific",
+    "source": "helm_values",
+    "heuristic_classification": {
+      "likely_intent": "unknown",
+      "impact_level": "unknown",
+      "operational_category": "environment_specific",
+      "heuristic_flags": [],
+      "confidence": "low"
+    },
+    "context": {
+      "description": "Helm configuration divergence between environments in stefanprodan/podinfo",
+      "question": "Is this divergence intentional, accidental, or undetermined?"
+    },
+    "label_options": {
+      "intentional": "Divergence is intentional (deliberately maintained across environments)",
+      "accidental": "Divergence is accidental (unintended/unnoticed difference)",
+      "undetermined": "Cannot determine from available information"
+    },
+    "annotator_instructions": "\nReview the divergence details above. Based on your understanding of the repository,\nconfiguration tool, and environment names, classify the divergence as:\n\nINTENTIONAL: The divergence appears to be intentional. Examples:\n  - Security hardening in production vs relaxed settings in dev/test\n  - Performance tuning (resource limits, replicas) for production scale\n  - Feature flags enabled only in specific environments\n  - Debug logging disabled in production\n\nACCIDENTAL: The divergence appears to be accidental. Examples:\n  - Test fixture values deployed to production\n  - Local development settings not reverted before commit\n  - Copy-paste errors with environment-specific values\n  - Values that should have been parameterized\n\nUNDETERMINED: You cannot determine intentionality from the information provided.\n  - The difference could plausibly be either intentional or accidental\n  - Requires additional context (commit history, PR review, team documentation)\n"
+  },
+  {
+    "item_id": "ITEM_66B98193",
+    "original_id": "stefanprodan/podinfo:kustomize:dev:1",
+    "repository": "stefanprodan/podinfo",
+    "configuration_tool": "kustomize",
+    "environment_name": "dev",
+    "config_path": "overlays/dev",
+    "category": "environment_specific",
+    "source": "kustomize_overlay",
+    "heuristic_classification": {
+      "likely_intent": "unknown",
+      "impact_level": "unknown",
+      "operational_category": "environment_specific",
+      "heuristic_flags": [],
+      "confidence": "low"
+    },
+    "context": {
+      "description": "Kustomize configuration divergence between environments in stefanprodan/podinfo",
+      "question": "Is this divergence intentional, accidental, or undetermined?"
+    },
+    "label_options": {
+      "intentional": "Divergence is intentional (deliberately maintained across environments)",
+      "accidental": "Divergence is accidental (unintended/unnoticed difference)",
+      "undetermined": "Cannot determine from available information"
+    },
+    "annotator_instructions": "\nReview the divergence details above. Based on your understanding of the repository,\nconfiguration tool, and environment names, classify the divergence as:\n\nINTENTIONAL: The divergence appears to be intentional. Examples:\n  - Security hardening in production vs relaxed settings in dev/test\n  - Performance tuning (resource limits, replicas) for production scale\n  - Feature flags enabled only in specific environments\n  - Debug logging disabled in production\n\nACCIDENTAL: The divergence appears to be accidental. Examples:\n  - Test fixture values deployed to production\n  - Local development settings not reverted before commit\n  - Copy-paste errors with environment-specific values\n  - Values that should have been parameterized\n\nUNDETERMINED: You cannot determine intentionality from the information provided.\n  - The difference could plausibly be either intentional or accidental\n  - Requires additional context (commit history, PR review, team documentation)\n"
+  },
+  {
+    "item_id": "ITEM_7979C9E0",
+    "original_id": "stefanprodan/podinfo:kustomize:staging:2",
+    "repository": "stefanprodan/podinfo",
+    "configuration_tool": "kustomize",
+    "environment_name": "staging",
+    "config_path": "overlays/staging",
+    "category": "environment_specific",
+    "source": "kustomize_overlay",
+    "heuristic_classification": {
+      "likely_intent": "version_pinning",
+      "impact_level": "medium",
+      "operational_category": "environment_specific",
+      "heuristic_flags": [
+        "image_path"
+      ],
+      "confidence": "medium"
+    },
+    "context": {
+      "description": "Kustomize configuration divergence between environments in stefanprodan/podinfo",
+      "question": "Is this divergence intentional, accidental, or undetermined?"
+    },
+    "label_options": {
+      "intentional": "Divergence is intentional (deliberately maintained across environments)",
+      "accidental": "Divergence is accidental (unintended/unnoticed difference)",
+      "undetermined": "Cannot determine from available information"
+    },
+    "annotator_instructions": "\nReview the divergence details above. Based on your understanding of the repository,\nconfiguration tool, and environment names, classify the divergence as:\n\nINTENTIONAL: The divergence appears to be intentional. Examples:\n  - Security hardening in production vs relaxed settings in dev/test\n  - Performance tuning (resource limits, replicas) for production scale\n  - Feature flags enabled only in specific environments\n  - Debug logging disabled in production\n\nACCIDENTAL: The divergence appears to be accidental. Examples:\n  - Test fixture values deployed to production\n  - Local development settings not reverted before commit\n  - Copy-paste errors with environment-specific values\n  - Values that should have been parameterized\n\nUNDETERMINED: You cannot determine intentionality from the information provided.\n  - The difference could plausibly be either intentional or accidental\n  - Requires additional context (commit history, PR review, team documentation)\n"
+  },
+  {
+    "item_id": "ITEM_9913A34D",
+    "original_id": "stefanprodan/podinfo:kustomize:production:3",
+    "repository": "stefanprodan/podinfo",
+    "configuration_tool": "kustomize",
+    "environment_name": "production",
+    "config_path": "overlays/production",
+    "category": "environment_specific",
+    "source": "kustomize_overlay",
+    "heuristic_classification": {
+      "likely_intent": "unknown",
+      "impact_level": "unknown",
+      "operational_category": "environment_specific",
+      "heuristic_flags": [],
+      "confidence": "low"
+    },
+    "context": {
+      "description": "Kustomize configuration divergence between environments in stefanprodan/podinfo",
+      "question": "Is this divergence intentional, accidental, or undetermined?"
+    },
+    "label_options": {
+      "intentional": "Divergence is intentional (deliberately maintained across environments)",
+      "accidental": "Divergence is accidental (unintended/unnoticed difference)",
+      "undetermined": "Cannot determine from available information"
+    },
+    "annotator_instructions": "\nReview the divergence details above. Based on your understanding of the repository,\nconfiguration tool, and environment names, classify the divergence as:\n\nINTENTIONAL: The divergence appears to be intentional. Examples:\n  - Security hardening in production vs relaxed settings in dev/test\n  - Performance tuning (resource limits, replicas) for production scale\n  - Feature flags enabled only in specific environments\n  - Debug logging disabled in production\n\nACCIDENTAL: The divergence appears to be accidental. Examples:\n  - Test fixture values deployed to production\n  - Local development settings not reverted before commit\n  - Copy-paste errors with environment-specific values\n  - Values that should have been parameterized\n\nUNDETERMINED: You cannot determine intentionality from the information provided.\n  - The difference could plausibly be either intentional or accidental\n  - Requires additional context (commit history, PR review, team documentation)\n"
+  },
+  {
+    "item_id": "ITEM_D3EBFCFB",
+    "original_id": "kubernetes-sigs/kustomize:kustomize:staging:0",
+    "repository": "kubernetes-sigs/kustomize",
+    "configuration_tool": "kustomize",
+    "environment_name": "staging",
+    "config_path": "overlays/staging",
+    "category": "environment_specific",
+    "source": "kustomize_overlay",
+    "heuristic_classification": {
+      "likely_intent": "version_pinning",
+      "impact_level": "medium",
+      "operational_category": "environment_specific",
+      "heuristic_flags": [
+        "image_path"
+      ],
+      "confidence": "medium"
+    },
+    "context": {
+      "description": "Kustomize configuration divergence between environments in kubernetes-sigs/kustomize",
+      "question": "Is this divergence intentional, accidental, or undetermined?"
+    },
+    "label_options": {
+      "intentional": "Divergence is intentional (deliberately maintained across environments)",
+      "accidental": "Divergence is accidental (unintended/unnoticed difference)",
+      "undetermined": "Cannot determine from available information"
+    },
+    "annotator_instructions": "\nReview the divergence details above. Based on your understanding of the repository,\nconfiguration tool, and environment names, classify the divergence as:\n\nINTENTIONAL: The divergence appears to be intentional. Examples:\n  - Security hardening in production vs relaxed settings in dev/test\n  - Performance tuning (resource limits, replicas) for production scale\n  - Feature flags enabled only in specific environments\n  - Debug logging disabled in production\n\nACCIDENTAL: The divergence appears to be accidental. Examples:\n  - Test fixture values deployed to production\n  - Local development settings not reverted before commit\n  - Copy-paste errors with environment-specific values\n  - Values that should have been parameterized\n\nUNDETERMINED: You cannot determine intentionality from the information provided.\n  - The difference could plausibly be either intentional or accidental\n  - Requires additional context (commit history, PR review, team documentation)\n"
+  },
+  {
+    "item_id": "ITEM_6224B4B0",
+    "original_id": "kubernetes-sigs/kustomize:kustomize:production:1",
+    "repository": "kubernetes-sigs/kustomize",
+    "configuration_tool": "kustomize",
+    "environment_name": "production",
+    "config_path": "overlays/production",
+    "category": "environment_specific",
+    "source": "kustomize_overlay",
+    "heuristic_classification": {
+      "likely_intent": "unknown",
+      "impact_level": "unknown",
+      "operational_category": "environment_specific",
+      "heuristic_flags": [],
+      "confidence": "low"
+    },
+    "context": {
+      "description": "Kustomize configuration divergence between environments in kubernetes-sigs/kustomize",
+      "question": "Is this divergence intentional, accidental, or undetermined?"
+    },
+    "label_options": {
+      "intentional": "Divergence is intentional (deliberately maintained across environments)",
+      "accidental": "Divergence is accidental (unintended/unnoticed difference)",
+      "undetermined": "Cannot determine from available information"
+    },
+    "annotator_instructions": "\nReview the divergence details above. Based on your understanding of the repository,\nconfiguration tool, and environment names, classify the divergence as:\n\nINTENTIONAL: The divergence appears to be intentional. Examples:\n  - Security hardening in production vs relaxed settings in dev/test\n  - Performance tuning (resource limits, replicas) for production scale\n  - Feature flags enabled only in specific environments\n  - Debug logging disabled in production\n\nACCIDENTAL: The divergence appears to be accidental. Examples:\n  - Test fixture values deployed to production\n  - Local development settings not reverted before commit\n  - Copy-paste errors with environment-specific values\n  - Values that should have been parameterized\n\nUNDETERMINED: You cannot determine intentionality from the information provided.\n  - The difference could plausibly be either intentional or accidental\n  - Requires additional context (commit history, PR review, team documentation)\n"
+  },
+  {
+    "item_id": "ITEM_70AC3BFA",
+    "original_id": "kptdev/kpt:kustomize:prod:0",
+    "repository": "kptdev/kpt",
+    "configuration_tool": "kustomize",
+    "environment_name": "prod",
+    "config_path": "overlays/prod",
+    "category": "environment_specific",
+    "source": "kustomize_overlay",
+    "heuristic_classification": {
+      "likely_intent": "unknown",
+      "impact_level": "unknown",
+      "operational_category": "environment_specific",
+      "heuristic_flags": [],
+      "confidence": "low"
+    },
+    "context": {
+      "description": "Kustomize configuration divergence between environments in kptdev/kpt",
+      "question": "Is this divergence intentional, accidental, or undetermined?"
+    },
+    "label_options": {
+      "intentional": "Divergence is intentional (deliberately maintained across environments)",
+      "accidental": "Divergence is accidental (unintended/unnoticed difference)",
+      "undetermined": "Cannot determine from available information"
+    },
+    "annotator_instructions": "\nReview the divergence details above. Based on your understanding of the repository,\nconfiguration tool, and environment names, classify the divergence as:\n\nINTENTIONAL: The divergence appears to be intentional. Examples:\n  - Security hardening in production vs relaxed settings in dev/test\n  - Performance tuning (resource limits, replicas) for production scale\n  - Feature flags enabled only in specific environments\n  - Debug logging disabled in production\n\nACCIDENTAL: The divergence appears to be accidental. Examples:\n  - Test fixture values deployed to production\n  - Local development settings not reverted before commit\n  - Copy-paste errors with environment-specific values\n  - Values that should have been parameterized\n\nUNDETERMINED: You cannot determine intentionality from the information provided.\n  - The difference could plausibly be either intentional or accidental\n  - Requires additional context (commit history, PR review, team documentation)\n"
+  },
+  {
+    "item_id": "ITEM_EE5A755A",
+    "original_id": "kptdev/kpt:kustomize:dev:1",
+    "repository": "kptdev/kpt",
+    "configuration_tool": "kustomize",
+    "environment_name": "dev",
+    "config_path": "overlays/dev",
+    "category": "environment_specific",
+    "source": "kustomize_overlay",
+    "heuristic_classification": {
+      "likely_intent": "unknown",
+      "impact_level": "unknown",
+      "operational_category": "environment_specific",
+      "heuristic_flags": [],
+      "confidence": "low"
+    },
+    "context": {
+      "description": "Kustomize configuration divergence between environments in kptdev/kpt",
+      "question": "Is this divergence intentional, accidental, or undetermined?"
+    },
+    "label_options": {
+      "intentional": "Divergence is intentional (deliberately maintained across environments)",
+      "accidental": "Divergence is accidental (unintended/unnoticed difference)",
+      "undetermined": "Cannot determine from available information"
+    },
+    "annotator_instructions": "\nReview the divergence details above. Based on your understanding of the repository,\nconfiguration tool, and environment names, classify the divergence as:\n\nINTENTIONAL: The divergence appears to be intentional. Examples:\n  - Security hardening in production vs relaxed settings in dev/test\n  - Performance tuning (resource limits, replicas) for production scale\n  - Feature flags enabled only in specific environments\n  - Debug logging disabled in production\n\nACCIDENTAL: The divergence appears to be accidental. Examples:\n  - Test fixture values deployed to production\n  - Local development settings not reverted before commit\n  - Copy-paste errors with environment-specific values\n  - Values that should have been parameterized\n\nUNDETERMINED: You cannot determine intentionality from the information provided.\n  - The difference could plausibly be either intentional or accidental\n  - Requires additional context (commit history, PR review, team documentation)\n"
+  }
+]

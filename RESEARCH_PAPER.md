@@ -1,3 +1,5 @@
+> **Superseded 2026-12-10.** Use `RESEARCH_PAPER_updated.md`. The RQ3 values in this file (IRR=1.035, p=0.953) come from an older model and are not in the current artifacts.
+
 # Same App, Different Configs: An Empirical Study of Cross-Environment Configuration Divergence and Maintenance in Kubernetes Projects
 
 **Authors:** ConfigDrift Research Team  
@@ -192,8 +194,8 @@ Kaplan-Meier survival estimation on the 164 divergence lifecycles:
 
 ## 6. Related Work
 
-- **Empirical Studies of Configuration Management:** Xu et al. (FSE 2015) and Rabkin & Katz (ICSE 2011) examined configuration errors in distributed systems, demonstrating that configuration errors cause a large fraction of high-severity outages. ConfigDrift extends this domain to multi-environment Kubernetes architectures.
-- **Infrastructure as Code (IaC) Smells:** Palma et al. (MSR 2020) and Kumara et al. (TSE 2021) identified structural smells and security misconfigurations in Ansible and Helm scripts. Our work differs by tracking cross-environment divergence over time rather than evaluating single-environment smells.
+- **Empirical Studies of Configuration Management:** Xu et al. (FSE 2015) studied over-designed configuration in system software, and Rabkin & Katz (ASE 2011) developed static diagnosis of configuration errors. ConfigDrift extends this domain to multi-environment Kubernetes architectures.
+- **Infrastructure as Code (IaC) Smells:** Zerouali et al. (MSR 2023) documented security risks in Helm charts, and Kumara et al. (IST 2021) catalogued bad practices across Ansible, Puppet, and Chef infrastructure code. Our work differs by tracking cross-environment divergence over time rather than evaluating single-environment smells.
 - **Continuous Delivery and Environment Parity:** Humble & Farley (Continuous Delivery, 2010) emphasized environment parity as a critical DevOps principle. Our empirical results provide the first longitudinal measurement of the extent to which environment parity is violated in practice.
 
 ---
@@ -206,10 +208,10 @@ This study provides a rigorous longitudinal empirical examination of cross-envir
 
 ## References
 
-1. Cameron, A. C., & Miller, D. L. (2015). A practitioner’s guide to cluster-robust inference. *Journal of Human Resources*, 50(2), 317-372.
+1. Cameron, A. C., & Miller, D. L. (2015). A practitioner’s guide to cluster-robust inference. *Journal of Human Resources*, 50(2), 317-372. https://doi.org/10.3368/jhr.50.2.317
 2. Humble, J., & Farley, D. (2010). *Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation*. Addison-Wesley Professional.
-3. Kumara, I., et al. (2021). The anatomy of infrastructure-as-code smells: An empirical study. *IEEE Transactions on Software Engineering*, 48(9), 3465-3486.
-4. Landis, J. R., & Koch, G. G. (1977). The measurement of observer agreement for categorical data. *Biometrics*, 33(1), 159-174.
-5. Palma, F., et al. (2020). An empirical study of security smells in Helm charts. *Proceedings of the 17th International Conference on Mining Software Repositories (MSR)*, 120-131.
-6. Rabkin, A., & Katz, R. (2011). How do programs become misconfigured? *Proceedings of the 33rd International Conference on Software Engineering (ICSE)*, 571-580.
-7. Xu, T., et al. (2015). Systems execution leak: When system configuration bugs lead to catastrophic failures. *Proceedings of the 2015 10th Joint Meeting on Foundations of Software Engineering (FSE)*, 89-100.
+3. Kumara, I., Garriga, M., Romeu, A. U., Di Nucci, D., Palomba, F., Tamburri, D. A., & van den Heuvel, W.-J. (2021). The do's and don'ts of infrastructure code: A systematic gray literature review. *Information and Software Technology*, 137, 106593. https://doi.org/10.1016/j.infsof.2021.106593
+4. Landis, J. R., & Koch, G. G. (1977). The measurement of observer agreement for categorical data. *Biometrics*, 33(1), 159-174. https://doi.org/10.2307/2529310
+5. Zerouali, A., Opdebeeck, R., & De Roover, C. (2023). Helm charts for Kubernetes applications: Evolution, outdatedness and security risks. *Proceedings of the 20th International Conference on Mining Software Repositories (MSR)*, 523-533. https://doi.org/10.1109/MSR59073.2023.00078
+6. Rabkin, A., & Katz, R. (2011). Precomputing possible configuration error diagnoses. *Proceedings of the 26th IEEE/ACM International Conference on Automated Software Engineering (ASE)*, 193-202. https://doi.org/10.1109/ASE.2011.6100053
+7. Xu, T., Jin, L., Fan, X., Zhou, Y., Pasupathy, S., & Talwadker, R. (2015). Hey, you have given me too many knobs!: Understanding and dealing with over-designed configuration in system software. *Proceedings of the 2015 10th Joint Meeting on Foundations of Software Engineering (ESEC/FSE)*, 307-319. https://doi.org/10.1145/2786805.2786852

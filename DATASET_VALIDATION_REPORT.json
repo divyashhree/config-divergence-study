@@ -1,0 +1,125 @@
+{
+  "timestamp": "2026-12-10T06:24:45.141167",
+  "verdict": "FAIL",
+  "issues": [
+    "Unrecoverable pilot records: 7"
+  ],
+  "decisions": {
+    "excluded_repositories": [],
+    "excluded_records": [
+      {
+        "divergence_id": "stefanprodan/podinfo:kustomize:dev:1",
+        "reason": "Could not recover provenance (no HEAD SHA)"
+      },
+      {
+        "divergence_id": "stefanprodan/podinfo:kustomize:staging:2",
+        "reason": "Could not recover provenance (no HEAD SHA)"
+      },
+      {
+        "divergence_id": "stefanprodan/podinfo:kustomize:production:3",
+        "reason": "Could not recover provenance (no HEAD SHA)"
+      },
+      {
+        "divergence_id": "kubernetes-sigs/kustomize:kustomize:staging:0",
+        "reason": "Could not recover provenance (no HEAD SHA)"
+      },
+      {
+        "divergence_id": "kubernetes-sigs/kustomize:kustomize:production:1",
+        "reason": "Could not recover provenance (no HEAD SHA)"
+      },
+      {
+        "divergence_id": "kptdev/kpt:kustomize:prod:0",
+        "reason": "Could not recover provenance (no HEAD SHA)"
+      },
+      {
+        "divergence_id": "kptdev/kpt:kustomize:dev:1",
+        "reason": "Could not recover provenance (no HEAD SHA)"
+      }
+    ],
+    "included_records": [
+      "argoproj/argo-cd:helm:production:0",
+      "argoproj/argo-cd:helm:2:1",
+      "argoproj/argo-cd:helm:production:2",
+      "argoproj/argo-cd:helm:production:3",
+      "fluxcd/flux2:helm:from.golden:0",
+      "fluxcd/flux2:helm:inline.golden:1",
+      "stefanprodan/podinfo:helm:prod:0",
+      "argo-cd:helm:applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml:2e701b2",
+      "argo-cd:helm:reposerver\\repository\\testdata\\in-bounds-values-file-link\\values-2.yaml:2e701b2",
+      "argo-cd:helm:util\\helm\\testdata\\dependency\\values-production.yaml:2e701b2",
+      "argo-cd:helm:util\\helm\\testdata\\redis\\values-production.yaml:2e701b2",
+      "charts:helm:stable\\external-dns\\values-production.yaml:390ee66",
+      "charts:helm:stable\\magento\\values-production.yaml:390ee66",
+      "charts:helm:stable\\mariadb\\values-production.yaml:390ee66",
+      "charts:helm:stable\\mongodb\\values-production.yaml:390ee66",
+      "charts:helm:stable\\nats\\values-production.yaml:390ee66",
+      "flux2:helm:cmd\\flux\\testdata\\debug_helmrelease\\values-from.golden.yaml:a5f89e5",
+      "flux2:helm:cmd\\flux\\testdata\\debug_helmrelease\\values-inline.golden.yaml:a5f89e5",
+      "podinfo:helm:charts\\podinfo\\values-prod.yaml:1846c91",
+      "podinfo:kustomize:dev:1846c91",
+      "podinfo:kustomize:production:1846c91",
+      "podinfo:kustomize:staging:1846c91",
+      "kustomize:kustomize:production:046e4a1",
+      "kustomize:kustomize:staging:046e4a1"
+    ]
+  },
+  "metrics": {
+    "v3_total": 31,
+    "v4_total": 24,
+    "recovered": 7,
+    "unrecoverable": 7,
+    "excluded_repos": 0,
+    "excluded_records": 7
+  },
+  "data_integrity": {
+    "schema_validation": {
+      "pass": true,
+      "issues": []
+    },
+    "deduplication": {
+      "pass": true,
+      "issues": []
+    },
+    "provenance": {
+      "pass": true,
+      "issues": []
+    },
+    "field_completeness": {
+      "divergence_id": {
+        "complete": 24,
+        "total": 24,
+        "percentage": 100.0
+      },
+      "repo_id": {
+        "complete": 24,
+        "total": 24,
+        "percentage": 100.0
+      },
+      "config_tool": {
+        "complete": 24,
+        "total": 24,
+        "percentage": 100.0
+      },
+      "environment": {
+        "complete": 24,
+        "total": 24,
+        "percentage": 100.0
+      },
+      "config_path": {
+        "complete": 24,
+        "total": 24,
+        "percentage": 100.0
+      },
+      "head_sha": {
+        "complete": 24,
+        "total": 24,
+        "percentage": 100.0
+      },
+      "collection_timestamp": {
+        "complete": 24,
+        "total": 24,
+        "percentage": 100.0
+      }
+    }
+  }
+}

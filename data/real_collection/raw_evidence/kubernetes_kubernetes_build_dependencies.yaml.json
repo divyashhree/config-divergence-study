@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "kubernetes/kubernetes",
+    "repo_path": ".repo_cache\\kubernetes\\kubernetes",
+    "file_path": "build/dependencies.yaml",
+    "commit_sha_1": "130b1951a44c2455682d25b8c1ae6c0b345dbc40",
+    "commit_sha_2": "e33f7a63a72e13c305cf53e54b474c74d51e8794",
+    "timestamp_1": "2026-12-06 07:05:11 -0500",
+    "timestamp_2": "2026-11-25 12:01:15 -0500",
+    "content_hash_1": "9ae54ac6995890fd831b208e2d164de8348b3228b75555908df6da7aa9c71857",
+    "content_hash_2": "7f7922f09c5ee2bc9c2015eb984f43a85640d157a52110f915ffe99885746b36",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "dependencies:\n  # This file specifies dependencies that zeitgeist must check.\n  # The zeitgeist version in use is determined by hack/tools/go.mod.\n  # Bumping that may require changes to this file (in particular if\n  # the file format changes).\n\n  # CNI plugins\n  - name: \"cni\"\n    version: 1.9.1\n    refPaths:\n    - path: cluster/gce/config-common.sh\n      match: WINDOWS_CNI_VERSION=\n    - path: cluster/gce/gci/configure.sh\n      match: DEFAULT_CNI_VERSION=\n    - path: test/e2e_node/remote/utils.",
+  "content_v2_sample": "dependencies:\n  # This file specifies dependencies that zeitgeist must check.\n  # The zeitgeist version in use is determined by hack/tools/go.mod.\n  # Bumping that may require changes to this file (in particular if\n  # the file format changes).\n\n  # CNI plugins\n  - name: \"cni\"\n    version: 1.9.1\n    refPaths:\n    - path: cluster/gce/config-common.sh\n      match: WINDOWS_CNI_VERSION=\n    - path: cluster/gce/gci/configure.sh\n      match: DEFAULT_CNI_VERSION=\n    - path: test/e2e_node/remote/utils."
+}

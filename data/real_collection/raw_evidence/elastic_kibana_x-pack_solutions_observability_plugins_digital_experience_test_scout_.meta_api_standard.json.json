@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/solutions/observability/plugins/digital_experience/test/scout/.meta/api/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "8a63ec4dbb94cac14c8541a9ac341d2c274c15951472a831a3279100a334716f",
+    "content_hash_2": "116051e7711564eb8a4f27e610f77f09a49009dca061441392fc920adba55dd2",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"336c09e284b084d5fee1d1b29d47a1f2210804e1\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"3779c9b38070049-52448a51bc04f3a\",\n      \"title\": \"Ingest RUM test data\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@local-serverless-observability_complete\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/solutions/observability/plugins/digital_experience/test/scout/api/tests/global.setup.ts\",\n        \"line\": ",
+  "content_v2_sample": "{\n  \"sha1\": \"35317fffffd7d5d0121d51a67b7656fbbe42902e\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"3779c9b38070049-52448a51bc04f3a\",\n      \"title\": \"Ingest RUM test data\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@local-serverless-observability_complete\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/solutions/observability/plugins/digital_experience/test/scout/api/tests/global.setup.ts\",\n        \"line\": "
+}

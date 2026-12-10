@@ -1,0 +1,155 @@
+================================================================================
+ConfigDrift Phase 3: Disputed Annotation Evidence Review - SUMMARY
+================================================================================
+
+OBJECTIVE
+---------
+Conduct neutral, evidence-based review of 5 disputed configuration annotations
+WITHOUT adjudicating or inferring intent. Identify what evidence is missing and
+provide reproducible investigation steps for expert adjudication.
+
+STATUS: COMPLETE - AWAITING EXPERT ADJUDICATION
+==================================================
+
+FILES GENERATED
+===============
+
+1. ADJUDICATION_EVIDENCE_REPORT.md (Primary Document)
+   - Comprehensive evidence compilation for all 5 disputed cases
+   - Reviewer assessments, structural context, evidence gaps
+   - Reproducible investigation steps for each case
+   - Adjudication questions for expert reviewer
+   - Pattern analysis and recommendations
+
+2. adjudication_evidence.json
+   - Machine-readable export of evidence data
+   - Structured for integration with annotation system
+   - Includes all evidence gaps with investigation commands
+
+3. adjudication_worksheet.csv
+   - Original structure preserved
+   - 5 disputed cases with blank adjudicator_category and adjudicator_rationale
+   - Ready for expert to fill in decisions
+
+4. disagreements.csv
+   - Full record of all 5 disagreements
+   - Reviewer assessments and rationales
+   - Ready reference for comparative analysis
+
+5. summary.json
+   - Workflow processing statistics
+   - Agreement metrics (75% agreement, κ=-0.1364)
+   - Validation results
+
+ORIGINAL SUBMISSIONS (UNCHANGED)
+=================================
+- data/reviewer_submissions_backup/reviewer_A_worksheet_original_2026-12-10T13-04-01.076506.csv
+- data/reviewer_submissions_backup/reviewer_B_worksheet_original_2026-12-10T13-04-01.080509.csv
+
+DISPUTED CASES OVERVIEW
+=======================
+
+CASE 1: argoproj/argo-cd:helm:production:0
+Repo: argoproj/argo-cd
+Path: applicationset/examples/git-generator-directory/.../values-production.yaml
+Issue: File in /examples/ directory named "values-production.yaml"
+- Reviewer A: intentional (4/5)
+- Reviewer B: suspicious_unconfirmed (2/5)
+Key Evidence Gap: File content, usage context, intent
+
+CASE 2: argoproj/argo-cd:helm:production:2
+Repo: argoproj/argo-cd
+Path: util/helm/testdata/dependency/values-production.yaml
+Issue: Test fixture file named "values-production.yaml"
+- Reviewer A: suspicious_unconfirmed (3/5)
+- Reviewer B: intentional (3/5)
+Key Evidence Gap: Adjacent test code integration
+
+CASE 3: argoproj/argo-cd:helm:production:3
+Repo: argoproj/argo-cd
+Path: util/helm/testdata/redis/values-production.yaml
+Issue: Test fixture file named "values-production.yaml"
+- Reviewer A: suspicious_unconfirmed (3/5)
+- Reviewer B: intentional (3/5)
+Key Evidence Gap: Adjacent test code integration
+
+CASE 4: stefanprodan/podinfo:helm:prod:0
+Repo: stefanprodan/podinfo
+Path: charts/podinfo/values-prod.yaml
+Issue: Demo app with production-named config file
+- Reviewer A: intentional (4/5)
+- Reviewer B: suspicious_unconfirmed (2/5)
+Key Evidence Gap: File content, Podinfo's intended purpose
+
+CASE 5: podinfo:helm:charts\podinfo\values-prod.yaml:1846c91
+Repo: stefanprodan/podinfo
+Path: charts/podinfo/values-prod.yaml
+Issue: Duplicate of Case 4 (different indexing)
+- Reviewer A: intentional (4/5)
+- Reviewer B: suspicious_unconfirmed (2/5)
+Key Evidence Gap: Same as Case 4
+
+PATTERN IDENTIFIED
+===================
+All 5 cases share a common structural ambiguity:
+- Filename suggests production environment specialization
+- Directory location or repository purpose suggests test/example/demo use
+
+This creates genuine uncertainty that cannot be resolved by naming convention alone.
+
+WHAT WAS NOT EXAMINED
+======================
+Reviewers relied on structural clues (directory names, file names) because:
+- Actual YAML/configuration file content NOT available to reviewers
+- Related configuration files NOT compared
+- Commit history and messages NOT examined
+- Test code integration NOT traced
+- Actual deployment usage NOT verified
+
+This information is available via reproducible git commands documented in the
+evidence report (see ADJUDICATION_EVIDENCE_REPORT.md, "Investigation Steps").
+
+EVIDENCE COLLECTION APPROACH
+=============================
+No automatic adjudication applied. All 5 cases require human expert judgment.
+
+The evidence report provides:
+1. Neutral factual context (repo, paths, timestamps)
+2. Both reviewers' complete assessments
+3. Explicit list of evidence gaps for each case
+4. Reproducible git commands to investigate each gap
+5. Adjudication questions for expert consideration
+6. Pattern analysis to inform decision framework
+
+NEXT STEPS
+==========
+1. Expert Reviewer: Examine evidence in ADJUDICATION_EVIDENCE_REPORT.md
+2. Expert Reviewer: Use reproducible commands to gather missing evidence
+3. Expert Reviewer: Fill adjudication_worksheet.csv:
+   - adjudicator_category (intentional / accidental / suspicious_unconfirmed / undetermined)
+   - adjudicator_rationale (1-2 sentence explanation)
+4. Phase 3 Consensus: Once adjudication complete, build consensus dataset
+5. Phase 4: Classifier Evaluation: Proceed with evaluation
+
+DOCUMENT REVIEW CHECKLIST
+=========================
+Before adjudication:
+- [ ] Read ADJUDICATION_EVIDENCE_REPORT.md completely
+- [ ] Review each case's "Evidence Gaps" section
+- [ ] Note which evidence types are marked HIGH priority
+- [ ] Consider the "Adjudication Questions for Expert"
+- [ ] Check the "Pattern" section for decision consistency factors
+
+RESEARCH INTEGRITY ASSURANCE
+=============================
+✓ Original submissions preserved unchanged (timestamped backups)
+✓ No automatic adjudication applied
+✓ No fabrication of evidence
+✓ No inference of intent without data
+✓ Explicit documentation of evidence gaps
+✓ Reproducible investigation steps provided
+✓ Neutral framing (no "winning" reviewer)
+✓ Expert judgment required (no algorithmic resolution)
+
+Generated: 2026-12-10 T 13:04:00 UTC
+Report Status: COMPLETE - Ready for expert adjudication

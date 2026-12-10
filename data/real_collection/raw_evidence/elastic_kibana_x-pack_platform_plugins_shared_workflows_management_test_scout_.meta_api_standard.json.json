@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/shared/workflows_management/test/scout/.meta/api/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "e43d6f9714cf1423b6d9cb3f6597f31edd128bc63523896783df0a36b2120c54",
+    "content_hash_2": "9d16c0da4f28903ca2fbe05f7f92f715db2bb7271bd190d081be568cdd2fe850",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"3a9d1219bf08e8a59cb341bc4eb20994e5177340\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"36e0b9d2f392f10-d5cddc6b883a994\",\n      \"title\": \"Workflows Import/Export API should bulk create a single workflow\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/shared/workflows_management/test/scout/api/tests/import_export",
+  "content_v2_sample": "{\n  \"sha1\": \"cd6ac2a56d8ca328e305c541d8dd5506efe2d324\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"36e0b9d2f392f10-d5cddc6b883a994\",\n      \"title\": \"Workflows Import/Export API should bulk create a single workflow\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/shared/workflows_management/test/scout/api/tests/import_export"
+}

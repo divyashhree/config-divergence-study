@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/shared/security/test/scout/.meta/api/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "8c22f346e867fa43c1626b95de812d6345e6f5b9e8752176c160a61aba0d14b6",
+    "content_hash_2": "333fbe8f23c32e0aed341c88530cbe2e59f4cc15b9fd51280551ad4080477006",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"b23c97d6d4393050d08cf08ec62af41463233f60\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"d2014f4df575e52-44c5e30280778f9\",\n      \"title\": \"Built-in roles Kibana access validation should have expected Kibana access for all built-in roles\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/shared/security/test/scout/api/tests/builtin_roles_kibana_access",
+  "content_v2_sample": "{\n  \"sha1\": \"e40ca80e6d7ba5e3c6cf2c15f0f9bf3af62fb986\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"d2014f4df575e52-44c5e30280778f9\",\n      \"title\": \"Built-in roles Kibana access validation should have expected Kibana access for all built-in roles\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/shared/security/test/scout/api/tests/builtin_roles_kibana_access"
+}

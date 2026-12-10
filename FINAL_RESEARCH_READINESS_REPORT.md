@@ -1,5 +1,9 @@
 # ConfigDrift: Final Research-Readiness Verification Report
 
+> **Superseded 2026-12-09.** See `AUDIT_STATUS_20261209.md`. The test count is
+> now 147, four references were replaced after verification, and simulated
+> agreement is quarantined rather than reported. Human data is still pending.
+
 **Date of Audit:** 2026-11-26  
 **Auditor:** Senior Software Architect, Empirical Software Engineering Researcher, DevOps Specialist  
 **System Evaluated:** ConfigDrift (Environment Configuration Divergence in Cloud-Native Projects)  

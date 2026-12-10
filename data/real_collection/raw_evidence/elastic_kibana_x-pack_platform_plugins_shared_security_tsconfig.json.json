@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/shared/security/tsconfig.json",
+    "commit_sha_1": "c69be6dd7b8fdb8f3654440390dbafcc88ba80d7",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-09 16:46:58 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "8990c3ca958b302adece45944e44f4f497def59f3625fc9140ab1baef1c0654e",
+    "content_hash_2": "ed3f303986b33f31bac72e40660b1cd876e2e089387729d0332419e304f9c883",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"extends\": \"@kbn/tsconfig-base/tsconfig.json\",\n  \"compilerOptions\": {\n    \"outDir\": \"target/types\",\n    \"types\": [\n      \"node\",\n      \"jest\",\n      \"@emotion/jest\",\n      \"@testing-library/jest-dom\",\n      \"@kbn/ambient-ui-types\",\n      \"@kbn/core-user-settings-types\"\n    ]\n  },\n  \"include\": [\n    \"common/**/*\",\n    \"public/**/*\",\n    \"server/**/*\",\n    \"integration_tests/**/*\",\n    \"test/**/*\",\n    \"__mocks__/**/*\"\n  ],\n  \"kbn_references\": [\n    \"@kbn/ols\",\n    \"@kbn/core-test-helpers-kbn-",
+  "content_v2_sample": "{\n  \"extends\": \"@kbn/tsconfig-base/tsconfig.json\",\n  \"compilerOptions\": {\n    \"outDir\": \"target/types\",\n    \"types\": [\n      \"node\",\n      \"jest\",\n      \"@emotion/jest\",\n      \"@testing-library/jest-dom\",\n      \"@kbn/ambient-ui-types\",\n      \"@kbn/core-user-settings-types\"\n    ]\n  },\n  \"include\": [\n    \"common/**/*\",\n    \"public/**/*\",\n    \"server/**/*\",\n    \"test/**/*\",\n    \"__mocks__/**/*\"\n  ],\n  \"kbn_references\": [\n    \"@kbn/ols\",\n    \"@kbn/app-header\",\n    \"@kbn/cloud-plugin\",\n    \"@kbn/cps\""
+}

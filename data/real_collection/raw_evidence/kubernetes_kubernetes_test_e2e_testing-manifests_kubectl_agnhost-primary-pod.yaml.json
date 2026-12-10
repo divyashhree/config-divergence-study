@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "kubernetes/kubernetes",
+    "repo_path": ".repo_cache\\kubernetes\\kubernetes",
+    "file_path": "test/e2e/testing-manifests/kubectl/agnhost-primary-pod.yaml",
+    "commit_sha_1": "130b1951a44c2455682d25b8c1ae6c0b345dbc40",
+    "commit_sha_2": "e33f7a63a72e13c305cf53e54b474c74d51e8794",
+    "timestamp_1": "2026-12-06 07:05:11 -0500",
+    "timestamp_2": "2026-11-25 12:01:15 -0500",
+    "content_hash_1": "1003fd77ab864d1a113cec26dd13191e33cb937ae95d8e643546e7f865dfdd21",
+    "content_hash_2": "3d86ee906a270a474bf0516c830c58421929a3ce48d468872216d3b1fedd2bd2",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: v1\nkind: Pod\nmetadata:\n  labels:\n    name: agnhost\n    role: primary\n  name: agnhost-primary\nspec:\n  containers:\n    - name: primary\n      image: registry.k8s.io/e2e-test-images/agnhost:2.68.0\n      env:\n        - name: PRIMARY\n          value: \"true\"\n      ports:\n        - containerPort: 6379\n      resources:\n        limits:\n          cpu: \"0.1\"\n      volumeMounts:\n        - mountPath: /agnhost-primary-data\n          name: data\n    - name: sentinel\n      image: registry.k8s.io/e2e-t",
+  "content_v2_sample": "apiVersion: v1\nkind: Pod\nmetadata:\n  labels:\n    name: agnhost\n    role: primary\n  name: agnhost-primary\nspec:\n  containers:\n    - name: primary\n      image: registry.k8s.io/e2e-test-images/agnhost:2.67.0\n      env:\n        - name: PRIMARY\n          value: \"true\"\n      ports:\n        - containerPort: 6379\n      resources:\n        limits:\n          cpu: \"0.1\"\n      volumeMounts:\n        - mountPath: /agnhost-primary-data\n          name: data\n    - name: sentinel\n      image: registry.k8s.io/e2e-t"
+}

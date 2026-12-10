@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "jetstack/cert-manager",
+    "repo_path": ".repo_cache\\jetstack\\cert-manager",
+    "file_path": "klone.yaml",
+    "commit_sha_1": "29a96105aeccba72677ff75b8c5440fefaaba49e",
+    "commit_sha_2": "89f40393b8bbd94b0347f7232cc5aaf6dda28786",
+    "timestamp_1": "2026-12-10 08:27:25 +0000",
+    "timestamp_2": "2026-11-20 18:08:20 +0000",
+    "content_hash_1": "4d93edf8b0d132d2896f74486e3552eb3c017bc6ee110ee2f5fb2057ed33c01d",
+    "content_hash_2": "f59328e638dbf50edcede323e8d5beb654fda33aa9d8bbd7cd8be5f919b6c0e9",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 7 commits; versions differ"
+  },
+  "content_v1_sample": "# This klone.yaml file describes the Makefile modules and versions that are\n# cloned into the \"make/_shared\" folder. These modules are dynamically imported\n# by the root Makefile. The \"make upgrade-klone\" target can be used to pull\n# the latest version from the upstream repositories (using the repo_ref value).\n#\n# More info can be found here: https://github.com/cert-manager/makefile-modules\n\ntargets:\n  make/_shared:\n    - folder_name: boilerplate\n      repo_url: https://github.com/cert-manager/m",
+  "content_v2_sample": "# This klone.yaml file describes the Makefile modules and versions that are\n# cloned into the \"make/_shared\" folder. These modules are dynamically imported\n# by the root Makefile. The \"make upgrade-klone\" target can be used to pull\n# the latest version from the upstream repositories (using the repo_ref value).\n#\n# More info can be found here: https://github.com/cert-manager/makefile-modules\n\ntargets:\n  make/_shared:\n    - folder_name: boilerplate\n      repo_url: https://github.com/cert-manager/m"
+}

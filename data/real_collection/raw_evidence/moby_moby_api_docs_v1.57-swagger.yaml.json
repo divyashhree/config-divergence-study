@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "moby/moby",
+    "repo_path": ".repo_cache\\moby\\moby",
+    "file_path": "api/docs/v1.57-swagger.yaml",
+    "commit_sha_1": "5945512317a86069e2fd34ef3c1eadfbb437d33c",
+    "commit_sha_2": "a105a86ecfe1c97422cd7bf07f5da7b409d9d590",
+    "timestamp_1": "2026-12-09 12:00:20 +0100",
+    "timestamp_2": "2026-12-03 04:44:13 +0000",
+    "content_hash_1": "f9c284863e84f4173c8af5d3fc098b2933d6c75b1cd928ddfffe590b1f4170c7",
+    "content_hash_2": "5515348cccc0eaf3377e27106e70629c81de036d8e8af916f49e10cc6eb758e2",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 4 commits; versions differ"
+  },
+  "content_v1_sample": "# A Swagger 2.0 (a.k.a. OpenAPI) definition of the Engine API.\n#\n# This is used for generating API documentation and the types used by the\n# client/server. See api/README.md for more information.\n#\n# Some style notes:\n# - This file is used by ReDoc, which allows GitHub Flavored Markdown in\n#   descriptions.\n# - There is no maximum line length, for ease of editing and pretty diffs.\n# - operationIds are in the format \"NounVerb\", with a singular noun.\n\n# Code generated from openapi.yaml; DO NOT EDI",
+  "content_v2_sample": "# A Swagger 2.0 (a.k.a. OpenAPI) definition of the Engine API.\n#\n# This is used for generating API documentation and the types used by the\n# client/server. See api/README.md for more information.\n#\n# Some style notes:\n# - This file is used by ReDoc, which allows GitHub Flavored Markdown in\n#   descriptions.\n# - There is no maximum line length, for ease of editing and pretty diffs.\n# - operationIds are in the format \"NounVerb\", with a singular noun.\n\n# Code generated from openapi.yaml; DO NOT EDI"
+}

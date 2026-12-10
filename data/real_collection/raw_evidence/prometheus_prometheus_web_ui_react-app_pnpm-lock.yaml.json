@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "prometheus/prometheus",
+    "repo_path": ".repo_cache\\prometheus\\prometheus",
+    "file_path": "web/ui/react-app/pnpm-lock.yaml",
+    "commit_sha_1": "7211716a2d78fcd0c383ca795e54d7a5b2e62e86",
+    "commit_sha_2": "78539e9cce551093ec25082995fa1145098918dc",
+    "timestamp_1": "2026-12-09 12:52:24 +0000",
+    "timestamp_2": "2026-12-04 12:07:13 +0100",
+    "content_hash_1": "00125a4abd0b41553e47e23800573d3dbb8a2e627ed4039a577dd68daf0f2abb",
+    "content_hash_2": "166d64fac00d1827835c8e264db5279ec4c2f615db55310bb696e56e7af4f459",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "lockfileVersion: '9.0'\n\nsettings:\n  autoInstallPeers: true\n  excludeLinksFromLockfile: false\n\nimporters:\n\n  .:\n    dependencies:\n      '@codemirror/autocomplete':\n        specifier: ^6.20.3\n        version: 6.20.3\n      '@codemirror/commands':\n        specifier: ^6.11.1\n        version: 6.11.1\n      '@codemirror/language':\n        specifier: ^6.13.1\n        version: 6.13.1\n      '@codemirror/lint':\n        specifier: ^6.9.7\n        version: 6.9.7\n      '@codemirror/search':\n        specifier: ^6",
+  "content_v2_sample": "lockfileVersion: '9.0'\n\nsettings:\n  autoInstallPeers: true\n  excludeLinksFromLockfile: false\n\nimporters:\n\n  .:\n    dependencies:\n      '@codemirror/autocomplete':\n        specifier: ^6.20.3\n        version: 6.20.3\n      '@codemirror/commands':\n        specifier: ^6.11.1\n        version: 6.11.1\n      '@codemirror/language':\n        specifier: ^6.13.1\n        version: 6.13.1\n      '@codemirror/lint':\n        specifier: ^6.9.7\n        version: 6.9.7\n      '@codemirror/search':\n        specifier: ^6"
+}

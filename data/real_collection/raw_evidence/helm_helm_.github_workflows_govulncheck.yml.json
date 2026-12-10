@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "helm/helm",
+    "repo_path": ".repo_cache\\helm\\helm",
+    "file_path": ".github/workflows/govulncheck.yml",
+    "commit_sha_1": "56199eb9f7b02729058e020d5d7c049322a1992b",
+    "commit_sha_2": "86612766c6fb617eabd73167832bd46c91390b04",
+    "timestamp_1": "2026-11-20 14:41:48 -0700",
+    "timestamp_2": "2026-10-25 18:19:58 -0600",
+    "content_hash_1": "d678e1cbeefb2350b9861c06c54be95b12b87b2c36597903b920be0b5bdebf93",
+    "content_hash_2": "8f5cdcfe48706470c11a74204e57205447fbfeb24d2ef77ce5fc382ffdc0d856",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "name: govulncheck\non:\n  push:\n    paths:\n      - go.sum\n      - .github/workflows/govulncheck.yml\n  pull_request:\n    paths:\n      - go.sum\n      - .github/workflows/govulncheck.yml\n  schedule:\n    - cron: \"0 0 * * *\"\n\npermissions: read-all\n\njobs:\n  govulncheck:\n    name: govulncheck\n    runs-on: ubuntu-latest\n    steps:\n      - name: Checkout\n        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # pin@v7.0.1\n        with:\n          persist-credentials: false\n      - name: Add ",
+  "content_v2_sample": "name: govulncheck\non:\n  push:\n    paths:\n      - go.sum\n      - .github/workflows/govulncheck.yml\n  pull_request:\n    paths:\n      - go.sum\n      - .github/workflows/govulncheck.yml\n  schedule:\n    - cron: \"0 0 * * *\"\n\npermissions: read-all\n\njobs:\n  govulncheck:\n    name: govulncheck\n    runs-on: ubuntu-latest\n    steps:\n      - name: Checkout\n        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # pin@v7.0.1\n        with:\n          persist-credentials: false\n      - name: Add "
+}

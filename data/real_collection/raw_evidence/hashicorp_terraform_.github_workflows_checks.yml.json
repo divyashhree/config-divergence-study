@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "hashicorp/terraform",
+    "repo_path": ".repo_cache\\hashicorp\\terraform",
+    "file_path": ".github/workflows/checks.yml",
+    "commit_sha_1": "443ebd734f18bd3a2344e66ed6cadc5de184c6a4",
+    "commit_sha_2": "c887658e0c55939e0ca76bd9035944f1e47bf239",
+    "timestamp_1": "2026-12-01 08:30:45 +0000",
+    "timestamp_2": "2026-11-09 11:14:16 +0000",
+    "content_hash_1": "54da06999424fb0768539d4fae452d73a8ffc924f86d66e9fa69538ef01599a4",
+    "content_hash_2": "d949bc6b3c52566bd9c9198c594bda2d3d7c72bb744e37c022ba9779d9422e62",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "# This workflow is a collection of \"quick checks\" that should be reasonable\n# to run for any new commit to this repository in principle.\n#\n# The main purpose of this workflow is to represent checks that we want to\n# run prior to reviewing and merging a pull request. We should therefore aim\n# for these checks to complete in no more than a few minutes in the common\n# case.\n#\n# The build.yml workflow includes some additional checks we run only for\n# already-merged changes to release branches and ta",
+  "content_v2_sample": "# This workflow is a collection of \"quick checks\" that should be reasonable\n# to run for any new commit to this repository in principle.\n#\n# The main purpose of this workflow is to represent checks that we want to\n# run prior to reviewing and merging a pull request. We should therefore aim\n# for these checks to complete in no more than a few minutes in the common\n# case.\n#\n# The build.yml workflow includes some additional checks we run only for\n# already-merged changes to release branches and ta"
+}

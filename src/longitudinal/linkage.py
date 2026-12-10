@@ -52,6 +52,14 @@ def _split_pipe(val: Any) -> set[str]:
     return {x.strip() for x in s.split("|") if x.strip()}
 
 
+def count_linked_observations(linkage_df: pd.DataFrame) -> int:
+    """Count rows with at least one linked event, treating null sentinels as empty."""
+    if linkage_df.empty or "linked_event_ids" not in linkage_df.columns:
+        return 0
+    values = linkage_df["linked_event_ids"].fillna("").astype(str).str.strip()
+    return int((~values.isin({"", "nan", "None"})).sum())
+
+
 def link_divergences_to_maintenance(
     divergences: pd.DataFrame,
     maintenance_events: pd.DataFrame,

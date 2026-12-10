@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/solutions/security/plugins/security_solution/test/scout/entity_analytics/.meta/api/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "08731e1b5f63c7971da6a3c09bb07ac4a932798cc66ca9053e6a4f761a14e785",
+    "content_hash_2": "a7fab569840399fc5d07b33ac9ea883e56c03b2cd321671e7991a48b33890602",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"913bd65c654d515dd6424a33c337ec648c0e188f\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"e5572111b35abfa-189112067cf5840\",\n      \"title\": \"Entity Analytics AI brief - the brief tool bound to a captured view posts a brief with one priority from the tile entities\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/solutions/security/plugins/security_solution/test/scout/",
+  "content_v2_sample": "{\n  \"sha1\": \"6192513cfcd77f7232c91753556d567b8e78b821\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"e5572111b35abfa-189112067cf5840\",\n      \"title\": \"Entity Analytics AI brief - the brief tool bound to a captured view posts a brief with one priority from the tile entities\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/solutions/security/plugins/security_solution/test/scout/"
+}

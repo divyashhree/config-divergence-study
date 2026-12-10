@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "operator/pkg/helm/testdata/output/ztunnel-dns-config.golden.yaml",
+    "commit_sha_1": "7cfe59c5abf63e71158e78001d40430f10d564a6",
+    "commit_sha_2": "d7bcf1d434fc60556b8c62464b723a16663e1274",
+    "timestamp_1": "2026-12-08 16:00:29 +0500",
+    "timestamp_2": "2026-12-01 14:36:47 -0800",
+    "content_hash_1": "3abad74a4850fb040fc87655ea7388ade73ddb05a0528f18dee2eb4860c1543c",
+    "content_hash_2": "bf33d229139315c6d5888576df84609f3b70e1c02891d9460adca21174b38388",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: apps/v1\nkind: DaemonSet\nmetadata:\n  name: ztunnel\n  namespace: \"istio-system\"\n  labels:\n    app.kubernetes.io/name: ztunnel\n    app.kubernetes.io/managed-by: \"Helm\"\n    app.kubernetes.io/instance: \"ztunnel\"\n    app.kubernetes.io/part-of: \"istio\"\n    app.kubernetes.io/version: \"1.0.0\"\n    helm.sh/chart: ztunnel-1.0.0\n    \n  annotations:\n    {}\nspec:\n  updateStrategy:\n    rollingUpdate:\n      maxSurge: 1\n      maxUnavailable: 0\n    type: RollingUpdate\n  selector:\n    matchLabels:\n     ",
+  "content_v2_sample": "apiVersion: apps/v1\nkind: DaemonSet\nmetadata:\n  name: ztunnel\n  namespace: \"istio-system\"\n  labels:\n    app.kubernetes.io/name: ztunnel\n    app.kubernetes.io/managed-by: \"Helm\"\n    app.kubernetes.io/instance: \"ztunnel\"\n    app.kubernetes.io/part-of: \"istio\"\n    app.kubernetes.io/version: \"1.0.0\"\n    helm.sh/chart: ztunnel-1.0.0\n    \n  annotations:\n    {}\nspec:\n  updateStrategy:\n    rollingUpdate:\n      maxSurge: 1\n      maxUnavailable: 0\n    type: RollingUpdate\n  selector:\n    matchLabels:\n     "
+}

@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "releasenotes/notes/ambient-authz-nil-crash.yaml",
+    "commit_sha_1": "944f5052a4bd1216c68be8c25d6fc5589f5b1794",
+    "commit_sha_2": "d7bcf1d434fc60556b8c62464b723a16663e1274",
+    "timestamp_1": "2026-12-08 17:16:29 -0700",
+    "timestamp_2": "2026-12-01 14:36:47 -0800",
+    "content_hash_1": "eb1e539be4bea2af23f8f765b86ef0b5057ed96708b0a108367439a92b7ced7a",
+    "content_hash_2": "96dd2bd7007c98ce9c2e4de41cfdeebe6757da0ec231ad053742dfa31e3eab70",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: security\nissue: []\nreleaseNotes:\n  - |\n    **Fixed** a crash in istiod in ambient mode when an `AuthorizationPolicy` had an empty `to` or `from` entry. Such entries are now treated as an empty `operation` or `source`, matching the sidecar behavior.\nsecurityNotes:\n  - |\n    __[CVE-2026-144421](https://nvd.nist.gov/vuln/detail/CVE-2026-144421)__ / __[GHSA-8jw7-82jp-wr2c](https://github.com/istio/istio/security/advisories/GHSA-8jw7-82jp-wr2c)__:",
+  "content_v2_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: security\nissue: []\nreleaseNotes:\n  - |\n    **Fixed** a crash in istiod in ambient mode when an `AuthorizationPolicy` had an empty `to` or `from` entry. Such entries are now treated as an empty `operation` or `source`, matching the sidecar behavior.\nsecurityNotes:\n  - |\n    __[GHSA-8jw7-82jp-wr2c](https://github.com/istio/istio/security/advisories/GHSA-8jw7-82jp-wr2c)__: In ambient mode, an `AuthorizationPolicy` with an empty `to` or `from` en"
+}

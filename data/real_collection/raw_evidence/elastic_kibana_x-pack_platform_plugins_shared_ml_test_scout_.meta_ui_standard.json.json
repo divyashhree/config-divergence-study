@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/shared/ml/test/scout/.meta/ui/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "dc5ce7ec1220311a5b3e65ad0f5a142e75725bda01797e2977843903671763a6",
+    "content_hash_2": "fbcd3eebfcd6e7abdb7f615f0902d5c43127d0e225a92fe1d0ed8b9896179539",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"a3b34d1e36d3a1cfae19e35aa127a266e44e0b4c\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"bc6aa97a6c2d787-a0104f7a4f9a2c2\",\n      \"title\": \"classification creation bank marketing classification: full creation journey\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/shared/ml/test/scout/ui/tests/classification_creation.spec.ts\",\n        \"line\": 100,\n",
+  "content_v2_sample": "{\n  \"sha1\": \"34f53adc3e62e16e7d6bfcff9fc3e3b794f58cf9\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"bc6aa97a6c2d787-a0104f7a4f9a2c2\",\n      \"title\": \"classification creation bank marketing classification: full creation journey\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/shared/ml/test/scout/ui/tests/classification_creation.spec.ts\",\n        \"line\": 100,\n"
+}

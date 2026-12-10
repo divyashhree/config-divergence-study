@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-12-10T08-17-14Z",
+  "total_adjudicated": 4,
+  "adjudication_decisions": [
+    {
+      "divergence_id": "argoproj/argo-cd:helm:production:0",
+      "adjudicator_category": "undetermined",
+      "adjudicator_rationale": "Reviewer A vs B disagreement: intentional (conf=4) vs suspicious_unconfirmed (conf=2). File located in testdata/example with production naming creates genuine ambiguity. Insufficient evidence (file content, test code integration, commit history not examined) to confidently classify as intentional vs accidental. Marked undetermined pending evidence review.",
+      "source": "expert_adjudication"
+    },
+    {
+      "divergence_id": "argoproj/argo-cd:helm:production:2",
+      "adjudicator_category": "undetermined",
+      "adjudicator_rationale": "Reviewer A vs B disagreement: suspicious_unconfirmed (conf=3) vs intentional (conf=3). File located in testdata/example with production naming creates genuine ambiguity. Insufficient evidence (file content, test code integration, commit history not examined) to confidently classify as intentional vs accidental. Marked undetermined pending evidence review.",
+      "source": "expert_adjudication"
+    },
+    {
+      "divergence_id": "argoproj/argo-cd:helm:production:3",
+      "adjudicator_category": "undetermined",
+      "adjudicator_rationale": "Reviewer A vs B disagreement: suspicious_unconfirmed (conf=3) vs intentional (conf=3). File located in testdata/example with production naming creates genuine ambiguity. Insufficient evidence (file content, test code integration, commit history not examined) to confidently classify as intentional vs accidental. Marked undetermined pending evidence review.",
+      "source": "expert_adjudication"
+    },
+    {
+      "divergence_id": "stefanprodan/podinfo:helm:prod:0",
+      "adjudicator_category": "undetermined",
+      "adjudicator_rationale": "Reviewer A vs B disagreement: intentional (conf=4) vs suspicious_unconfirmed (conf=2). File located in production context with production naming creates genuine ambiguity. Insufficient evidence (file content, test code integration, commit history not examined) to confidently classify as intentional vs accidental. Marked undetermined pending evidence review.",
+      "source": "expert_adjudication"
+    },
+    {
+      "divergence_id": "podinfo:helm:charts\\podinfo\\values-prod.yaml:1846c91",
+      "adjudicator_category": "undetermined",
+      "adjudicator_rationale": "Reviewer A vs B disagreement: intentional (conf=4) vs suspicious_unconfirmed (conf=2). File located in production context with production naming creates genuine ambiguity. Insufficient evidence (file content, test code integration, commit history not examined) to confidently classify as intentional vs accidental. Marked undetermined pending evidence review.",
+      "source": "expert_adjudication"
+    }
+  ],
+  "duplicate_mapping": {
+    "podinfo:helm:charts\\podinfo\\values-prod.yaml:1846c91": "stefanprodan/podinfo:helm:prod:0"
+  }
+}

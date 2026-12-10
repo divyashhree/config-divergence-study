@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "manifests/charts/istio-control/istio-discovery/values.yaml",
+    "commit_sha_1": "7cfe59c5abf63e71158e78001d40430f10d564a6",
+    "commit_sha_2": "d7bcf1d434fc60556b8c62464b723a16663e1274",
+    "timestamp_1": "2026-12-08 16:00:29 +0500",
+    "timestamp_2": "2026-12-01 14:36:47 -0800",
+    "content_hash_1": "3df2d5e27ba9221aa5a254200804c0d96fca663d9db1ed20898aab9fe6b75540",
+    "content_hash_2": "c53023e6780cbd57beb34763dbd1db349cb63a442de35c836393f9b50c1cf568",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "# \"_internal_defaults_do_not_set\" is a workaround for Helm limitations. Users should NOT set \"._internal_defaults_do_not_set\" explicitly, but rather directly set the fields internally.\n# For instance, instead of `--set _internal_defaults_do_not_set.foo=bar``, just set `--set foo=bar`.\n_internal_defaults_do_not_set:\n  autoscaleEnabled: true\n  autoscaleMin: 1\n  autoscaleMax: 5\n  autoscaleBehavior: {}\n  replicaCount: 1\n  rollingMaxSurge: 100%\n  rollingMaxUnavailable: 25%\n\n  hub: \"\"\n  tag: \"\"\n  vari",
+  "content_v2_sample": "# \"_internal_defaults_do_not_set\" is a workaround for Helm limitations. Users should NOT set \"._internal_defaults_do_not_set\" explicitly, but rather directly set the fields internally.\n# For instance, instead of `--set _internal_defaults_do_not_set.foo=bar``, just set `--set foo=bar`.\n_internal_defaults_do_not_set:\n  autoscaleEnabled: true\n  autoscaleMin: 1\n  autoscaleMax: 5\n  autoscaleBehavior: {}\n  replicaCount: 1\n  rollingMaxSurge: 100%\n  rollingMaxUnavailable: 25%\n\n  hub: \"\"\n  tag: \"\"\n  vari"
+}

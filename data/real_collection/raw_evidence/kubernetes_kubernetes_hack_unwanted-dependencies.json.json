@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "kubernetes/kubernetes",
+    "repo_path": ".repo_cache\\kubernetes\\kubernetes",
+    "file_path": "hack/unwanted-dependencies.json",
+    "commit_sha_1": "1aa32ee733fe088640d8f7c5ec5c827041fe9634",
+    "commit_sha_2": "155e2c81fd557ad8364497652c4ef469e7f47679",
+    "timestamp_1": "2026-12-03 23:43:47 -0500",
+    "timestamp_2": "2026-11-20 21:42:08 -0500",
+    "content_hash_1": "43191561e1c7365daaaf873d443d7155e9d555d469409aac99e1d7165a9c9733",
+    "content_hash_2": "6f9d03196270dd6d3b4f3d4677ea7e35e7f69854186dc4893791c99700101419",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 3 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"spec\": {\n    \"pinnedModules\": {\n      \"github.com/fsnotify/fsnotify\": {\n        \"version\": \"v1.9.0\",\n        \"reason\": \"pin to v1.9.0 until we figure out what the future of fsnotify library is, see #138812\"\n      },\n      \"github.com/google/cel-go\": {\n        \"version\": \"v0.29.2\",\n        \"reason\": \"pin to v0.29.2 until the CEL runtime cost changes in newer releases are handled, see #141056\"\n      }\n    },\n    \"unwantedModules\": {\n      \"cloud.google.com/go\": \"cloud dependency\",\n      \"clou",
+  "content_v2_sample": "{\n  \"spec\": {\n    \"pinnedModules\": {\n      \"github.com/fsnotify/fsnotify\": {\n        \"version\": \"v1.9.0\",\n        \"reason\": \"pin to v1.9.0 until we figure out what the future of fsnotify library is, see #138812\"\n      },\n      \"github.com/google/cel-go\": {\n        \"version\": \"v0.29.2\",\n        \"reason\": \"pin to v0.29.2 until the CEL runtime cost changes in newer releases are handled, see #141056\"\n      },\n      \"github.com/grpc-ecosystem/grpc-gateway/v2\": {\n        \"version\": \"v2.29.0\",\n        "
+}

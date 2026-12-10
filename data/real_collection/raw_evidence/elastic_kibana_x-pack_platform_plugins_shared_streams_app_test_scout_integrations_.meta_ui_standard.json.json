@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/shared/streams_app/test/scout/integrations/.meta/ui/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "98e95b545aacb08691b3b59386e9411cde56bb7a2d7f87953c6c098192526f5f",
+    "content_hash_2": "5ad27bba7c8d448a32f54471182955204b65ca047d0f96c773e31505c485c5d1",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"87af0fa3288dd0a20886ba8b934c9a408e531dab\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"3eabf3c64db686b-744ce32675c025c\",\n      \"title\": \"Setup environment for streams tests\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/shared/streams_app/test/scout/integrations/ui/tests/global.setup.ts\",\n        \"line\": 5,\n        \"column\": 1\n      }\n    },\n    {\n      \"id\": \"5f463ac1423e49e-a27e59b0",
+  "content_v2_sample": "{\n  \"sha1\": \"16fe17408e07020214a6e798d010295447d4069e\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"3eabf3c64db686b-744ce32675c025c\",\n      \"title\": \"Setup environment for streams tests\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/shared/streams_app/test/scout/integrations/ui/tests/global.setup.ts\",\n        \"line\": 5,\n        \"column\": 1\n      }\n    },\n    {\n      \"id\": \"5f463ac1423e49e-a27e59b0"
+}

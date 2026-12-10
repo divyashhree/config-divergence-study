@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "releasenotes/notes/xds-cluster-binding.yaml",
+    "commit_sha_1": "944f5052a4bd1216c68be8c25d6fc5589f5b1794",
+    "commit_sha_2": "d7bcf1d434fc60556b8c62464b723a16663e1274",
+    "timestamp_1": "2026-12-08 17:16:29 -0700",
+    "timestamp_2": "2026-12-01 14:36:47 -0800",
+    "content_hash_1": "3b88d21f39081778484814d64959dab33e966cfbc606b0883f305e6e500c89c8",
+    "content_hash_2": "c901a7385a88ff08e98e772739cd4ccaf799e100e389f728b9d9032f24271a7f",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: security\nissue: []\nreleaseNotes:\n  - |\n    **Fixed** istiod accepting a node metadata `CLUSTER_ID` that differs from the cluster the proxy's token was validated against.\nsecurityNotes:\n  - |\n    __[CVE-2026-145237](https://nvd.nist.gov/vuln/detail/CVE-2026-145237)__ / __[GHSA-gf6w-6mxv-5fj4](https://github.com/istio/istio/security/advisories/GHSA-gf6w-6mxv-5fj4)__: In multicluster installations, a proxy could claim another cluster's `CLUSTER_",
+  "content_v2_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: security\nissue: []\nreleaseNotes:\n  - |\n    **Fixed** istiod accepting a node metadata `CLUSTER_ID` that differs from the cluster the proxy's token was validated against.\nsecurityNotes:\n  - |\n    __[GHSA-gf6w-6mxv-5fj4](https://github.com/istio/istio/security/advisories/GHSA-gf6w-6mxv-5fj4)__: In multicluster installations, a proxy could claim another cluster's `CLUSTER_ID` and receive that cluster's `kubernetes://` secrets over SDS.\n    - CVS"
+}

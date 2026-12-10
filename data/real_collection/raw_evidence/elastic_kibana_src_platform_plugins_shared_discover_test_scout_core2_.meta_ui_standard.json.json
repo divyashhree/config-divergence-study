@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "src/platform/plugins/shared/discover/test/scout/core2/.meta/ui/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "e0ec3c5a2494a6e4561b2fb342054ad41e657246de21faddf799d492a8ae8165",
+    "content_hash_2": "a672c69c23eee21b6cba6581f679527fe0215ad15b3d34db02ad6bb8456eaa3c",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"fe0ae69cf64ee373817d667fd0c4acc402a83187\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"ef7eb023b6bb2c5-70753e6cedbcd4d\",\n      \"title\": \"Setup Discover tests data\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [],\n      \"location\": {\n        \"file\": \"src/platform/plugins/shared/discover/test/scout/core2/ui/tests/global.setup.ts\",\n        \"line\": 7,\n        \"column\": 1\n      }\n    },\n    {\n      \"id\": \"822742ab343a479-aec6cc26b2f6b5a\",\n      \"title\"",
+  "content_v2_sample": "{\n  \"sha1\": \"096e6e65e260a18c664909d4bf7d60e660666fac\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"ef7eb023b6bb2c5-70753e6cedbcd4d\",\n      \"title\": \"Setup Discover tests data\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [],\n      \"location\": {\n        \"file\": \"src/platform/plugins/shared/discover/test/scout/core2/ui/tests/global.setup.ts\",\n        \"line\": 7,\n        \"column\": 1\n      }\n    },\n    {\n      \"id\": \"822742ab343a479-aec6cc26b2f6b5a\",\n      \"title\""
+}

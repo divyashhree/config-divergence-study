@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "package.json",
+    "commit_sha_1": "2eb927f5232d979bcd24c9b2123c3ff58e992562",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-09 16:55:30 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "c81657b24cee45b81820ed298437756ff5dad750007b1d4a290c3872b3f869f1",
+    "content_hash_2": "e8dad7c577c0e64edc6d4a90bd8088b8ee8d09c9be3066dca2bc3837c2850868",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"name\": \"kibana\",\n  \"description\": \"Kibana is a browser based analytics and search dashboard for Elasticsearch. Kibana is a snap to setup and start using. Kibana strives to be easy to get started with, while also being flexible and powerful, just like Elasticsearch.\",\n  \"keywords\": [\n    \"kibana\",\n    \"elasticsearch\",\n    \"logstash\",\n    \"analytics\",\n    \"visualizations\",\n    \"dashboards\",\n    \"dashboarding\"\n  ],\n  \"private\": true,\n  \"version\": \"9.7.0\",\n  \"branch\": \"main\",\n  \"types\": \"./kiba",
+  "content_v2_sample": "{\n  \"name\": \"kibana\",\n  \"description\": \"Kibana is a browser based analytics and search dashboard for Elasticsearch. Kibana is a snap to setup and start using. Kibana strives to be easy to get started with, while also being flexible and powerful, just like Elasticsearch.\",\n  \"keywords\": [\n    \"kibana\",\n    \"elasticsearch\",\n    \"logstash\",\n    \"analytics\",\n    \"visualizations\",\n    \"dashboards\",\n    \"dashboarding\"\n  ],\n  \"private\": true,\n  \"version\": \"9.7.0\",\n  \"branch\": \"main\",\n  \"types\": \"./kiba"
+}

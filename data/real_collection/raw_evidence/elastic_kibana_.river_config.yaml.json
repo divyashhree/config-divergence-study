@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": ".river/config.yaml",
+    "commit_sha_1": "7949fb3e35afdc62fc8e8b8d28bcd9ab4c12bb37",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-09 17:13:40 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "99ac2af5a929816ab994e9660bbb8c5df16d1b27cf6124f9e46fcf627c54dfe4",
+    "content_hash_2": "600afe744f9b14b78a54281b2ca8f77cf4cbce65b7f97fbf99d0e1279d0889d1",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "# Pulled into the prepared image during the River bake, which holds the registry\n# credential only for the pull. Sessions have no registry credential, so\n# `pnpm es serverless` uses these local copies (see maybePullDockerImage).\nimages:\n  - docker.elastic.co/kibana-ci/elasticsearch-serverless:latest-verified\n  - docker.elastic.co/kibana-ci/uiam:latest-verified\n  - docker.elastic.co/kibana-ci/uiam-azure-cosmos-emulator:latest-verified\n  - docker.elastic.co/cloud-ci/k8s-arch/relay-dev:latest\nservi",
+  "content_v2_sample": "# Pulled into the prepared image during the River bake, which holds the registry\n# credential only for the pull. Sessions have no registry credential, so\n# `pnpm es serverless` uses these local copies (see maybePullDockerImage).\nimages:\n  - docker.elastic.co/kibana-ci/elasticsearch-serverless:latest-verified\n  - docker.elastic.co/kibana-ci/uiam:latest-verified\n  - docker.elastic.co/kibana-ci/uiam-azure-cosmos-emulator:latest-verified\nservices:\n  elasticsearch:\n    # Services can't declare depend"
+}

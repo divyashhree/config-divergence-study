@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "hashicorp/terraform",
+    "repo_path": ".repo_cache\\hashicorp\\terraform",
+    "file_path": "internal/command/views/json/testdata/diagnostic/error-with-source-code-subject-but-no-context.json",
+    "commit_sha_1": "b07e3171bff445f459e8ccfbc4b42ae50ac78114",
+    "commit_sha_2": "c887658e0c55939e0ca76bd9035944f1e47bf239",
+    "timestamp_1": "2026-11-26 16:44:29 +0000",
+    "timestamp_2": "2026-11-09 11:14:16 +0000",
+    "content_hash_1": "ef2ce8f72d797579dddee05c74efd4319f18e52693b7722d12e4a56698b7414e",
+    "content_hash_2": "c0a7f043990ba68319b4cf2a3d2e3910228f8513cbf32229db2cc6af4a78e931",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"severity\": \"error\",\n  \"summary\": \"Nonsense input\",\n  \"detail\": \"What you wrote makes no sense\",\n  \"range\": {\n    \"filename\": \"short.tf\",\n    \"start\": {\n      \"line\": 1,\n      \"column\": 5,\n      \"byte\": 4\n    },\n    \"end\": {\n      \"line\": 1,\n      \"column\": 10,\n      \"byte\": 9\n    }\n  },\n  \"snippet\": {\n    \"context\": \"bad_blk \\\"one\\\" \\\"two\\\"\",\n    \"code\": \"bad_blk \\\"one\\\" \\\"two\\\"\",\n    \"start_line\": 1,\n    \"highlight_start_offset\": 4,\n    \"highlight_end_offset\": 9,\n    \"values\": []\n  }\n}\n",
+  "content_v2_sample": "{\n  \"severity\": \"error\",\n  \"summary\": \"Nonsense input\",\n  \"detail\": \"What you wrote makes no sense\",\n  \"range\": {\n    \"filename\": \"short.tf\",\n    \"start\": {\n      \"line\": 1,\n      \"column\": 5,\n      \"byte\": 4\n    },\n    \"end\": {\n      \"line\": 1,\n      \"column\": 10,\n      \"byte\": 9\n    }\n  },\n  \"snippet\": {\n    \"context\": null,\n    \"code\": \"bad source code\",\n    \"start_line\": 1,\n    \"highlight_start_offset\": 4,\n    \"highlight_end_offset\": 9,\n    \"values\": []\n  }\n}\n"
+}

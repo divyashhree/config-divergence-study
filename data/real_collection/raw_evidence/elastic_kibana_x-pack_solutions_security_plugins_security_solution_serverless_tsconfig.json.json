@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/solutions/security/plugins/security_solution_serverless/tsconfig.json",
+    "commit_sha_1": "bf0549e9746426e025488710a88b91ef127c9689",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-09 16:07:50 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "510a579c8843e42dd72c9ba18023a96a206d7e525b860d9af494ff5898526fb3",
+    "content_hash_2": "8385d43cac9efd19442e59ecd021d7dfb620b2ad29c2a215dcebb4d0572ceeee",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"extends\": \"@kbn/tsconfig-base/tsconfig.json\",\n  \"compilerOptions\": {\n    \"outDir\": \"target/types\"\n  },\n  \"include\": [\n    \"index.ts\",\n    \"common/**/*.ts\",\n    \"public/**/*.ts\",\n    \"public/**/*.tsx\",\n    \"server/**/*.ts\",\n    \"test/scout/**/*\",\n    \"../../../../../typings/**/*\"\n  ],\n  \"exclude\": [\"target/**/*\"],\n  \"kbn_references\": [\n    \"@kbn/core\",\n    \"@kbn/app-header\",\n    \"@kbn/config-schema\",\n    \"@kbn/management-plugin\",\n    \"@kbn/security-plugin\",\n    \"@kbn/security-solution-ess\",\n",
+  "content_v2_sample": "{\n  \"extends\": \"@kbn/tsconfig-base/tsconfig.json\",\n  \"compilerOptions\": {\n    \"outDir\": \"target/types\"\n  },\n  \"include\": [\n    \"index.ts\",\n    \"common/**/*.ts\",\n    \"public/**/*.ts\",\n    \"public/**/*.tsx\",\n    \"server/**/*.ts\",\n    \"test/scout/**/*\",\n    \"../../../../../typings/**/*\"\n  ],\n  \"exclude\": [\"target/**/*\"],\n  \"kbn_references\": [\n    \"@kbn/core\",\n    \"@kbn/app-header\",\n    \"@kbn/config-schema\",\n    \"@kbn/management-plugin\",\n    \"@kbn/security-plugin\",\n    \"@kbn/security-solution-ess\",\n"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "not_estimable",
+  "reason": "Insufficient positive labels for publication (accidental: 0 items (threshold: 20))",
+  "threshold": 20,
+  "n_common_items": 120,
+  "class_counts": {
+    "intentional": 120
+  },
+  "note": "No metrics computed. Provide at least 20 items per class to enable validation."
+}

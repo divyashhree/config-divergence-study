@@ -1,0 +1,25 @@
+{
+  "processing_date": "2026-12-10T13:04:01.126848",
+  "submission_status": "VALID",
+  "reviewers": 2,
+  "divergences_per_reviewer": 20,
+  "validation": {
+    "reviewer_a": {
+      "valid": true,
+      "errors": 0,
+      "warnings": 1
+    },
+    "reviewer_b": {
+      "valid": true,
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "agreement_metrics": {
+    "percent_agreement": 0.75,
+    "cohens_kappa": -0.1364,
+    "kappa_ci": null,
+    "disagreements": 5
+  },
+  "next_steps": "ADJUDICATION_REQUIRED"
+}

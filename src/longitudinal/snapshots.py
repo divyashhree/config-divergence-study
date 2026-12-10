@@ -16,6 +16,7 @@ from typing import Any
 
 import pandas as pd
 
+from src.parsing.filters import filter_deployment_files
 from src.parsing.helm import discover_chart_directories, discover_env_values_files
 from src.parsing.kustomize import discover_kustomize_structures
 from src.utils.config import get_section
@@ -65,6 +66,7 @@ def _inspect_commit_configs(
 ) -> dict[str, Any]:
     """Inspect Helm charts and Kustomize overlays present at `commit_sha`."""
     file_list = list_files_at_commit(repo_path, commit_sha)
+    file_list = filter_deployment_files(file_list)
     chart_dirs = discover_chart_directories(repo_path, file_list)
 
     helm_envs: dict[str, dict[str, str]] = {}

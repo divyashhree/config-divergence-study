@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "hashicorp/terraform",
+    "repo_path": ".repo_cache\\hashicorp\\terraform",
+    "file_path": "internal/command/views/json/testdata/diagnostic/error-with-empty-highlight-range-at-end-of-source-code.json",
+    "commit_sha_1": "b07e3171bff445f459e8ccfbc4b42ae50ac78114",
+    "commit_sha_2": "c887658e0c55939e0ca76bd9035944f1e47bf239",
+    "timestamp_1": "2026-11-26 16:44:29 +0000",
+    "timestamp_2": "2026-11-09 11:14:16 +0000",
+    "content_hash_1": "8ffaf967a1754a0f2e134b8a5e1b773015f76ca771b0e0f8e8f1247935be255c",
+    "content_hash_2": "6b0e3c02d2b69de637738738c85afde89fc730386324e6e8985be0b990a65680",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"severity\": \"error\",\n  \"summary\": \"You forgot something\",\n  \"detail\": \"Please finish your thought\",\n  \"range\": {\n    \"filename\": \"short.tf\",\n    \"start\": {\n      \"line\": 1,\n      \"column\": 20,\n      \"byte\": 19\n    },\n    \"end\": {\n      \"line\": 1,\n      \"column\": 21,\n      \"byte\": 20\n    }\n  },\n  \"snippet\": {\n    \"context\": \"bad_blk \\\"one\\\" \\\"two\\\"\",\n    \"code\": \"bad_blk \\\"one\\\" \\\"two\\\"\",\n    \"start_line\": 1,\n    \"highlight_start_offset\": 19,\n    \"highlight_end_offset\": 19,\n    \"values\": []\n ",
+  "content_v2_sample": "{\n  \"severity\": \"error\",\n  \"summary\": \"You forgot something\",\n  \"detail\": \"Please finish your thought\",\n  \"range\": {\n    \"filename\": \"short.tf\",\n    \"start\": {\n      \"line\": 1,\n      \"column\": 16,\n      \"byte\": 15\n    },\n    \"end\": {\n      \"line\": 1,\n      \"column\": 17,\n      \"byte\": 16\n    }\n  },\n  \"snippet\": {\n    \"context\": null,\n    \"code\": \"bad source code\",\n    \"start_line\": 1,\n    \"highlight_start_offset\": 15,\n    \"highlight_end_offset\": 15,\n    \"values\": []\n  }\n}\n"
+}

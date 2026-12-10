@@ -2,7 +2,7 @@
   "research_question": "RQ3: Is higher accidental divergence associated with subsequent maintenance activity?",
   "h4_status": "not_estimable",
   "status": "exploratory_single_cluster",
-  "n_observations": 23,
+  "n_observations": 21,
   "n_clusters": 1,
   "base_model": {
     "status": "estimated",
@@ -281,5 +281,15 @@
     "n_staging_prod_non_scaling": 1150,
     "n_dev_prod_non_scaling": 1150
   },
-  "scientific_note": "Exploratory GLM on 23 snapshot-months from 1 repository cluster (podinfo). No statistically significant association detected (IRR=1.035, p=0.953). This does not prove absence of relationship in general systems; cluster-robust inference requires >= 8 independent clusters."
+  "scientific_note": "Exploratory GLM on 21 panel months from 1 repository cluster (podinfo). No statistically significant association detected (IRR=0.617, p=0.391). This does not prove absence of relationship in general systems; cluster-robust inference requires >= 8 independent clusters.",
+  "reconciliation": {
+    "n_observations": {
+      "old": 23,
+      "new": 21,
+      "artifact": "analysis_dataset.csv"
+    }
+  },
+  "scientific_note_original_stale": "Exploratory GLM on 23 snapshot-months from 1 repository cluster (podinfo). No statistically significant association detected (IRR=1.035, p=0.953). This does not prove absence of relationship in general systems; cluster-robust inference requires >= 8 independent clusters.",
+  "scientific_note_corrected_at": "2026-12-10",
+  "scientific_note_correction_reason": "The original note reused IRR=1.035 and p=0.953 from an older 23-month model. The base_model in this file is the 21-month model; the note was regenerated from it."
 }

@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "src/platform/plugins/shared/data_view_management/test/scout/.meta/ui/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "65d641fee48fe40095948e21834fadd793ea0ae9e3e72e44680b8e51a34f316c",
+    "content_hash_2": "19ecccd9cf8f8f5bae2b3635c9923b4dbc6317bab26f32f2e890cd2d24c71745",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"f944e4bd6f8b108ede97bd99a558d2e2f8ac5a0c\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"8c14e37978b63eb-90cd8425ca1bc42\",\n      \"title\": \"Data views empty state shows empty state then allows creating a data view once data is available\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"src/platform/plugins/shared/data_view_management/test/",
+  "content_v2_sample": "{\n  \"sha1\": \"baa6938b30822c62ff26137b1e7888384c2a788e\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"8c14e37978b63eb-90cd8425ca1bc42\",\n      \"title\": \"Data views empty state shows empty state then allows creating a data view once data is available\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"src/platform/plugins/shared/data_view_management/test/"
+}

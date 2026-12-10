@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "kubernetes/kubernetes",
+    "repo_path": ".repo_cache\\kubernetes\\kubernetes",
+    "file_path": "test/fixtures/pkg/kubectl/cmd/auth/rbac-resource-plus.yaml",
+    "commit_sha_1": "130b1951a44c2455682d25b8c1ae6c0b345dbc40",
+    "commit_sha_2": "e33f7a63a72e13c305cf53e54b474c74d51e8794",
+    "timestamp_1": "2026-12-06 07:05:11 -0500",
+    "timestamp_2": "2026-11-25 12:01:15 -0500",
+    "content_hash_1": "a51ad4428a29865ed2995da12324fbed41a79f48b737e8117d86be0c0639a297",
+    "content_hash_2": "f0bb7309cebc6268a483f0b61341d70fdb6c89728c01dabf5d6e6f99d8295bf9",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: v1\nitems:\n- apiVersion: rbac.authorization.k8s.io/v1\n  kind: ClusterRole\n  metadata:\n    labels:\n      test-cmd: auth\n    name: testing-CR\n  rules:\n  - apiGroups:\n    - \"\"\n    resources:\n    - pods\n    verbs:\n    - create\n    - delete\n    - deletecollection\n    - get\n    - list\n    - patch\n    - update\n    - watch\n\n- apiVersion: v1\n  kind: Pod\n  metadata:\n    name: valid-pod\n    labels:\n      name: valid-pod\n  spec:\n    containers:\n    - name: kubernetes-serve-hostname\n      image: r",
+  "content_v2_sample": "apiVersion: v1\nitems:\n- apiVersion: rbac.authorization.k8s.io/v1\n  kind: ClusterRole\n  metadata:\n    labels:\n      test-cmd: auth\n    name: testing-CR\n  rules:\n  - apiGroups:\n    - \"\"\n    resources:\n    - pods\n    verbs:\n    - create\n    - delete\n    - deletecollection\n    - get\n    - list\n    - patch\n    - update\n    - watch\n\n- apiVersion: v1\n  kind: Pod\n  metadata:\n    name: valid-pod\n    labels:\n      name: valid-pod\n  spec:\n    containers:\n    - name: kubernetes-serve-hostname\n      image: r"
+}

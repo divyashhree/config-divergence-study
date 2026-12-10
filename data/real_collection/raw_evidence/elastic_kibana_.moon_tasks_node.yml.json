@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": ".moon/tasks/node.yml",
+    "commit_sha_1": "6db91a339e8cbfa7a97eb05901d758d32d851aa0",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-09 21:18:35 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "73c1442f46462e0c65794ffcf268ff5b70533f625f91a8391ab38072588d0b74",
+    "content_hash_2": "6e22e48676de7e18246e038e1046c2e8a8b9f0a69a73b72029fe319e5bc47f37",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "$schema: https://moonrepo.dev/schemas/v2/tasks.json\n\ninheritedBy:\n  toolchain: node\n\nfileGroups:\n  sharedGlobals: [ ]\n  default:\n    - '**/*'\n  production: [ ]\n  scoutGlobals:\n    - '/scripts/scout.js'\n    - '/package.json'\n    - '/pnpm-lock.yaml'\n    - '/.nvmrc'\n    - '/src/setup_node_env/**/*'\n\ntasks:\n  # Carry runtime source changes to downstream test suites.\n  test-source-upstream:\n    command: noop\n    inputs:\n      - '@group(default)'\n      # Docs never change runtime behavior for downstre",
+  "content_v2_sample": "$schema: https://moonrepo.dev/schemas/v2/tasks.json\n\ninheritedBy:\n  toolchain: node\n\nfileGroups:\n  sharedGlobals: [ ]\n  default:\n    - '**/*'\n  production: [ ]\n  scoutGlobals:\n    - '/scripts/scout.js'\n    - '/package.json'\n    - '/pnpm-lock.yaml'\n    - '/.nvmrc'\n    - '/src/setup_node_env/**/*'\n\ntasks:\n  # Carry runtime source changes to downstream test suites.\n  test-source-upstream:\n    command: noop\n    inputs:\n      - '@group(default)'\n      # Docs never change runtime behavior for downstre"
+}

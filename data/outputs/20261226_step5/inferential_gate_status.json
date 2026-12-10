@@ -1,0 +1,7 @@
+{
+  "gate": "inferential_analysis",
+  "status": "not_met",
+  "n_eligible": 1,
+  "threshold": 8,
+  "message": "Only 1 eligible repositories; threshold is 8 for multi-cluster models"
+}

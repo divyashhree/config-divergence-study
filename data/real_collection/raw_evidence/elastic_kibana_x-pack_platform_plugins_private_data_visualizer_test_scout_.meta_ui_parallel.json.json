@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/private/data_visualizer/test/scout/.meta/ui/parallel.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "49137f715d75097bfba8336b10db7e3cd7a3c088fd2364009a3599c57f6483b4",
+    "content_hash_2": "196fd13621bae8d6c1828eefcd7f60f39246fe8f1399b02f4250e4323500220e",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"dd74165f013dc93b2789c76e5f3465889b1d4a65\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"9e156c7c212e11b-f2cd2d3cdc77643\",\n      \"title\": \"Ingest data to Elasticsearch\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/private/data_visualizer/test/scout/ui/parallel_tests/global.setup.ts\",\n        \"line\": 5,\n        \"column\": 1\n      }\n    },\n    {\n      \"id\": \"60d8218dafa8e69-b0d8d76ebf5387",
+  "content_v2_sample": "{\n  \"sha1\": \"b2c6e1980464e9ed2f1e46517f477a0bcc64b1d4\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"9e156c7c212e11b-f2cd2d3cdc77643\",\n      \"title\": \"Ingest data to Elasticsearch\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/private/data_visualizer/test/scout/ui/parallel_tests/global.setup.ts\",\n        \"line\": 5,\n        \"column\": 1\n      }\n    },\n    {\n      \"id\": \"60d8218dafa8e69-b0d8d76ebf5387"
+}

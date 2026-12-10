@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/solutions/security/plugins/security_solution/test/scout_alertzero/.meta/api/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "18a6d3fb83c9a47fac30cf28244574755a8e8d1edecfb597c15658205ebe4cfb",
+    "content_hash_2": "51e93b16630f827ce18c2b62d20449333958c3673d39dc925d56ca02cdf32d40",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"359e199bff07d6ccb281786e8b6928578ddf87b3\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"c7379e04d6c2c47-98ead6f69254d9e\",\n      \"title\": \"Alert Triage revoke decision - two spaces refuses an analyst who cannot write the decisions index, and changes nothing\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/solutions/security/plugin",
+  "content_v2_sample": "{\n  \"sha1\": \"d3a4642ea3dc9b1d9f72fafb89be76dd5a0d8f29\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"c7379e04d6c2c47-98ead6f69254d9e\",\n      \"title\": \"Alert Triage revoke decision - two spaces refuses an analyst who cannot write the decisions index, and changes nothing\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/solutions/security/plugin"
+}

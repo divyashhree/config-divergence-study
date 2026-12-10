@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-10T04:41:22.877364",
+  "total_repos": 6,
+  "successful": 2,
+  "failed": 4,
+  "total_divergences": 0,
+  "results": [
+    {
+      "repo_id": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "stars": 8775,
+      "branch": "main",
+      "commit_sha": "a5f89e58fdd6ee4e803ab1694c96f7e5b9983a9f",
+      "helm_values": 2,
+      "kustomize_overlays": 0,
+      "divergences_detected": 0,
+      "status": "success"
+    },
+    {
+      "repo_id": "kptdev/kpt",
+      "url": "https://github.com/kptdev/kpt",
+      "stars": 1914,
+      "branch": "main",
+      "commit_sha": "be2bb9213af8de9c75f3b2fd76bd23a3d823a54c",
+      "helm_values": 0,
+      "kustomize_overlays": 2,
+      "divergences_detected": 0,
+      "status": "success"
+    }
+  ],
+  "errors": [
+    {
+      "repo_id": "argoproj/argo-cd",
+      "error": "Clone failed"
+    },
+    {
+      "repo_id": "helm/charts",
+      "error": "Clone failed"
+    },
+    {
+      "repo_id": "stefanprodan/podinfo",
+      "error": "Clone failed"
+    },
+    {
+      "repo_id": "kubernetes-sigs/kustomize",
+      "error": "Clone failed"
+    }
+  ]
+}

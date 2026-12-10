@@ -1,0 +1,275 @@
+[
+  {
+    "repo_id": "stefanprodan/podinfo",
+    "url": "https://github.com/stefanprodan/podinfo",
+    "assessed_at": "2026-12-10T05:30:19.909883+00:00",
+    "eligible": true,
+    "criteria_results": [
+      {
+        "criterion": "not_fork",
+        "observed_value": false,
+        "required_threshold": false,
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "not_archived",
+        "observed_value": false,
+        "required_threshold": false,
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "not_template_or_tutorial",
+        "observed_value": false,
+        "required_threshold": false,
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "min_stars",
+        "observed_value": 6058,
+        "required_threshold": ">= 5",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "has_k8s_config",
+        "observed_value": [
+          "helm",
+          "kustomize"
+        ],
+        "required_threshold": "helm and/or kustomize",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "min_environments",
+        "observed_value": 3,
+        "required_threshold": ">= 2",
+        "passed": true,
+        "detail": "Detected environments: ['development', 'production', 'staging']"
+      },
+      {
+        "criterion": "min_contributors",
+        "observed_value": 78,
+        "required_threshold": ">= 3",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "min_config_commits",
+        "observed_value": 588,
+        "required_threshold": ">= 50",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "min_history_days_post_multi_env",
+        "observed_value": 2415,
+        "required_threshold": ">= 365",
+        "passed": true,
+        "detail": "Days from first multi-environment commit to latest commit"
+      },
+      {
+        "criterion": "min_follow_up_observation_days",
+        "observed_value": 2415,
+        "required_threshold": ">= 90",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "exclusion_reasons": [],
+    "config_types": [
+      "helm",
+      "kustomize"
+    ],
+    "environments_detected": [
+      "development",
+      "production",
+      "staging"
+    ],
+    "environment_evidence": {
+      "helm:charts/podinfo": {
+        "type": "helm",
+        "environments": [
+          "production"
+        ],
+        "files": {
+          "production": "charts/podinfo/values-prod.yaml"
+        }
+      },
+      "kustomize:deploy": {
+        "type": "kustomize",
+        "environments": [
+          "development",
+          "production",
+          "staging"
+        ],
+        "files": {
+          "development": "deploy/overlays/dev/kustomization.yaml",
+          "production": "deploy/overlays/production/kustomization.yaml",
+          "staging": "deploy/overlays/staging/kustomization.yaml"
+        },
+        "base_dir": null
+      }
+    },
+    "charts_found": [
+      "charts/podinfo"
+    ],
+    "kustomize_overlays_found": [
+      "deploy"
+    ],
+    "head_sha": "1846c91c241ceee4f026ebfd90120ceff269f287",
+    "first_multi_env_commit_sha": "1c4acc0b33f40b085a23d0114ca8c06e369aa9a3",
+    "first_multi_env_commit_date": "2020-04-28T16:12:44+00:00",
+    "last_commit_date": "2026-12-09T11:25:32+00:00",
+    "config_commit_count": 588,
+    "contributor_count": 78,
+    "config_file_count": 95,
+    "total_charts": 1,
+    "total_environments": 3,
+    "warnings": [
+      "Excluded 22 test/example/vendor files from environment detection"
+    ],
+    "clone_info": {
+      "repo_id": "stefanprodan/podinfo",
+      "path": "D:\\config-divergence-study\\data\\repos\\stefanprodan__podinfo",
+      "action": "cloned",
+      "head_sha": "1846c91c241ceee4f026ebfd90120ceff269f287",
+      "default_branch": "master"
+    }
+  },
+  {
+    "repo_id": "learning-cloud-native-go/myapp",
+    "url": "https://github.com/learning-cloud-native-go/myapp",
+    "assessed_at": "2026-12-10T05:38:19.887047+00:00",
+    "eligible": false,
+    "criteria_results": [
+      {
+        "criterion": "not_fork",
+        "observed_value": false,
+        "required_threshold": false,
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "not_archived",
+        "observed_value": false,
+        "required_threshold": false,
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "not_template_or_tutorial",
+        "observed_value": true,
+        "required_threshold": false,
+        "passed": false,
+        "detail": "Repository marked is_template=true on GitHub"
+      },
+      {
+        "criterion": "min_stars",
+        "observed_value": 1104,
+        "required_threshold": ">= 5",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "has_k8s_config",
+        "observed_value": [
+          "kustomize"
+        ],
+        "required_threshold": "helm and/or kustomize",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "min_environments",
+        "observed_value": 3,
+        "required_threshold": ">= 2",
+        "passed": true,
+        "detail": "Detected environments: ['development', 'production', 'staging']"
+      },
+      {
+        "criterion": "min_contributors",
+        "observed_value": 5,
+        "required_threshold": ">= 3",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "criterion": "min_config_commits",
+        "observed_value": 48,
+        "required_threshold": ">= 50",
+        "passed": false,
+        "detail": ""
+      },
+      {
+        "criterion": "min_history_days_post_multi_env",
+        "observed_value": 301,
+        "required_threshold": ">= 365",
+        "passed": false,
+        "detail": "Days from first multi-environment commit to latest commit"
+      },
+      {
+        "criterion": "min_follow_up_observation_days",
+        "observed_value": 301,
+        "required_threshold": ">= 90",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "exclusion_reasons": [
+      "not_template_or_tutorial: observed True (required False) [Repository marked is_template=true on GitHub]",
+      "min_config_commits: observed 48 (required >= 50)",
+      "min_history_days_post_multi_env: observed 301 (required >= 365) [Days from first multi-environment commit to latest commit]"
+    ],
+    "config_types": [
+      "kustomize"
+    ],
+    "environments_detected": [
+      "development",
+      "production",
+      "staging"
+    ],
+    "environment_evidence": {
+      "kustomize:k8s/services": {
+        "type": "kustomize",
+        "environments": [
+          "development",
+          "production",
+          "staging"
+        ],
+        "files": {
+          "development": "k8s/services/overlays/dev/myapp/kustomization.yaml",
+          "production": "k8s/services/overlays/prod/myapp/kustomization.yaml",
+          "staging": "k8s/services/overlays/stage/myapp/kustomization.yaml"
+        },
+        "base_dir": null
+      }
+    },
+    "charts_found": [],
+    "kustomize_overlays_found": [
+      "k8s/services"
+    ],
+    "head_sha": "e47bceb2a53e121acebb656fd050ba1790c3fe9c",
+    "first_multi_env_commit_sha": "542ed85c1b73bd9cde601e07edef320d56f304a8",
+    "first_multi_env_commit_date": "2026-01-24T13:59:49+00:00",
+    "last_commit_date": "2026-11-22T12:27:34+00:00",
+    "config_commit_count": 48,
+    "contributor_count": 5,
+    "config_file_count": 60,
+    "total_charts": 0,
+    "total_environments": 3,
+    "warnings": [
+      "Excluded 3 test/example/vendor files from environment detection"
+    ],
+    "clone_info": {
+      "repo_id": "learning-cloud-native-go/myapp",
+      "path": "D:\\config-divergence-study\\data\\repos\\learning-cloud-native-go__myapp",
+      "action": "cloned",
+      "head_sha": "e47bceb2a53e121acebb656fd050ba1790c3fe9c",
+      "default_branch": "main"
+    }
+  }
+]

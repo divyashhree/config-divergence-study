@@ -1,0 +1,17 @@
+{
+  "total_records": 19,
+  "missing_divergence_id": 0,
+  "missing_repo_id": 0,
+  "missing_config_path": 0,
+  "duplicate_divergence_ids": 2,
+  "unique_repos": 5,
+  "unique_tools": 2,
+  "tools": {
+    "helm": 12,
+    "kustomize": 7
+  },
+  "categories": {
+    "helm_values": 12,
+    "kustomize_overlay": 7
+  }
+}

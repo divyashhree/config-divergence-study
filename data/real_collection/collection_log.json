@@ -1,0 +1,1536 @@
+{
+  "execution_timestamp": "2026-12-10T08:53:05.564619Z",
+  "total_repos_eligible": 8,
+  "total_repos_cloned": 8,
+  "total_divergences_found": 176,
+  "total_divergences_verified": 0,
+  "log": [
+    {
+      "timestamp": "2026-12-10T08:52:08.846081Z",
+      "level": "INFO",
+      "message": "Setting up collection environment",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:52:08.847081Z",
+      "level": "INFO",
+      "message": "Environment ready",
+      "data": {
+        "cache": ".repo_cache",
+        "collection": "data\\real_collection"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:08.847081Z",
+      "level": "INFO",
+      "message": "Repo exists, fetching updates: kubernetes/kubernetes",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:52:11.521379Z",
+      "level": "SUCCESS",
+      "message": "Repository verified: kubernetes/kubernetes",
+      "data": {
+        "head_sha": "b63bb470f728"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:11.521379Z",
+      "level": "INFO",
+      "message": "Repo exists, fetching updates: prometheus/prometheus",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:52:14.377397Z",
+      "level": "SUCCESS",
+      "message": "Repository verified: prometheus/prometheus",
+      "data": {
+        "head_sha": "a215d6e2305b"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:14.377397Z",
+      "level": "INFO",
+      "message": "Repo exists, fetching updates: istio/istio",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:52:16.063021Z",
+      "level": "SUCCESS",
+      "message": "Repository verified: istio/istio",
+      "data": {
+        "head_sha": "607c8345c3a9"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:16.063021Z",
+      "level": "INFO",
+      "message": "Repo exists, fetching updates: elastic/kibana",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:52:17.708151Z",
+      "level": "SUCCESS",
+      "message": "Repository verified: elastic/kibana",
+      "data": {
+        "head_sha": "9cdc052d550f"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:17.708151Z",
+      "level": "INFO",
+      "message": "Repo exists, fetching updates: jetstack/cert-manager",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:52:19.658719Z",
+      "level": "SUCCESS",
+      "message": "Repository verified: jetstack/cert-manager",
+      "data": {
+        "head_sha": "9cf6656ff5ba"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:19.658719Z",
+      "level": "INFO",
+      "message": "Repo exists, fetching updates: hashicorp/terraform",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:52:21.252300Z",
+      "level": "SUCCESS",
+      "message": "Repository verified: hashicorp/terraform",
+      "data": {
+        "head_sha": "ff79b3b490ca"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:21.252300Z",
+      "level": "INFO",
+      "message": "Repo exists, fetching updates: helm/helm",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:52:22.833804Z",
+      "level": "SUCCESS",
+      "message": "Repository verified: helm/helm",
+      "data": {
+        "head_sha": "3cf1ff793dca"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:22.833804Z",
+      "level": "INFO",
+      "message": "Repo exists, fetching updates: moby/moby",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:52:24.597049Z",
+      "level": "SUCCESS",
+      "message": "Repository verified: moby/moby",
+      "data": {
+        "head_sha": "715acecd6f7e"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:24.597049Z",
+      "level": "SUMMARY",
+      "message": "Cloned 8/8 repositories",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:52:26.624744Z",
+      "level": "SUCCESS",
+      "message": "Found divergences in kubernetes/kubernetes",
+      "data": {
+        "count": 11
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:27.230818Z",
+      "level": "SUCCESS",
+      "message": "Found divergences in prometheus/prometheus",
+      "data": {
+        "count": 3
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:32.204948Z",
+      "level": "SUCCESS",
+      "message": "Found divergences in istio/istio",
+      "data": {
+        "count": 28
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:48.996630Z",
+      "level": "WARN",
+      "message": "Failed to extract file: x-pack/solutions/security/packages/security-mitre-attack-server/artifacts/mitre_artifact.json@0347a94afcaf",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:49.119808Z",
+      "level": "WARN",
+      "message": "Failed to extract file: x-pack/solutions/security/packages/security-mitre-attack-server/artifacts/mitre_artifact.json@56d233a7aa15",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:52.372083Z",
+      "level": "WARN",
+      "message": "Failed to extract file: oas_docs/output/kibana.serverless.yaml@9d1613396622",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:52.584588Z",
+      "level": "WARN",
+      "message": "Failed to extract file: oas_docs/output/kibana.serverless.yaml@56d233a7aa15",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:52.785259Z",
+      "level": "WARN",
+      "message": "Failed to extract file: oas_docs/output/kibana.yaml@9d1613396622",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:52.987928Z",
+      "level": "WARN",
+      "message": "Failed to extract file: oas_docs/output/kibana.yaml@56d233a7aa15",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:54.722220Z",
+      "level": "SUCCESS",
+      "message": "Found divergences in elastic/kibana",
+      "data": {
+        "count": 115
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:55.155167Z",
+      "level": "SUCCESS",
+      "message": "Found divergences in jetstack/cert-manager",
+      "data": {
+        "count": 2
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:56.794410Z",
+      "level": "SUCCESS",
+      "message": "Found divergences in hashicorp/terraform",
+      "data": {
+        "count": 9
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:56.991052Z",
+      "level": "WARN",
+      "message": "Failed to extract file: .github/workflows/codeql-analysis.yml@2952f151ad7d",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:57.073348Z",
+      "level": "WARN",
+      "message": "Failed to extract file: .github/workflows/codeql-analysis.yml@86612766c6fb",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:58.399830Z",
+      "level": "SUCCESS",
+      "message": "Found divergences in helm/helm",
+      "data": {
+        "count": 8
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:58.626299Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.25.yaml@5945512317a8",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:58.717517Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.25.yaml@7e8989f60b60",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:58.810768Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.26.yaml@5945512317a8",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:58.901570Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.26.yaml@7e8989f60b60",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:58.992582Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.27.yaml@5945512317a8",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:59.083389Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.27.yaml@7e8989f60b60",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:59.178066Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.28.yaml@5945512317a8",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:59.272472Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.28.yaml@7e8989f60b60",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:59.370347Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.29.yaml@5945512317a8",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:59.464109Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.29.yaml@7e8989f60b60",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:59.573436Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.30.yaml@5945512317a8",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:59.679686Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.30.yaml@7e8989f60b60",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:59.774124Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.31.yaml@5945512317a8",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:59.883935Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.31.yaml@7e8989f60b60",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:52:59.981217Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.32.yaml@5945512317a8",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:53:00.077283Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.32.yaml@7e8989f60b60",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:53:00.172711Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.33.yaml@5945512317a8",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:53:00.298224Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.33.yaml@7e8989f60b60",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:53:00.399057Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.34.yaml@5945512317a8",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:53:00.486769Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.34.yaml@7e8989f60b60",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:53:00.550408Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.35.yaml@5945512317a8",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:53:00.609354Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.35.yaml@7e8989f60b60",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:53:00.682421Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.36.yaml@5945512317a8",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:53:00.776340Z",
+      "level": "WARN",
+      "message": "Failed to extract file: api/docs/v1.36.yaml@7e8989f60b60",
+      "data": {
+        "error": "'NoneType' object has no attribute 'encode'"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:53:02.814747Z",
+      "level": "SUCCESS",
+      "message": "Found divergences in moby/moby",
+      "data": {
+        "count": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:53:02.815756Z",
+      "level": "SUMMARY",
+      "message": "Found 176 total divergence candidates",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:02.843873Z",
+      "level": "WARN",
+      "message": "Failed verification [1/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:02.869996Z",
+      "level": "WARN",
+      "message": "Failed verification [2/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:02.889525Z",
+      "level": "WARN",
+      "message": "Failed verification [3/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:02.909642Z",
+      "level": "WARN",
+      "message": "Failed verification [4/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:02.928165Z",
+      "level": "WARN",
+      "message": "Failed verification [5/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:02.948028Z",
+      "level": "WARN",
+      "message": "Failed verification [6/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:02.967554Z",
+      "level": "WARN",
+      "message": "Failed verification [7/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:02.988083Z",
+      "level": "WARN",
+      "message": "Failed verification [8/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.008142Z",
+      "level": "WARN",
+      "message": "Failed verification [9/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.028671Z",
+      "level": "WARN",
+      "message": "Failed verification [10/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.051192Z",
+      "level": "WARN",
+      "message": "Failed verification [11/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.075210Z",
+      "level": "WARN",
+      "message": "Failed verification [12/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.095733Z",
+      "level": "WARN",
+      "message": "Failed verification [13/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.117774Z",
+      "level": "WARN",
+      "message": "Failed verification [14/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.140302Z",
+      "level": "WARN",
+      "message": "Failed verification [15/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.163553Z",
+      "level": "WARN",
+      "message": "Failed verification [16/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.184093Z",
+      "level": "WARN",
+      "message": "Failed verification [17/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.201616Z",
+      "level": "WARN",
+      "message": "Failed verification [18/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.219151Z",
+      "level": "WARN",
+      "message": "Failed verification [19/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.238671Z",
+      "level": "WARN",
+      "message": "Failed verification [20/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.257203Z",
+      "level": "WARN",
+      "message": "Failed verification [21/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.276209Z",
+      "level": "WARN",
+      "message": "Failed verification [22/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.292739Z",
+      "level": "WARN",
+      "message": "Failed verification [23/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.310780Z",
+      "level": "WARN",
+      "message": "Failed verification [24/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.328790Z",
+      "level": "WARN",
+      "message": "Failed verification [25/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.344313Z",
+      "level": "WARN",
+      "message": "Failed verification [26/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.358830Z",
+      "level": "WARN",
+      "message": "Failed verification [27/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.374846Z",
+      "level": "WARN",
+      "message": "Failed verification [28/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.390361Z",
+      "level": "WARN",
+      "message": "Failed verification [29/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.405879Z",
+      "level": "WARN",
+      "message": "Failed verification [30/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.421411Z",
+      "level": "WARN",
+      "message": "Failed verification [31/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.437926Z",
+      "level": "WARN",
+      "message": "Failed verification [32/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.453939Z",
+      "level": "WARN",
+      "message": "Failed verification [33/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.472457Z",
+      "level": "WARN",
+      "message": "Failed verification [34/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.490972Z",
+      "level": "WARN",
+      "message": "Failed verification [35/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.508487Z",
+      "level": "WARN",
+      "message": "Failed verification [36/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.525018Z",
+      "level": "WARN",
+      "message": "Failed verification [37/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.542101Z",
+      "level": "WARN",
+      "message": "Failed verification [38/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.558112Z",
+      "level": "WARN",
+      "message": "Failed verification [39/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.574196Z",
+      "level": "WARN",
+      "message": "Failed verification [40/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.590615Z",
+      "level": "WARN",
+      "message": "Failed verification [41/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.608131Z",
+      "level": "WARN",
+      "message": "Failed verification [42/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.627665Z",
+      "level": "WARN",
+      "message": "Failed verification [43/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.644188Z",
+      "level": "WARN",
+      "message": "Failed verification [44/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.664723Z",
+      "level": "WARN",
+      "message": "Failed verification [45/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.679734Z",
+      "level": "WARN",
+      "message": "Failed verification [46/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.693250Z",
+      "level": "WARN",
+      "message": "Failed verification [47/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.708762Z",
+      "level": "WARN",
+      "message": "Failed verification [48/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.724290Z",
+      "level": "WARN",
+      "message": "Failed verification [49/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.738292Z",
+      "level": "WARN",
+      "message": "Failed verification [50/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.752483Z",
+      "level": "WARN",
+      "message": "Failed verification [51/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.767603Z",
+      "level": "WARN",
+      "message": "Failed verification [52/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.782597Z",
+      "level": "WARN",
+      "message": "Failed verification [53/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.797116Z",
+      "level": "WARN",
+      "message": "Failed verification [54/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.811630Z",
+      "level": "WARN",
+      "message": "Failed verification [55/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.826156Z",
+      "level": "WARN",
+      "message": "Failed verification [56/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.840667Z",
+      "level": "WARN",
+      "message": "Failed verification [57/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.854688Z",
+      "level": "WARN",
+      "message": "Failed verification [58/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.870201Z",
+      "level": "WARN",
+      "message": "Failed verification [59/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.885201Z",
+      "level": "WARN",
+      "message": "Failed verification [60/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.901249Z",
+      "level": "WARN",
+      "message": "Failed verification [61/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.915255Z",
+      "level": "WARN",
+      "message": "Failed verification [62/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.929791Z",
+      "level": "WARN",
+      "message": "Failed verification [63/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.945312Z",
+      "level": "WARN",
+      "message": "Failed verification [64/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.959327Z",
+      "level": "WARN",
+      "message": "Failed verification [65/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.973842Z",
+      "level": "WARN",
+      "message": "Failed verification [66/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03.988847Z",
+      "level": "WARN",
+      "message": "Failed verification [67/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.004557Z",
+      "level": "WARN",
+      "message": "Failed verification [68/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.020072Z",
+      "level": "WARN",
+      "message": "Failed verification [69/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.035089Z",
+      "level": "WARN",
+      "message": "Failed verification [70/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.049601Z",
+      "level": "WARN",
+      "message": "Failed verification [71/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.067610Z",
+      "level": "WARN",
+      "message": "Failed verification [72/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.084137Z",
+      "level": "WARN",
+      "message": "Failed verification [73/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.103733Z",
+      "level": "WARN",
+      "message": "Failed verification [74/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.122257Z",
+      "level": "WARN",
+      "message": "Failed verification [75/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.139264Z",
+      "level": "WARN",
+      "message": "Failed verification [76/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.155784Z",
+      "level": "WARN",
+      "message": "Failed verification [77/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.169791Z",
+      "level": "WARN",
+      "message": "Failed verification [78/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.183318Z",
+      "level": "WARN",
+      "message": "Failed verification [79/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.195317Z",
+      "level": "WARN",
+      "message": "Failed verification [80/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.209355Z",
+      "level": "WARN",
+      "message": "Failed verification [81/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.221353Z",
+      "level": "WARN",
+      "message": "Failed verification [82/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.233872Z",
+      "level": "WARN",
+      "message": "Failed verification [83/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.245882Z",
+      "level": "WARN",
+      "message": "Failed verification [84/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.259422Z",
+      "level": "WARN",
+      "message": "Failed verification [85/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.274948Z",
+      "level": "WARN",
+      "message": "Failed verification [86/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.288964Z",
+      "level": "WARN",
+      "message": "Failed verification [87/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.302995Z",
+      "level": "WARN",
+      "message": "Failed verification [88/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.317133Z",
+      "level": "WARN",
+      "message": "Failed verification [89/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.330683Z",
+      "level": "WARN",
+      "message": "Failed verification [90/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.344693Z",
+      "level": "WARN",
+      "message": "Failed verification [91/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.359190Z",
+      "level": "WARN",
+      "message": "Failed verification [92/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.373201Z",
+      "level": "WARN",
+      "message": "Failed verification [93/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.387723Z",
+      "level": "WARN",
+      "message": "Failed verification [94/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.401237Z",
+      "level": "WARN",
+      "message": "Failed verification [95/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.415245Z",
+      "level": "WARN",
+      "message": "Failed verification [96/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.429775Z",
+      "level": "WARN",
+      "message": "Failed verification [97/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.444785Z",
+      "level": "WARN",
+      "message": "Failed verification [98/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.460306Z",
+      "level": "WARN",
+      "message": "Failed verification [99/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.474313Z",
+      "level": "WARN",
+      "message": "Failed verification [100/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.487831Z",
+      "level": "WARN",
+      "message": "Failed verification [101/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.501869Z",
+      "level": "WARN",
+      "message": "Failed verification [102/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.515894Z",
+      "level": "WARN",
+      "message": "Failed verification [103/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.530407Z",
+      "level": "WARN",
+      "message": "Failed verification [104/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.546921Z",
+      "level": "WARN",
+      "message": "Failed verification [105/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.561066Z",
+      "level": "WARN",
+      "message": "Failed verification [106/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.574078Z",
+      "level": "WARN",
+      "message": "Failed verification [107/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.587314Z",
+      "level": "WARN",
+      "message": "Failed verification [108/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.600832Z",
+      "level": "WARN",
+      "message": "Failed verification [109/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.615408Z",
+      "level": "WARN",
+      "message": "Failed verification [110/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.628887Z",
+      "level": "WARN",
+      "message": "Failed verification [111/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.641902Z",
+      "level": "WARN",
+      "message": "Failed verification [112/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.656419Z",
+      "level": "WARN",
+      "message": "Failed verification [113/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.671428Z",
+      "level": "WARN",
+      "message": "Failed verification [114/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.685962Z",
+      "level": "WARN",
+      "message": "Failed verification [115/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.699971Z",
+      "level": "WARN",
+      "message": "Failed verification [116/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.714353Z",
+      "level": "WARN",
+      "message": "Failed verification [117/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.727359Z",
+      "level": "WARN",
+      "message": "Failed verification [118/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.741881Z",
+      "level": "WARN",
+      "message": "Failed verification [119/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.755881Z",
+      "level": "WARN",
+      "message": "Failed verification [120/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.769986Z",
+      "level": "WARN",
+      "message": "Failed verification [121/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.783228Z",
+      "level": "WARN",
+      "message": "Failed verification [122/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.798239Z",
+      "level": "WARN",
+      "message": "Failed verification [123/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.812818Z",
+      "level": "WARN",
+      "message": "Failed verification [124/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.826824Z",
+      "level": "WARN",
+      "message": "Failed verification [125/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.840338Z",
+      "level": "WARN",
+      "message": "Failed verification [126/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.853348Z",
+      "level": "WARN",
+      "message": "Failed verification [127/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.867224Z",
+      "level": "WARN",
+      "message": "Failed verification [128/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.881898Z",
+      "level": "WARN",
+      "message": "Failed verification [129/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.895174Z",
+      "level": "WARN",
+      "message": "Failed verification [130/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.910318Z",
+      "level": "WARN",
+      "message": "Failed verification [131/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.924326Z",
+      "level": "WARN",
+      "message": "Failed verification [132/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.941414Z",
+      "level": "WARN",
+      "message": "Failed verification [133/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.953968Z",
+      "level": "WARN",
+      "message": "Failed verification [134/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.971861Z",
+      "level": "WARN",
+      "message": "Failed verification [135/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:04.988046Z",
+      "level": "WARN",
+      "message": "Failed verification [136/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.002188Z",
+      "level": "WARN",
+      "message": "Failed verification [137/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.019252Z",
+      "level": "WARN",
+      "message": "Failed verification [138/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.033273Z",
+      "level": "WARN",
+      "message": "Failed verification [139/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.047512Z",
+      "level": "WARN",
+      "message": "Failed verification [140/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.063634Z",
+      "level": "WARN",
+      "message": "Failed verification [141/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.077643Z",
+      "level": "WARN",
+      "message": "Failed verification [142/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.090723Z",
+      "level": "WARN",
+      "message": "Failed verification [143/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.106236Z",
+      "level": "WARN",
+      "message": "Failed verification [144/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.120772Z",
+      "level": "WARN",
+      "message": "Failed verification [145/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.137274Z",
+      "level": "WARN",
+      "message": "Failed verification [146/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.151299Z",
+      "level": "WARN",
+      "message": "Failed verification [147/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.167825Z",
+      "level": "WARN",
+      "message": "Failed verification [148/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.180839Z",
+      "level": "WARN",
+      "message": "Failed verification [149/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.194351Z",
+      "level": "WARN",
+      "message": "Failed verification [150/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.207870Z",
+      "level": "WARN",
+      "message": "Failed verification [151/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.221389Z",
+      "level": "WARN",
+      "message": "Failed verification [152/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.234418Z",
+      "level": "WARN",
+      "message": "Failed verification [153/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.251937Z",
+      "level": "WARN",
+      "message": "Failed verification [154/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.265407Z",
+      "level": "WARN",
+      "message": "Failed verification [155/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.281426Z",
+      "level": "WARN",
+      "message": "Failed verification [156/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.295461Z",
+      "level": "WARN",
+      "message": "Failed verification [157/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.311585Z",
+      "level": "WARN",
+      "message": "Failed verification [158/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.326784Z",
+      "level": "WARN",
+      "message": "Failed verification [159/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.343238Z",
+      "level": "WARN",
+      "message": "Failed verification [160/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.356245Z",
+      "level": "WARN",
+      "message": "Failed verification [161/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.370399Z",
+      "level": "WARN",
+      "message": "Failed verification [162/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.384395Z",
+      "level": "WARN",
+      "message": "Failed verification [163/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.396916Z",
+      "level": "WARN",
+      "message": "Failed verification [164/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.410434Z",
+      "level": "WARN",
+      "message": "Failed verification [165/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.425991Z",
+      "level": "WARN",
+      "message": "Failed verification [166/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.438995Z",
+      "level": "WARN",
+      "message": "Failed verification [167/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.454520Z",
+      "level": "WARN",
+      "message": "Failed verification [168/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.470049Z",
+      "level": "WARN",
+      "message": "Failed verification [169/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.485056Z",
+      "level": "WARN",
+      "message": "Failed verification [170/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.500597Z",
+      "level": "WARN",
+      "message": "Failed verification [171/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.512672Z",
+      "level": "WARN",
+      "message": "Failed verification [172/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.524194Z",
+      "level": "WARN",
+      "message": "Failed verification [173/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.538214Z",
+      "level": "WARN",
+      "message": "Failed verification [174/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.550611Z",
+      "level": "WARN",
+      "message": "Failed verification [175/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.563631Z",
+      "level": "WARN",
+      "message": "Failed verification [176/176]: Commit SHA not found",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.563631Z",
+      "level": "SUMMARY",
+      "message": "Verified 0/176 candidates",
+      "data": {}
+    },
+    {
+      "timestamp": "2026-12-10T08:53:05.563631Z",
+      "level": "CRITICAL",
+      "message": "No verified candidates to export",
+      "data": {}
+    }
+  ]
+}

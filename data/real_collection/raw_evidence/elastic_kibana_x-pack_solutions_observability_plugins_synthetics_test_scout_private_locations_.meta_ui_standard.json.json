@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/solutions/observability/plugins/synthetics/test/scout/private_locations/.meta/ui/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "c29ec33f7211d0dd8ba4b0b3a8b49ee1472c92cf2dea9802bf9dcdb875ad3c16",
+    "content_hash_2": "36de12c1dfe3bb681ac618434d5c7c08f321837e84c79f676f9e0ed237c300a4",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"a913201bc1d8ca88930003d0097e2f14108da1ae\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"14e974fce970238-76560b416d87b10\",\n      \"title\": \"PrivateLocationsSettings manages private locations lifecycle\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/solutions/observability/plugins/synthetics/test/scout/private_locations/ui/tests/pr",
+  "content_v2_sample": "{\n  \"sha1\": \"0f8654977d06391dda7e0451553223c1f113770d\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"14e974fce970238-76560b416d87b10\",\n      \"title\": \"PrivateLocationsSettings manages private locations lifecycle\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\"\n      ],\n      \"location\": {\n        \"file\": \"x-pack/solutions/observability/plugins/synthetics/test/scout/private_locations/ui/tests/pr"
+}

@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/platform/plugins/shared/ml/test/scout/.meta/ui/parallel.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "01c96f09cb43234468c863cdbaa7dbfea4980930c64fa55d904355f8591dccff",
+    "content_hash_2": "dfbd464602bbe360946299e052e4a098719ff5119c3016bbab0af4f87dac27da",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"a3b34d1e36d3a1cfae19e35aa127a266e44e0b4c\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"94604daa15e67f7-5c932242efd01c6\",\n      \"title\": \"Load farequote data\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/shared/ml/test/scout/ui/parallel_tests/global.setup.ts\",\n        \"line\": 6,\n        \"column\": 1\n      }\n    },\n    {\n      \"id\": \"bfa12494067854b-2919b56fc2cd0d9\",\n      \"title\": \"ano",
+  "content_v2_sample": "{\n  \"sha1\": \"34f53adc3e62e16e7d6bfcff9fc3e3b794f58cf9\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"94604daa15e67f7-5c932242efd01c6\",\n      \"title\": \"Load farequote data\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [],\n      \"location\": {\n        \"file\": \"x-pack/platform/plugins/shared/ml/test/scout/ui/parallel_tests/global.setup.ts\",\n        \"line\": 6,\n        \"column\": 1\n      }\n    },\n    {\n      \"id\": \"bfa12494067854b-2919b56fc2cd0d9\",\n      \"title\": \"ano"
+}

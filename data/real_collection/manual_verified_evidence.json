@@ -1,0 +1,24 @@
+[
+  {
+    "candidate_id": "verified_1",
+    "repo_name": "prometheus/prometheus",
+    "repo_url": "https://github.com/prometheus/prometheus.git",
+    "file1": "documentation/examples/prometheus-docker.yml",
+    "file2": "documentation/examples/prometheus-dockerswarm.yml",
+    "head_sha": "a215d6e2305b7bebabd16bbbd8497ba471cde4db",
+    "file1_sha": "a74e59064a2c2e217bdcac6322c9df955ee18719",
+    "file2_sha": "a74e59064a2c2e217bdcac6322c9df955ee18719",
+    "hash1": "d5e6bc4d5c189d07",
+    "hash2": "e341ee049af924db",
+    "divergence_type": "deployment_platform_variation",
+    "divergence_description": "Docker standalone vs Docker Swarm service discovery configurations. prometheus-docker.yml uses docker_sd_configs with static targets, prometheus-dockerswarm.yml uses dockerswarm_sd_configs with dynamic service discovery and task-level metrics.",
+    "environment_pair": "docker_standalone:docker_swarm",
+    "extraction_command_1": "git -C prometheus/prometheus show HEAD:documentation/examples/prometheus-docker.yml",
+    "extraction_command_2": "git -C prometheus/prometheus show HEAD:documentation/examples/prometheus-dockerswarm.yml",
+    "verification_method": "git cat-file + hash comparison",
+    "content_sample_1": "# A example scrape configuration for running Prometheus with Docker.\n\nscrape_configs:\n  # Make Prometheus scrape itself for metrics.\n  - job_name: \"prometheus\"\n    static_configs:\n      - targets: [\"l",
+    "content_sample_2": "# A example scrape configuration for running Prometheus with\n# Docker Swarm.\n\nscrape_configs:\n  # Make Prometheus scrape itself for metrics.\n  - job_name: \"prometheus\"\n    static_configs:\n      - targ",
+    "verified": true,
+    "timestamp": "2026-12-10T15:27:52.803157"
+  }
+]

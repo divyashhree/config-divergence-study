@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": ".moon/tasks/scout-tests.yml",
+    "commit_sha_1": "6db91a339e8cbfa7a97eb05901d758d32d851aa0",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-09 21:18:35 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "065ae21bd5537afa200a3747d878bdbd201917e49ecd3b4d1cbd0d8953fdcb10",
+    "content_hash_2": "16937be7dc4344af5ee7530b589204b4d84ad3d4c748bd6137ac7f8d3ff0cafe",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "$schema: https://moonrepo.dev/schemas/v2/tasks.json\n\ninheritedBy:\n  tags:\n    - scout-tests\n\nfileGroups:\n  scoutConfigs:\n    - '**/test/scout*/**/*playwright.config.ts'\n  # Scout discovers configs only under an `api` or `ui` category directory; these mirror\n  # SCOUT_CONFIG_PATH_GLOB and SCOUT_TEST_CATEGORIES in @kbn/scout-info.\n  scoutApiConfigs:\n    - '**/test/scout*/api/*playwright.config.ts'\n    - '**/test/scout*/*/api/*playwright.config.ts'\n  scoutUiConfigs:\n    - '**/test/scout*/ui/*playwr",
+  "content_v2_sample": "$schema: https://moonrepo.dev/schemas/v2/tasks.json\n\ninheritedBy:\n  tags:\n    - scout-tests\n\nfileGroups:\n  scoutConfigs:\n    - '**/test/scout*/**/*playwright.config.ts'\n\ntasks:\n  scoutConfigs:\n    command: noop\n    args:\n      - '@files(scoutConfigs)'\n    tags:\n      - scout-tests\n    deps:\n      - target: '~:test-source-upstream'\n        cacheStrategy: hash\n      - target: '@kbn/scout:test-source-upstream'\n        cacheStrategy: hash\n    inputs:\n      - '@group(default)'\n      - '!**/README.{md"
+}

@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-12-10T06:40:02.659778",
+  "v4_input": 24,
+  "removals": {
+    "invalid_sha": [
+      {
+        "index": 7,
+        "divergence_id": "argo-cd:helm:applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml:2e701b2",
+        "sha": "2e701b26",
+        "reason": "SHA does not exist in repository (invalid collection attempt)"
+      },
+      {
+        "index": 8,
+        "divergence_id": "argo-cd:helm:reposerver\\repository\\testdata\\in-bounds-values-file-link\\values-2.yaml:2e701b2",
+        "sha": "2e701b26",
+        "reason": "SHA does not exist in repository (invalid collection attempt)"
+      },
+      {
+        "index": 9,
+        "divergence_id": "argo-cd:helm:util\\helm\\testdata\\dependency\\values-production.yaml:2e701b2",
+        "sha": "2e701b26",
+        "reason": "SHA does not exist in repository (invalid collection attempt)"
+      },
+      {
+        "index": 10,
+        "divergence_id": "argo-cd:helm:util\\helm\\testdata\\redis\\values-production.yaml:2e701b2",
+        "sha": "2e701b26",
+        "reason": "SHA does not exist in repository (invalid collection attempt)"
+      }
+    ],
+    "semantic_duplicates": []
+  },
+  "v5_output": 20,
+  "total_removed": 4,
+  "records_by_status": {
+    "invalid_sha": 4,
+    "semantic_duplicates": 0
+  }
+}

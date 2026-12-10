@@ -1,0 +1,118 @@
+================================================================================
+              GITHUB TOKEN CONFIGURATION - SETUP COMPLETE
+================================================================================
+
+STATUS: Ready for token input
+
+INFRASTRUCTURE CONFIGURED:
+✓ .gitignore updated (.env will not be committed)
+✓ .env.example created (template for documentation)
+✓ setup_github_token.py created (interactive setup script)
+✓ check_github_token_config.py created (verification utility)
+✓ GITHUB_TOKEN_SETUP.md created (complete documentation)
+✓ Pipeline code (src/discovery/github_search.py) already reads GITHUB_TOKEN
+
+================================================================================
+                        HOW TO ADD YOUR TOKEN
+================================================================================
+
+STEP 1: Get Your Token
+─────────────────────
+Go to: https://github.com/settings/tokens
+Create a new token (classic) with:
+  - Expiration: 90+ days
+  - Scope: "public_repo" (read-only)
+Copy the token value (you'll only see it once)
+
+STEP 2: Set GITHUB_TOKEN (Choose One Option)
+──────────────────────────────────────────────
+
+OPTION A: Windows PowerShell (Temporary - for this session only)
+  Paste in your terminal:
+    $env:GITHUB_TOKEN='your_token_value_here'
+
+OPTION B: Windows Command Prompt (Temporary - for this session only)
+  Paste in your terminal:
+    set GITHUB_TOKEN=your_token_value_here
+
+OPTION C: Create .env File (Persistent - recommended)
+  Create file: .env
+  Content: GITHUB_TOKEN=your_token_value_here
+  (This file is in .gitignore and won't be committed)
+
+OPTION D: Linux/macOS (Temporary - for this session only)
+  Paste in your terminal:
+    export GITHUB_TOKEN='your_token_value_here'
+
+================================================================================
+                           VERIFY SETUP
+================================================================================
+
+After pasting your token, run:
+
+  python check_github_token_config.py
+
+This will:
+  ✓ Check token is set in environment or .env file
+  ✓ Verify pipeline code is ready
+  ✓ Confirm .gitignore protection
+
+Expected output:
+  STATUS: ✓ READY
+  GitHub token is configured. Pipeline can access GitHub API.
+
+================================================================================
+                         SECURITY NOTES
+================================================================================
+
+✓ .env file is in .gitignore (safe from accidental commits)
+✓ Token value is NEVER logged or printed in this project
+✓ Pipeline only reads GITHUB_TOKEN from environment (secure)
+✓ Setup script validates token without exposing it
+
+Do NOT:
+  ✗ Commit .env to git
+  ✗ Print or echo the token
+  ✗ Share token with anyone
+  ✗ Use token in scripts that might be committed
+
+If token is exposed:
+  1. Go to https://github.com/settings/tokens
+  2. Delete the exposed token immediately
+  3. Create a new token with fresh value
+
+================================================================================
+                      READY FOR NEXT STEPS
+================================================================================
+
+Once token is configured:
+
+1. Run cohort discovery:
+   python run_pipeline.py --stage 2 --discover-repos
+
+2. Pipeline will use token for GitHub API access with:
+   - Authenticated rate limits (5,000 req/hr vs 60 req/hr)
+   - Code search for Helm/Kustomize repositories
+   - Contributor and commit metadata
+
+3. Configuration persists in .env (if using Option C)
+
+================================================================================
+                            FILES CREATED
+================================================================================
+
+.env.example ........................... Template with documentation
+.gitignore (updated) ................... Added .env and .env.local
+setup_github_token.py .................. Interactive setup script
+check_github_token_config.py ........... Verification utility
+GITHUB_TOKEN_SETUP.md .................. Complete documentation
+TOKEN_CONFIGURATION_READY.txt .......... This file
+
+================================================================================
+                        READY TO PROCEED
+================================================================================
+
+No additional configuration needed. Token setup is decoupled from project
+initialization. All infrastructure is in place.
+
+Waiting for your token input.

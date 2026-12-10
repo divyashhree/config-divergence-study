@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "releasenotes/notes/xds-nack-unwatched-type-panic.yaml",
+    "commit_sha_1": "944f5052a4bd1216c68be8c25d6fc5589f5b1794",
+    "commit_sha_2": "ce79105a6e7e7e900af3d6eebaef630275ef5075",
+    "timestamp_1": "2026-12-08 17:16:29 -0700",
+    "timestamp_2": "2026-12-02 22:30:03 +0100",
+    "content_hash_1": "c64a76ab63dd6a2677ae3bbc2e90fc1b19afbdf641721965336abf9b5b765af4",
+    "content_hash_2": "55ebcef9b72b79f93867f18efa58fcd9f1484371690fc88786f143e1744f2ff0",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: traffic-management\nreleaseNotes:\n  - |\n    **Fixed** a nil pointer dereference in istiod's xDS server that allowed a client to crash the control\n    plane by sending a NACK (a discovery request with `error_detail` set) for a type the stream had never\n    subscribed to. Both the state-of-the-world and delta ADS paths are fixed.\n\nsecurityNotes:\n  - |\n    __[CVE-2026-145368](https://nvd.nist.gov/vuln/detail/CVE-2026-145368)__ / __[GHSA-r567-vfff",
+  "content_v2_sample": "apiVersion: release-notes/v2\nkind: security-fix\narea: traffic-management\nreleaseNotes:\n  - |\n    **Fixed** a nil pointer dereference in istiod's xDS server that allowed a client to crash the control\n    plane by sending a NACK (a discovery request with `error_detail` set) for a type the stream had never\n    subscribed to. Both the state-of-the-world and delta ADS paths are fixed.\n\nsecurityNotes:\n  - |\n    __[GHSA-r567-vfff-9c27](https://github.com/istio/istio/security/advisories/GHSA-r567-vfff-9"
+}

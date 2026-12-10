@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "src/platform/plugins/shared/discover/test/scout/core/.meta/api/standard.json",
+    "commit_sha_1": "c0fe4cc160d78bf431f2c405e2700c81dca12706",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-10 05:46:24 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "32edf3beecf73373a6bf623c0b857ea394a5033790db458620ef1fac52ed0329",
+    "content_hash_2": "c40214313db0f451c6c95c79a5d9888ed1be22c4e66d9f469b641ec485eeb267",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"sha1\": \"1ce644aa10a7c070a0f603a9bdf95e669132e7d4\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"e36294ce69657a8-0e5b64dd09bc652\",\n      \"title\": \"Discover session change history through the internal routes records the signed-in user as the actor\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\",\n        \"@local-serverless-search\"\n      ],\n      \"location\": {\n        \"file\": \"src/platform/pl",
+  "content_v2_sample": "{\n  \"sha1\": \"4fd2af76e1087d64cbc2eddc13402713ffa89c9d\",\n  \"testChannels\": [\n    \"ci-on-commit\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"e36294ce69657a8-0e5b64dd09bc652\",\n      \"title\": \"Discover session change history through the internal routes records the signed-in user as the actor\",\n      \"expectedStatus\": \"passed\",\n      \"tags\": [\n        \"@local-stateful-classic\",\n        \"@cloud-stateful-classic\",\n        \"@local-serverless-search\"\n      ],\n      \"location\": {\n        \"file\": \"src/platform/pl"
+}

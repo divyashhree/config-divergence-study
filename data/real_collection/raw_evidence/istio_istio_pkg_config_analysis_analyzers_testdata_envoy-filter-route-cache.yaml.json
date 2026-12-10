@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "istio/istio",
+    "repo_path": ".repo_cache\\istio\\istio",
+    "file_path": "pkg/config/analysis/analyzers/testdata/envoy-filter-route-cache.yaml",
+    "commit_sha_1": "607c8345c3a92a5a6c92adf79fb4ecd46efceea6",
+    "commit_sha_2": "d7bcf1d434fc60556b8c62464b723a16663e1274",
+    "timestamp_1": "2026-12-09 16:09:31 -0500",
+    "timestamp_2": "2026-12-01 14:36:47 -0800",
+    "content_hash_1": "798e47a33fdc0b2be8da8b85e5c4e7bc93a2afba2657da37d6d41de9d7b116e2",
+    "content_hash_2": "f03a706d8cf383a9955285978028137d141fd06bf068048bbe234483551957ed",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "apiVersion: v1\nkind: Namespace\nmetadata:\n  name: testing\n---\napiVersion: security.istio.io/v1\nkind: AuthorizationPolicy\nmetadata:\n  name: route-a-allow\n  namespace: testing\nspec:\n  targetRefs:\n    - group: gateway.networking.k8s.io\n      kind: HTTPRoute\n      name: route-a\n  action: ALLOW\n  rules:\n    - {}\n---\napiVersion: networking.istio.io/v1alpha3\nkind: EnvoyFilter\nmetadata:\n  name: lua-before-router\n  namespace: testing\nspec:\n  configPatches:\n    - applyTo: HTTP_FILTER\n      match:\n        c",
+  "content_v2_sample": "apiVersion: v1\nkind: Namespace\nmetadata:\n  name: testing\n---\napiVersion: security.istio.io/v1\nkind: AuthorizationPolicy\nmetadata:\n  name: route-a-allow\n  namespace: testing\nspec:\n  targetRefs:\n    - group: gateway.networking.k8s.io\n      kind: HTTPRoute\n      name: route-a\n  action: ALLOW\n  rules:\n    - {}\n---\napiVersion: networking.istio.io/v1alpha3\nkind: EnvoyFilter\nmetadata:\n  name: lua-before-router\n  namespace: testing\nspec:\n  configPatches:\n    - applyTo: HTTP_FILTER\n      match:\n        c"
+}

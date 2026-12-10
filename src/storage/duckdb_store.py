@@ -115,20 +115,30 @@ def save_table(
                     else v
                 )
 
+    # In append mode the Parquet export must contain the full table, not just the
+    # new rows; otherwise the next load silently loses earlier runs.
+    output_df = clean_df
+    if mode == "append" and pq_path.exists():
+        try:
+            existing = pd.read_parquet(pq_path)
+            output_df = pd.concat([existing, clean_df], ignore_index=True)
+        except Exception as exc:
+            logger.warning(f"Could not read existing Parquet at {pq_path}: {exc}")
+
     # Save Parquet
-    clean_df.to_parquet(pq_path, index=False)
+    output_df.to_parquet(pq_path, index=False)
 
     # Save CSV if requested
     if csv_path:
         cp = Path(csv_path)
         cp.parent.mkdir(parents=True, exist_ok=True)
-        clean_df.to_csv(cp, index=False)
+        output_df.to_csv(cp, index=False)
         out_info["csv_path"] = str(cp)
 
     # Save DuckDB
     con = _connect(resolved_db)
     try:
-        con.register("_tmp_df", clean_df)
+        con.register("_tmp_df", output_df)
         if mode == "replace":
             con.execute(f"CREATE OR REPLACE TABLE {schema}.{table_name} AS SELECT * FROM _tmp_df;")
         else:
@@ -146,7 +156,7 @@ def save_table(
     finally:
         con.close()
 
-    logger.info(f"Saved {len(clean_df)} rows to {schema}.{table_name} (DuckDB + Parquet)")
+    logger.info(f"Saved {len(output_df)} rows to {schema}.{table_name} (DuckDB + Parquet)")
     return out_info
 
 

@@ -120,6 +120,7 @@ class TestAgreementReport:
         annotations = pd.DataFrame({
             "divergence_id": ["d1", "d2", "d3", "d1", "d2", "d3"],
             "reviewer_id": ["R1", "R1", "R1", "R2", "R2", "R2"],
+            "source_type": ["human"] * 6,
             "label": [
                 "intentional", "accidental", "suspicious",
                 "intentional", "accidental", "undetermined",
@@ -135,7 +136,40 @@ class TestAgreementReport:
         annotations = pd.DataFrame({
             "divergence_id": ["d1", "d2"],
             "reviewer_id": ["R1", "R2"],
+            "source_type": ["human", "human"],
             "label": ["intentional", "accidental"],
         })
         result = compute_agreement_report(annotations, "R1", "R2")
         assert "error" in result
+
+    def test_missing_source_type_produces_no_kappa(self):
+        annotations = pd.DataFrame({
+            "divergence_id": ["d1", "d1"],
+            "reviewer_id": ["R1", "R2"],
+            "label": ["intentional", "intentional"],
+        })
+        result = compute_agreement_report(annotations, "R1", "R2")
+        assert result["status"] == "pending_human_annotation"
+        assert "kappa" not in result
+
+    def test_simulated_labels_produce_no_kappa(self):
+        annotations = pd.DataFrame({
+            "divergence_id": ["d1", "d1"],
+            "reviewer_id": ["R1", "R2"],
+            "source_type": ["ai_simulated", "human"],
+            "label": ["intentional", "intentional"],
+        })
+        result = compute_agreement_report(annotations, "R1", "R2")
+        assert result["status"] == "pending_human_annotation"
+        assert "kappa" not in result
+
+    def test_identical_reviewer_ids_produce_no_kappa(self):
+        annotations = pd.DataFrame({
+            "divergence_id": ["d1", "d1"],
+            "reviewer_id": ["R1", "R1"],
+            "source_type": ["human", "human"],
+            "label": ["intentional", "intentional"],
+        })
+        result = compute_agreement_report(annotations, "R1", "R1")
+        assert result["status"] == "pending_human_annotation"
+        assert "kappa" not in result

@@ -1,0 +1,109 @@
+{
+  "dataset_version": "v3_multi_repo",
+  "generation_timestamp": "2026-12-10T11:44:28.804955",
+  "phase_1_audit": {
+    "run_id": "20261210_113434_verify_collect",
+    "repositories_verified": 5,
+    "repositories_checked": 15
+  },
+  "dataset_statistics": {
+    "total_divergences": 31,
+    "unique_repositories": 6,
+    "config_tools": {
+      "helm": 19,
+      "kustomize": 12
+    },
+    "environments_total": 19,
+    "collections": {
+      "pilot": 26,
+      "new_verified": 0
+    }
+  },
+  "repositories": [
+    {
+      "repo_id": "argoproj/argo-cd",
+      "divergences_collected": 8,
+      "config_tools": [
+        "helm"
+      ],
+      "environments": 6,
+      "helm_values_verified": 4,
+      "kustomize_overlays_verified": 0,
+      "head_sha": NaN
+    },
+    {
+      "repo_id": "fluxcd/flux2",
+      "divergences_collected": 4,
+      "config_tools": [
+        "helm"
+      ],
+      "environments": 4,
+      "helm_values_verified": 2,
+      "kustomize_overlays_verified": 0,
+      "head_sha": NaN
+    },
+    {
+      "repo_id": "helm/charts",
+      "divergences_collected": 5,
+      "config_tools": [
+        "helm"
+      ],
+      "environments": 5,
+      "helm_values_verified": 10,
+      "kustomize_overlays_verified": 0,
+      "head_sha": "390ee6614b4bb0da96b397f9b382e3ddca9f59a4"
+    },
+    {
+      "repo_id": "kptdev/kpt",
+      "divergences_collected": 2,
+      "config_tools": [
+        "kustomize"
+      ],
+      "environments": 2,
+      "helm_values_verified": 0,
+      "kustomize_overlays_verified": 0,
+      "head_sha": NaN
+    },
+    {
+      "repo_id": "kubernetes-sigs/kustomize",
+      "divergences_collected": 4,
+      "config_tools": [
+        "kustomize"
+      ],
+      "environments": 2,
+      "helm_values_verified": 0,
+      "kustomize_overlays_verified": 2,
+      "head_sha": NaN
+    },
+    {
+      "repo_id": "stefanprodan/podinfo",
+      "divergences_collected": 8,
+      "config_tools": [
+        "helm",
+        "kustomize"
+      ],
+      "environments": 5,
+      "helm_values_verified": 1,
+      "kustomize_overlays_verified": 3,
+      "head_sha": NaN
+    }
+  ],
+  "data_integrity": {
+    "missing_divergence_ids": "0",
+    "missing_repo_ids": "0",
+    "missing_config_paths": "0",
+    "duplicate_records_removed": 2
+  },
+  "reproducibility": {
+    "pilot_source": "D:\\config-divergence-study\\data\\multi_repo_collection_v2\\divergences.csv",
+    "collection_run_id": "20261210_113434_verify_collect",
+    "eligibility_verification_file": "D:\\config-divergence-study\\data\\outputs\\20261210_113434_verify_collect\\eligibility_verification.json",
+    "consolidation_timestamp": "2026-12-10T11:44:28.823561"
+  },
+  "recommendations": [
+    "5 repositories verified as having multi-environment configurations",
+    "helm/charts needs further analysis (chart repository vs deployment targets)",
+    "Consider additional repositories from candidates not yet analyzed",
+    "Maintain version history with git tags for dataset reproducibility"
+  ]
+}

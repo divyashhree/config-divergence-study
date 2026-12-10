@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "pnpm-lock.yaml",
+    "commit_sha_1": "2eb927f5232d979bcd24c9b2123c3ff58e992562",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-09 16:55:30 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "758dd15f3dc5d6730e2fe1cad970c454c12d0a21c7a78cd7d502ddd448013f9a",
+    "content_hash_2": "3a9f19b3f180c01e2479f1271a5fbc83bbb5e4ad882a6d75d52837ad4bea12bf",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "---\nlockfileVersion: '9.0'\n\nimporters:\n  .:\n    configDependencies: {}\n    packageManagerDependencies:\n      pnpm:\n        specifier: 12.17.0\n        version: 12.17.0\n\npackages:\n  '@pnpm/exe.android-arm64@12.17.0':\n    resolution:\n      {\n        integrity: sha512-gwu/F5YyoJp1bIbrIBl7B8JO3rkjkGlKikwQg9s0aVa5xWaBYIqPX+ZJqQ7I4D1YfbdI/Omfze0+6vnYiWHG6A==,\n      }\n    cpu: [arm64]\n    os: [android]\n\n  '@pnpm/exe.android-x64@12.17.0':\n    resolution:\n      {\n        integrity: sha512-qUNhCvWyeBrUByNW",
+  "content_v2_sample": "---\nlockfileVersion: '9.0'\n\nimporters:\n  .:\n    configDependencies: {}\n    packageManagerDependencies:\n      pnpm:\n        specifier: 12.17.0\n        version: 12.17.0\n\npackages:\n  '@pnpm/exe.android-arm64@12.17.0':\n    resolution:\n      {\n        integrity: sha512-gwu/F5YyoJp1bIbrIBl7B8JO3rkjkGlKikwQg9s0aVa5xWaBYIqPX+ZJqQ7I4D1YfbdI/Omfze0+6vnYiWHG6A==,\n      }\n    cpu: [arm64]\n    os: [android]\n\n  '@pnpm/exe.android-x64@12.17.0':\n    resolution:\n      {\n        integrity: sha512-qUNhCvWyeBrUByNW"
+}

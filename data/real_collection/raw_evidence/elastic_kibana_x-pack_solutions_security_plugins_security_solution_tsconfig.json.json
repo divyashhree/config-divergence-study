@@ -1,0 +1,17 @@
+{
+  "divergence": {
+    "repo_name": "elastic/kibana",
+    "repo_path": ".repo_cache\\elastic\\kibana",
+    "file_path": "x-pack/solutions/security/plugins/security_solution/tsconfig.json",
+    "commit_sha_1": "bf0549e9746426e025488710a88b91ef127c9689",
+    "commit_sha_2": "56d233a7aa15a26d3b00eb2b3af6bc0e4affe945",
+    "timestamp_1": "2026-12-09 16:07:50 +0000",
+    "timestamp_2": "2026-12-09 16:06:52 +0000",
+    "content_hash_1": "1649cb744f614d28aef7dc67016f0e5fab9be1fc073e306891f8c37beb5b22f7",
+    "content_hash_2": "7445f60914d4dd76052b5f781dedb639d2005ed988ff66804f2c6060280397c8",
+    "divergence_type": "config_variant",
+    "evidence": "File changed across 2 commits; versions differ"
+  },
+  "content_v1_sample": "{\n  \"extends\": \"@kbn/tsconfig-base/tsconfig.json\",\n  \"compilerOptions\": {\n    \"outDir\": \"target/types\"\n  },\n  \"include\": [\n    \"common/**/*\",\n    \"public/**/*\",\n    \"server/**/*\",\n    \"scripts/**/*\",\n    // have to declare *.json explicitly due to https://github.com/microsoft/TypeScript/issues/25636\n    \"common/**/*.json\",\n    \"server/**/*.json\",\n    \"scripts/**/*.json\",\n    \"public/**/*.json\",\n    \"../../../../../typings/**/*\"\n  ],\n  \"exclude\": [\"target/**/*\", \"test/**/*\", \"**/cypress/**\", \"pub",
+  "content_v2_sample": "{\n  \"extends\": \"@kbn/tsconfig-base/tsconfig.json\",\n  \"compilerOptions\": {\n    \"outDir\": \"target/types\"\n  },\n  \"include\": [\n    \"common/**/*\",\n    \"public/**/*\",\n    \"server/**/*\",\n    \"scripts/**/*\",\n    // have to declare *.json explicitly due to https://github.com/microsoft/TypeScript/issues/25636\n    \"common/**/*.json\",\n    \"server/**/*.json\",\n    \"scripts/**/*.json\",\n    \"public/**/*.json\",\n    \"../../../../../typings/**/*\"\n  ],\n  \"exclude\": [\"target/**/*\", \"test/**/*\", \"**/cypress/**\", \"pub"
+}

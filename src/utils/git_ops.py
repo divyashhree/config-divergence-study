@@ -29,6 +29,8 @@ def clone_repo(
     dest: Path,
     shallow: bool = False,
     depth: int = 1,
+    checkout: bool = True,
+    timeout: int = 300,
 ) -> Path:
     """
     Clone a git repository (full history by default for longitudinal snapshots).
@@ -38,6 +40,10 @@ def clone_repo(
         dest: Destination directory.
         shallow: If True, perform a shallow clone.
         depth: Clone depth if shallow.
+        checkout: If True (default), populate the working tree. Eligibility and
+            parsing inspect files on disk, so a bare/no-checkout clone is only
+            appropriate for history-only operations.
+        timeout: Clone timeout in seconds (default 300).
 
     Returns:
         Path to cloned repository.
@@ -48,7 +54,9 @@ def clone_repo(
         return dest
 
     dest.parent.mkdir(parents=True, exist_ok=True)
-    cmd = ["git", "clone", "--no-checkout"]
+    cmd = ["git", "clone"]
+    if not checkout:
+        cmd.append("--no-checkout")
     if shallow:
         cmd.extend(["--depth", str(depth)])
     cmd.extend([url, str(dest)])
@@ -59,7 +67,7 @@ def clone_repo(
             cmd,
             capture_output=True,
             text=True,
-            timeout=300,
+            timeout=timeout,
         )
         if result.returncode != 0:
             raise GitError(f"git clone failed: {result.stderr.strip()}")
