@@ -1,0 +1,128 @@
+[
+  {
+    "divergence_id": "argoproj/argo-cd:helm:production:0",
+    "repo_id": "argoproj/argo-cd",
+    "config_tool": "helm",
+    "environment": "production",
+    "config_path": "applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml",
+    "category": "environment_specific",
+    "source": "helm_values"
+  },
+  {
+    "divergence_id": "argoproj/argo-cd:helm:2:1",
+    "repo_id": "argoproj/argo-cd",
+    "config_tool": "helm",
+    "environment": "2",
+    "config_path": "reposerver\\repository\\testdata\\in-bounds-values-file-link\\values-2.yaml",
+    "category": "environment_specific",
+    "source": "helm_values"
+  },
+  {
+    "divergence_id": "argoproj/argo-cd:helm:production:2",
+    "repo_id": "argoproj/argo-cd",
+    "config_tool": "helm",
+    "environment": "production",
+    "config_path": "util\\helm\\testdata\\dependency\\values-production.yaml",
+    "category": "environment_specific",
+    "source": "helm_values"
+  },
+  {
+    "divergence_id": "argoproj/argo-cd:helm:production:3",
+    "repo_id": "argoproj/argo-cd",
+    "config_tool": "helm",
+    "environment": "production",
+    "config_path": "util\\helm\\testdata\\redis\\values-production.yaml",
+    "category": "environment_specific",
+    "source": "helm_values"
+  },
+  {
+    "divergence_id": "fluxcd/flux2:helm:from.golden:0",
+    "repo_id": "fluxcd/flux2",
+    "config_tool": "helm",
+    "environment": "from.golden",
+    "config_path": "cmd\\flux\\testdata\\debug_helmrelease\\values-from.golden.yaml",
+    "category": "environment_specific",
+    "source": "helm_values"
+  },
+  {
+    "divergence_id": "fluxcd/flux2:helm:inline.golden:1",
+    "repo_id": "fluxcd/flux2",
+    "config_tool": "helm",
+    "environment": "inline.golden",
+    "config_path": "cmd\\flux\\testdata\\debug_helmrelease\\values-inline.golden.yaml",
+    "category": "environment_specific",
+    "source": "helm_values"
+  },
+  {
+    "divergence_id": "stefanprodan/podinfo:helm:prod:0",
+    "repo_id": "stefanprodan/podinfo",
+    "config_tool": "helm",
+    "environment": "prod",
+    "config_path": "charts\\podinfo\\values-prod.yaml",
+    "category": "environment_specific",
+    "source": "helm_values"
+  },
+  {
+    "divergence_id": "stefanprodan/podinfo:kustomize:dev:1",
+    "repo_id": "stefanprodan/podinfo",
+    "config_tool": "kustomize",
+    "environment": "dev",
+    "config_path": "overlays/dev",
+    "category": "environment_specific",
+    "source": "kustomize_overlay"
+  },
+  {
+    "divergence_id": "stefanprodan/podinfo:kustomize:staging:2",
+    "repo_id": "stefanprodan/podinfo",
+    "config_tool": "kustomize",
+    "environment": "staging",
+    "config_path": "overlays/staging",
+    "category": "environment_specific",
+    "source": "kustomize_overlay"
+  },
+  {
+    "divergence_id": "stefanprodan/podinfo:kustomize:production:3",
+    "repo_id": "stefanprodan/podinfo",
+    "config_tool": "kustomize",
+    "environment": "production",
+    "config_path": "overlays/production",
+    "category": "environment_specific",
+    "source": "kustomize_overlay"
+  },
+  {
+    "divergence_id": "kubernetes-sigs/kustomize:kustomize:staging:0",
+    "repo_id": "kubernetes-sigs/kustomize",
+    "config_tool": "kustomize",
+    "environment": "staging",
+    "config_path": "overlays/staging",
+    "category": "environment_specific",
+    "source": "kustomize_overlay"
+  },
+  {
+    "divergence_id": "kubernetes-sigs/kustomize:kustomize:production:1",
+    "repo_id": "kubernetes-sigs/kustomize",
+    "config_tool": "kustomize",
+    "environment": "production",
+    "config_path": "overlays/production",
+    "category": "environment_specific",
+    "source": "kustomize_overlay"
+  },
+  {
+    "divergence_id": "kptdev/kpt:kustomize:prod:0",
+    "repo_id": "kptdev/kpt",
+    "config_tool": "kustomize",
+    "environment": "prod",
+    "config_path": "overlays/prod",
+    "category": "environment_specific",
+    "source": "kustomize_overlay"
+  },
+  {
+    "divergence_id": "kptdev/kpt:kustomize:dev:1",
+    "repo_id": "kptdev/kpt",
+    "config_tool": "kustomize",
+    "environment": "dev",
+    "config_path": "overlays/dev",
+    "category": "environment_specific",
+    "source": "kustomize_overlay"
+  }
+]

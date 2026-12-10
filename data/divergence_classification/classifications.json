@@ -1,0 +1,186 @@
+[
+  {
+    "divergence_id": "argoproj/argo-cd:helm:production:0",
+    "repo_id": "argoproj/argo-cd",
+    "resource_type": "configuration",
+    "operational_category": "test_or_example",
+    "likely_intent": "unintended_test_divergence",
+    "impact_level": "low",
+    "heuristic_flags": [
+      "test_fixture_path"
+    ],
+    "confidence": "medium",
+    "evidence": "Test/example/fixture path detected",
+    "limitations": "Path-based classification only (no content analysis) | Does not indicate confirmed accidental divergence | Heuristic flags are suggestive, not definitive | Requires human review for validation | Helm values: exact impact depends on template usage"
+  },
+  {
+    "divergence_id": "argoproj/argo-cd:helm:2:1",
+    "repo_id": "argoproj/argo-cd",
+    "resource_type": "configuration",
+    "operational_category": "test_or_example",
+    "likely_intent": "unintended_test_divergence",
+    "impact_level": "low",
+    "heuristic_flags": [
+      "test_fixture_path"
+    ],
+    "confidence": "medium",
+    "evidence": "Test/example/fixture path detected",
+    "limitations": "Path-based classification only (no content analysis) | Does not indicate confirmed accidental divergence | Heuristic flags are suggestive, not definitive | Requires human review for validation | Helm values: exact impact depends on template usage"
+  },
+  {
+    "divergence_id": "argoproj/argo-cd:helm:production:2",
+    "repo_id": "argoproj/argo-cd",
+    "resource_type": "configuration",
+    "operational_category": "test_or_example",
+    "likely_intent": "unintended_test_divergence",
+    "impact_level": "low",
+    "heuristic_flags": [
+      "test_fixture_path"
+    ],
+    "confidence": "medium",
+    "evidence": "Test/example/fixture path detected",
+    "limitations": "Path-based classification only (no content analysis) | Does not indicate confirmed accidental divergence | Heuristic flags are suggestive, not definitive | Requires human review for validation | Helm values: exact impact depends on template usage"
+  },
+  {
+    "divergence_id": "argoproj/argo-cd:helm:production:3",
+    "repo_id": "argoproj/argo-cd",
+    "resource_type": "configuration",
+    "operational_category": "test_or_example",
+    "likely_intent": "unintended_test_divergence",
+    "impact_level": "low",
+    "heuristic_flags": [
+      "test_fixture_path"
+    ],
+    "confidence": "medium",
+    "evidence": "Test/example/fixture path detected",
+    "limitations": "Path-based classification only (no content analysis) | Does not indicate confirmed accidental divergence | Heuristic flags are suggestive, not definitive | Requires human review for validation | Helm values: exact impact depends on template usage"
+  },
+  {
+    "divergence_id": "fluxcd/flux2:helm:from.golden:0",
+    "repo_id": "fluxcd/flux2",
+    "resource_type": "configuration",
+    "operational_category": "test_or_example",
+    "likely_intent": "unintended_test_divergence",
+    "impact_level": "low",
+    "heuristic_flags": [
+      "test_fixture_path"
+    ],
+    "confidence": "medium",
+    "evidence": "Test/example/fixture path detected",
+    "limitations": "Path-based classification only (no content analysis) | Does not indicate confirmed accidental divergence | Heuristic flags are suggestive, not definitive | Requires human review for validation | Helm values: exact impact depends on template usage"
+  },
+  {
+    "divergence_id": "fluxcd/flux2:helm:inline.golden:1",
+    "repo_id": "fluxcd/flux2",
+    "resource_type": "configuration",
+    "operational_category": "test_or_example",
+    "likely_intent": "unintended_test_divergence",
+    "impact_level": "low",
+    "heuristic_flags": [
+      "test_fixture_path"
+    ],
+    "confidence": "medium",
+    "evidence": "Test/example/fixture path detected",
+    "limitations": "Path-based classification only (no content analysis) | Does not indicate confirmed accidental divergence | Heuristic flags are suggestive, not definitive | Requires human review for validation | Helm values: exact impact depends on template usage"
+  },
+  {
+    "divergence_id": "stefanprodan/podinfo:helm:prod:0",
+    "repo_id": "stefanprodan/podinfo",
+    "resource_type": "configuration",
+    "operational_category": "environment_specific",
+    "likely_intent": "unknown",
+    "impact_level": "unknown",
+    "heuristic_flags": [],
+    "confidence": "low",
+    "evidence": "Configuration file divergence between environments: charts\\podinfo\\values-prod.yaml",
+    "limitations": "Path-based classification only (no content analysis) | Does not indicate confirmed accidental divergence | Heuristic flags are suggestive, not definitive | Requires human review for validation | Helm values: exact impact depends on template usage"
+  },
+  {
+    "divergence_id": "stefanprodan/podinfo:kustomize:dev:1",
+    "repo_id": "stefanprodan/podinfo",
+    "resource_type": "configuration",
+    "operational_category": "environment_specific",
+    "likely_intent": "unknown",
+    "impact_level": "unknown",
+    "heuristic_flags": [],
+    "confidence": "low",
+    "evidence": "Configuration file divergence between environments: overlays/dev",
+    "limitations": "Path-based classification only (no content analysis) | Does not indicate confirmed accidental divergence | Heuristic flags are suggestive, not definitive | Requires human review for validation | Kustomize: overlay semantics require manual verification"
+  },
+  {
+    "divergence_id": "stefanprodan/podinfo:kustomize:staging:2",
+    "repo_id": "stefanprodan/podinfo",
+    "resource_type": "configuration",
+    "operational_category": "environment_specific",
+    "likely_intent": "version_pinning",
+    "impact_level": "medium",
+    "heuristic_flags": [
+      "image_path"
+    ],
+    "confidence": "medium",
+    "evidence": "Image/version configuration path",
+    "limitations": "Path-based classification only (no content analysis) | Does not indicate confirmed accidental divergence | Heuristic flags are suggestive, not definitive | Requires human review for validation | Kustomize: overlay semantics require manual verification"
+  },
+  {
+    "divergence_id": "stefanprodan/podinfo:kustomize:production:3",
+    "repo_id": "stefanprodan/podinfo",
+    "resource_type": "configuration",
+    "operational_category": "environment_specific",
+    "likely_intent": "unknown",
+    "impact_level": "unknown",
+    "heuristic_flags": [],
+    "confidence": "low",
+    "evidence": "Configuration file divergence between environments: overlays/production",
+    "limitations": "Path-based classification only (no content analysis) | Does not indicate confirmed accidental divergence | Heuristic flags are suggestive, not definitive | Requires human review for validation | Kustomize: overlay semantics require manual verification"
+  },
+  {
+    "divergence_id": "kubernetes-sigs/kustomize:kustomize:staging:0",
+    "repo_id": "kubernetes-sigs/kustomize",
+    "resource_type": "configuration",
+    "operational_category": "environment_specific",
+    "likely_intent": "version_pinning",
+    "impact_level": "medium",
+    "heuristic_flags": [
+      "image_path"
+    ],
+    "confidence": "medium",
+    "evidence": "Image/version configuration path",
+    "limitations": "Path-based classification only (no content analysis) | Does not indicate confirmed accidental divergence | Heuristic flags are suggestive, not definitive | Requires human review for validation | Kustomize: overlay semantics require manual verification"
+  },
+  {
+    "divergence_id": "kubernetes-sigs/kustomize:kustomize:production:1",
+    "repo_id": "kubernetes-sigs/kustomize",
+    "resource_type": "configuration",
+    "operational_category": "environment_specific",
+    "likely_intent": "unknown",
+    "impact_level": "unknown",
+    "heuristic_flags": [],
+    "confidence": "low",
+    "evidence": "Configuration file divergence between environments: overlays/production",
+    "limitations": "Path-based classification only (no content analysis) | Does not indicate confirmed accidental divergence | Heuristic flags are suggestive, not definitive | Requires human review for validation | Kustomize: overlay semantics require manual verification"
+  },
+  {
+    "divergence_id": "kptdev/kpt:kustomize:prod:0",
+    "repo_id": "kptdev/kpt",
+    "resource_type": "configuration",
+    "operational_category": "environment_specific",
+    "likely_intent": "unknown",
+    "impact_level": "unknown",
+    "heuristic_flags": [],
+    "confidence": "low",
+    "evidence": "Configuration file divergence between environments: overlays/prod",
+    "limitations": "Path-based classification only (no content analysis) | Does not indicate confirmed accidental divergence | Heuristic flags are suggestive, not definitive | Requires human review for validation | Kustomize: overlay semantics require manual verification"
+  },
+  {
+    "divergence_id": "kptdev/kpt:kustomize:dev:1",
+    "repo_id": "kptdev/kpt",
+    "resource_type": "configuration",
+    "operational_category": "environment_specific",
+    "likely_intent": "unknown",
+    "impact_level": "unknown",
+    "heuristic_flags": [],
+    "confidence": "low",
+    "evidence": "Configuration file divergence between environments: overlays/dev",
+    "limitations": "Path-based classification only (no content analysis) | Does not indicate confirmed accidental divergence | Heuristic flags are suggestive, not definitive | Requires human review for validation | Kustomize: overlay semantics require manual verification"
+  }
+]

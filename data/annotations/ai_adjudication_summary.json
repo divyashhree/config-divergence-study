@@ -1,0 +1,27 @@
+{
+  "source_type": "ai_simulated",
+  "is_human_ground_truth": false,
+  "disclaimer": "AI-simulated reviewer agreement only. NOT human validation; does not replace L2 human Cohen kappa.",
+  "n_cases": 164,
+  "simulated_kappa": 0.9815,
+  "simulated_raw_agreement": 0.9939,
+  "confusion_matrix": {
+    "accidental": {
+      "accidental": 17,
+      "intentional": 0,
+      "suspicious": 0
+    },
+    "intentional": {
+      "accidental": 0,
+      "intentional": 14,
+      "suspicious": 1
+    },
+    "suspicious": {
+      "accidental": 0,
+      "intentional": 0,
+      "suspicious": 132
+    }
+  },
+  "disagreement_count": 1,
+  "generated_at": "2026-12-08T15:47:16.832040+00:00"
+}

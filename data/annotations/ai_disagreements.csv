@@ -1,0 +1,2 @@
+divergence_id,config_path,env_pair,label_a,label_b,suggested_adjudication,adjudication_note
+37b1f280-b994-5b7d-97e0-2a74eb8c2f5a,backend,defaults::production,suspicious,intentional,requires_human_l2_review,AI reviewers disagreed; human domain context required.

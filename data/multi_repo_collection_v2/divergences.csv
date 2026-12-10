@@ -1,0 +1,15 @@
+divergence_id,repo_id,config_tool,environment,config_path,category,source
+argoproj/argo-cd:helm:production:0,argoproj/argo-cd,helm,production,applicationset\examples\git-generator-directory\excludes\cluster-addons\exclude-helm-guestbook\values-production.yaml,environment_specific,helm_values
+argoproj/argo-cd:helm:2:1,argoproj/argo-cd,helm,2,reposerver\repository\testdata\in-bounds-values-file-link\values-2.yaml,environment_specific,helm_values
+argoproj/argo-cd:helm:production:2,argoproj/argo-cd,helm,production,util\helm\testdata\dependency\values-production.yaml,environment_specific,helm_values
+argoproj/argo-cd:helm:production:3,argoproj/argo-cd,helm,production,util\helm\testdata\redis\values-production.yaml,environment_specific,helm_values
+fluxcd/flux2:helm:from.golden:0,fluxcd/flux2,helm,from.golden,cmd\flux\testdata\debug_helmrelease\values-from.golden.yaml,environment_specific,helm_values
+fluxcd/flux2:helm:inline.golden:1,fluxcd/flux2,helm,inline.golden,cmd\flux\testdata\debug_helmrelease\values-inline.golden.yaml,environment_specific,helm_values
+stefanprodan/podinfo:helm:prod:0,stefanprodan/podinfo,helm,prod,charts\podinfo\values-prod.yaml,environment_specific,helm_values
+stefanprodan/podinfo:kustomize:dev:1,stefanprodan/podinfo,kustomize,dev,overlays/dev,environment_specific,kustomize_overlay
+stefanprodan/podinfo:kustomize:staging:2,stefanprodan/podinfo,kustomize,staging,overlays/staging,environment_specific,kustomize_overlay
+stefanprodan/podinfo:kustomize:production:3,stefanprodan/podinfo,kustomize,production,overlays/production,environment_specific,kustomize_overlay
+kubernetes-sigs/kustomize:kustomize:staging:0,kubernetes-sigs/kustomize,kustomize,staging,overlays/staging,environment_specific,kustomize_overlay
+kubernetes-sigs/kustomize:kustomize:production:1,kubernetes-sigs/kustomize,kustomize,production,overlays/production,environment_specific,kustomize_overlay
+kptdev/kpt:kustomize:prod:0,kptdev/kpt,kustomize,prod,overlays/prod,environment_specific,kustomize_overlay
+kptdev/kpt:kustomize:dev:1,kptdev/kpt,kustomize,dev,overlays/dev,environment_specific,kustomize_overlay

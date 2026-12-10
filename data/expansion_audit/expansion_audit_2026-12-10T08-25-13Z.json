@@ -1,0 +1,504 @@
+{
+  "timestamp": "2026-12-10T08-25-13Z",
+  "log_entries": [
+    [
+      "audit_complete",
+      {
+        "total_records": 20,
+        "by_repo": {
+          "argoproj/argo-cd": [
+            {
+              "divergence_id": "argoproj/argo-cd:helm:production:0",
+              "repo_id": "argoproj/argo-cd",
+              "config_tool": "helm",
+              "environment": "production",
+              "config_path": "applicationset\\examples\\git-generator-directory\\excludes\\cluster-addons\\exclude-helm-guestbook\\values-production.yaml",
+              "category": "environment_specific",
+              "source": "helm_values",
+              "head_sha": "a2e21e537948b5091480bce4f76f88b554b00856",
+              "collection_timestamp": "2026-12-10T08:13:31+02:00"
+            },
+            {
+              "divergence_id": "argoproj/argo-cd:helm:2:1",
+              "repo_id": "argoproj/argo-cd",
+              "config_tool": "helm",
+              "environment": "2",
+              "config_path": "reposerver\\repository\\testdata\\in-bounds-values-file-link\\values-2.yaml",
+              "category": "environment_specific",
+              "source": "helm_values",
+              "head_sha": "a2e21e537948b5091480bce4f76f88b554b00856",
+              "collection_timestamp": "2026-12-10T08:13:31+02:00"
+            },
+            {
+              "divergence_id": "argoproj/argo-cd:helm:production:2",
+              "repo_id": "argoproj/argo-cd",
+              "config_tool": "helm",
+              "environment": "production",
+              "config_path": "util\\helm\\testdata\\dependency\\values-production.yaml",
+              "category": "environment_specific",
+              "source": "helm_values",
+              "head_sha": "a2e21e537948b5091480bce4f76f88b554b00856",
+              "collection_timestamp": "2026-12-10T08:13:31+02:00"
+            },
+            {
+              "divergence_id": "argoproj/argo-cd:helm:production:3",
+              "repo_id": "argoproj/argo-cd",
+              "config_tool": "helm",
+              "environment": "production",
+              "config_path": "util\\helm\\testdata\\redis\\values-production.yaml",
+              "category": "environment_specific",
+              "source": "helm_values",
+              "head_sha": "a2e21e537948b5091480bce4f76f88b554b00856",
+              "collection_timestamp": "2026-12-10T08:13:31+02:00"
+            }
+          ],
+          "fluxcd/flux2": [
+            {
+              "divergence_id": "fluxcd/flux2:helm:from.golden:0",
+              "repo_id": "fluxcd/flux2",
+              "config_tool": "helm",
+              "environment": "from.golden",
+              "config_path": "cmd\\flux\\testdata\\debug_helmrelease\\values-from.golden.yaml",
+              "category": "environment_specific",
+              "source": "helm_values",
+              "head_sha": "a5f89e58fdd6ee4e803ab1694c96f7e5b9983a9f",
+              "collection_timestamp": "2026-12-09T13:04:05Z"
+            },
+            {
+              "divergence_id": "fluxcd/flux2:helm:inline.golden:1",
+              "repo_id": "fluxcd/flux2",
+              "config_tool": "helm",
+              "environment": "inline.golden",
+              "config_path": "cmd\\flux\\testdata\\debug_helmrelease\\values-inline.golden.yaml",
+              "category": "environment_specific",
+              "source": "helm_values",
+              "head_sha": "a5f89e58fdd6ee4e803ab1694c96f7e5b9983a9f",
+              "collection_timestamp": "2026-12-09T13:04:05Z"
+            },
+            {
+              "divergence_id": "flux2:helm:cmd\\flux\\testdata\\debug_helmrelease\\values-from.golden.yaml:a5f89e5",
+              "repo_id": "fluxcd/flux2",
+              "config_tool": "helm",
+              "environment": "cmd\\flux\\testdata\\debug_helmrelease\\from.golden",
+              "config_path": "cmd\\flux\\testdata\\debug_helmrelease\\values-from.golden.yaml",
+              "category": "helm_values",
+              "source": "helm_values",
+              "head_sha": "a5f89e58fdd6ee4e803ab1694c96f7e5b9983a9f",
+              "collection_timestamp": "2026-12-10T11:41:52.124361"
+            },
+            {
+              "divergence_id": "flux2:helm:cmd\\flux\\testdata\\debug_helmrelease\\values-inline.golden.yaml:a5f89e5",
+              "repo_id": "fluxcd/flux2",
+              "config_tool": "helm",
+              "environment": "cmd\\flux\\testdata\\debug_helmrelease\\inline.golden",
+              "config_path": "cmd\\flux\\testdata\\debug_helmrelease\\values-inline.golden.yaml",
+              "category": "helm_values",
+              "source": "helm_values",
+              "head_sha": "a5f89e58fdd6ee4e803ab1694c96f7e5b9983a9f",
+              "collection_timestamp": "2026-12-10T11:41:52.126365"
+            }
+          ],
+          "stefanprodan/podinfo": [
+            {
+              "divergence_id": "stefanprodan/podinfo:helm:prod:0",
+              "repo_id": "stefanprodan/podinfo",
+              "config_tool": "helm",
+              "environment": "prod",
+              "config_path": "charts\\podinfo\\values-prod.yaml",
+              "category": "environment_specific",
+              "source": "helm_values",
+              "head_sha": "1846c91c241ceee4f026ebfd90120ceff269f287",
+              "collection_timestamp": "2026-12-09T11:25:32Z"
+            },
+            {
+              "divergence_id": "podinfo:helm:charts\\podinfo\\values-prod.yaml:1846c91",
+              "repo_id": "stefanprodan/podinfo",
+              "config_tool": "helm",
+              "environment": "charts\\podinfo\\prod",
+              "config_path": "charts\\podinfo\\values-prod.yaml",
+              "category": "helm_values",
+              "source": "helm_values",
+              "head_sha": "1846c91c241ceee4f026ebfd90120ceff269f287",
+              "collection_timestamp": "2026-12-10T11:41:59.617699"
+            },
+            {
+              "divergence_id": "podinfo:kustomize:dev:1846c91",
+              "repo_id": "stefanprodan/podinfo",
+              "config_tool": "kustomize",
+              "environment": "dev",
+              "config_path": "deploy\\overlays\\dev\\kustomization.yaml",
+              "category": "kustomize_overlay",
+              "source": "kustomize_overlay",
+              "head_sha": "1846c91c241ceee4f026ebfd90120ceff269f287",
+              "collection_timestamp": "2026-12-10T11:41:59.708469"
+            },
+            {
+              "divergence_id": "podinfo:kustomize:production:1846c91",
+              "repo_id": "stefanprodan/podinfo",
+              "config_tool": "kustomize",
+              "environment": "production",
+              "config_path": "deploy\\overlays\\production\\kustomization.yaml",
+              "category": "kustomize_overlay",
+              "source": "kustomize_overlay",
+              "head_sha": "1846c91c241ceee4f026ebfd90120ceff269f287",
+              "collection_timestamp": "2026-12-10T11:41:59.784088"
+            },
+            {
+              "divergence_id": "podinfo:kustomize:staging:1846c91",
+              "repo_id": "stefanprodan/podinfo",
+              "config_tool": "kustomize",
+              "environment": "staging",
+              "config_path": "deploy\\overlays\\staging\\kustomization.yaml",
+              "category": "kustomize_overlay",
+              "source": "kustomize_overlay",
+              "head_sha": "1846c91c241ceee4f026ebfd90120ceff269f287",
+              "collection_timestamp": "2026-12-10T11:41:59.848210"
+            }
+          ],
+          "helm/charts": [
+            {
+              "divergence_id": "charts:helm:stable\\external-dns\\values-production.yaml:390ee66",
+              "repo_id": "helm/charts",
+              "config_tool": "helm",
+              "environment": "stable\\external-dns\\production",
+              "config_path": "stable\\external-dns\\values-production.yaml",
+              "category": "helm_values",
+              "source": "helm_values",
+              "head_sha": "390ee6614b4bb0da96b397f9b382e3ddca9f59a4",
+              "collection_timestamp": "2026-12-10T11:41:38.745569"
+            },
+            {
+              "divergence_id": "charts:helm:stable\\magento\\values-production.yaml:390ee66",
+              "repo_id": "helm/charts",
+              "config_tool": "helm",
+              "environment": "stable\\magento\\production",
+              "config_path": "stable\\magento\\values-production.yaml",
+              "category": "helm_values",
+              "source": "helm_values",
+              "head_sha": "390ee6614b4bb0da96b397f9b382e3ddca9f59a4",
+              "collection_timestamp": "2026-12-10T11:41:38.767080"
+            },
+            {
+              "divergence_id": "charts:helm:stable\\mariadb\\values-production.yaml:390ee66",
+              "repo_id": "helm/charts",
+              "config_tool": "helm",
+              "environment": "stable\\mariadb\\production",
+              "config_path": "stable\\mariadb\\values-production.yaml",
+              "category": "helm_values",
+              "source": "helm_values",
+              "head_sha": "390ee6614b4bb0da96b397f9b382e3ddca9f59a4",
+              "collection_timestamp": "2026-12-10T11:41:38.788107"
+            },
+            {
+              "divergence_id": "charts:helm:stable\\mongodb\\values-production.yaml:390ee66",
+              "repo_id": "helm/charts",
+              "config_tool": "helm",
+              "environment": "stable\\mongodb\\production",
+              "config_path": "stable\\mongodb\\values-production.yaml",
+              "category": "helm_values",
+              "source": "helm_values",
+              "head_sha": "390ee6614b4bb0da96b397f9b382e3ddca9f59a4",
+              "collection_timestamp": "2026-12-10T11:41:38.814662"
+            },
+            {
+              "divergence_id": "charts:helm:stable\\nats\\values-production.yaml:390ee66",
+              "repo_id": "helm/charts",
+              "config_tool": "helm",
+              "environment": "stable\\nats\\production",
+              "config_path": "stable\\nats\\values-production.yaml",
+              "category": "helm_values",
+              "source": "helm_values",
+              "head_sha": "390ee6614b4bb0da96b397f9b382e3ddca9f59a4",
+              "collection_timestamp": "2026-12-10T11:41:38.842214"
+            }
+          ],
+          "kubernetes-sigs/kustomize": [
+            {
+              "divergence_id": "kustomize:kustomize:production:046e4a1",
+              "repo_id": "kubernetes-sigs/kustomize",
+              "config_tool": "kustomize",
+              "environment": "production",
+              "config_path": "examples\\ldap\\overlays\\production\\kustomization.yaml",
+              "category": "kustomize_overlay",
+              "source": "kustomize_overlay",
+              "head_sha": "046e4a1610746b2c8223985b1190463f56c9f2f7",
+              "collection_timestamp": "2026-12-10T11:42:32.564741"
+            },
+            {
+              "divergence_id": "kustomize:kustomize:staging:046e4a1",
+              "repo_id": "kubernetes-sigs/kustomize",
+              "config_tool": "kustomize",
+              "environment": "staging",
+              "config_path": "examples\\ldap\\overlays\\staging\\kustomization.yaml",
+              "category": "kustomize_overlay",
+              "source": "kustomize_overlay",
+              "head_sha": "046e4a1610746b2c8223985b1190463f56c9f2f7",
+              "collection_timestamp": "2026-12-10T11:42:32.757956"
+            }
+          ]
+        },
+        "by_tool": {
+          "helm": 15,
+          "kustomize": 5
+        },
+        "by_environment": {
+          "production": 5,
+          "2": 1,
+          "from.golden": 1,
+          "inline.golden": 1,
+          "prod": 1,
+          "stable\\external-dns\\production": 1,
+          "stable\\magento\\production": 1,
+          "stable\\mariadb\\production": 1,
+          "stable\\mongodb\\production": 1,
+          "stable\\nats\\production": 1,
+          "cmd\\flux\\testdata\\debug_helmrelease\\from.golden": 1,
+          "cmd\\flux\\testdata\\debug_helmrelease\\inline.golden": 1,
+          "charts\\podinfo\\prod": 1,
+          "dev": 1,
+          "staging": 2
+        },
+        "methodology_issues_identified": [
+          "Test/example cases in collection: 10 - requires explicit scope decision"
+        ]
+      }
+    ],
+    [
+      "criteria_established",
+      {
+        "scope": {
+          "include_test_configs": false,
+          "include_example_configs": false,
+          "include_documentation_only": false,
+          "rationale": "Avoid test/example contamination; focus on actual deployment/usage configs"
+        },
+        "environment_definitions": {
+          "production": "Config deployed or intended for production use",
+          "staging": "Config for staging/UAT environments",
+          "development": "Config for local development or CI/CD",
+          "test": "Config used only in automated tests (excluded)",
+          "example": "Config in documentation/examples (excluded)"
+        },
+        "divergence_definition": {
+          "in_scope": [
+            "Multiple config files for same service/component in different environments",
+            "Config variations for multi-tenancy or deployment scaling",
+            "Environment-specific resource limits, replicas, etc.",
+            "Different backends/providers for different environments"
+          ],
+          "out_of_scope": [
+            "Commented-out code",
+            "Generated configs (unless intentional pattern)",
+            "Documentation or README content",
+            "Test-only configurations",
+            "Example-only configurations"
+          ]
+        },
+        "deduplication": {
+          "exact_match": "Same repo, commit, path - duplicate",
+          "functional_equivalent": "Different path but identical content - check if intended",
+          "cross_repo_similar": "Similar config in different repo - unique unless provably same"
+        },
+        "repository_clustering_limit": {
+          "max_percent_per_repo": 40,
+          "rationale": "Limit clustering to maintain diversity; if exceeded, prioritize other repos"
+        }
+      }
+    ],
+    [
+      "expansion_plan",
+      {
+        "phase": "expansion_v1",
+        "target_additional_cases": 20,
+        "repositories": [
+          {
+            "repo_id": "kubernetes/kubernetes",
+            "url": "https://github.com/kubernetes/kubernetes",
+            "tools": [
+              "yaml",
+              "kustomize",
+              "helm"
+            ],
+            "environments": [
+              "dev",
+              "staging",
+              "prod",
+              "test"
+            ],
+            "target_cases": 3,
+            "collection_method": "manual_inspection_with_git_diff",
+            "collection_steps": [
+              "Clone kubernetes/kubernetes",
+              "Scan for multi-environment configs",
+              "Identify divergences matching criteria",
+              "Record commit SHA, paths, diffs",
+              "Document collection decisions",
+              "Verify not duplicates of v5"
+            ]
+          },
+          {
+            "repo_id": "prometheus/prometheus",
+            "url": "https://github.com/prometheus/prometheus",
+            "tools": [
+              "yaml",
+              "helm"
+            ],
+            "environments": [
+              "dev",
+              "prod"
+            ],
+            "target_cases": 3,
+            "collection_method": "manual_inspection_with_git_diff",
+            "collection_steps": [
+              "Clone prometheus/prometheus",
+              "Scan for multi-environment configs",
+              "Identify divergences matching criteria",
+              "Record commit SHA, paths, diffs",
+              "Document collection decisions",
+              "Verify not duplicates of v5"
+            ]
+          },
+          {
+            "repo_id": "elastic/kibana",
+            "url": "https://github.com/elastic/kibana",
+            "tools": [
+              "yaml",
+              "json"
+            ],
+            "environments": [
+              "dev",
+              "staging",
+              "prod"
+            ],
+            "target_cases": 3,
+            "collection_method": "manual_inspection_with_git_diff",
+            "collection_steps": [
+              "Clone elastic/kibana",
+              "Scan for multi-environment configs",
+              "Identify divergences matching criteria",
+              "Record commit SHA, paths, diffs",
+              "Document collection decisions",
+              "Verify not duplicates of v5"
+            ]
+          },
+          {
+            "repo_id": "istio/istio",
+            "url": "https://github.com/istio/istio",
+            "tools": [
+              "yaml"
+            ],
+            "environments": [
+              "dev",
+              "prod",
+              "staging"
+            ],
+            "target_cases": 3,
+            "collection_method": "manual_inspection_with_git_diff",
+            "collection_steps": [
+              "Clone istio/istio",
+              "Scan for multi-environment configs",
+              "Identify divergences matching criteria",
+              "Record commit SHA, paths, diffs",
+              "Document collection decisions",
+              "Verify not duplicates of v5"
+            ]
+          },
+          {
+            "repo_id": "jetstack/cert-manager",
+            "url": "https://github.com/jetstack/cert-manager",
+            "tools": [
+              "yaml",
+              "helm"
+            ],
+            "environments": [
+              "dev",
+              "prod"
+            ],
+            "target_cases": 3,
+            "collection_method": "manual_inspection_with_git_diff",
+            "collection_steps": [
+              "Clone jetstack/cert-manager",
+              "Scan for multi-environment configs",
+              "Identify divergences matching criteria",
+              "Record commit SHA, paths, diffs",
+              "Document collection decisions",
+              "Verify not duplicates of v5"
+            ]
+          },
+          {
+            "repo_id": "hashicorp/terraform",
+            "url": "https://github.com/hashicorp/terraform",
+            "tools": [
+              "hcl",
+              "json"
+            ],
+            "environments": [
+              "dev",
+              "staging",
+              "prod"
+            ],
+            "target_cases": 3,
+            "collection_method": "manual_inspection_with_git_diff",
+            "collection_steps": [
+              "Clone hashicorp/terraform",
+              "Scan for multi-environment configs",
+              "Identify divergences matching criteria",
+              "Record commit SHA, paths, diffs",
+              "Document collection decisions",
+              "Verify not duplicates of v5"
+            ]
+          }
+        ],
+        "estimated_workload": 9.0
+      }
+    ],
+    [
+      "audit_report",
+      {
+        "timestamp": "2026-12-10T08:25:13.145564",
+        "phase": "expansion_audit_v1",
+        "existing_v5": {
+          "total_divergences": 20,
+          "repositories": 5,
+          "config_tools": 2,
+          "environments": 15
+        },
+        "audit_findings": [],
+        "expansion_opportunity": {
+          "candidate_repos": 6,
+          "eligible_repos": 6,
+          "estimated_new_cases": 20,
+          "expected_diversity_improvement": "Expand to 6+ repos, 3+ tools, 4+ environments"
+        },
+        "blockers_addressed": [
+          "Single-class dataset: Expansion can target balanced collection",
+          "Limited diversity: Multiple new repositories and tools",
+          "Repository clustering: Explicit criteria to limit concentration"
+        ],
+        "next_steps": [
+          "Approve expansion plan",
+          "Execute collection across eligible repositories",
+          "Conduct deduplication verification",
+          "Prepare candidates for independent annotation"
+        ]
+      }
+    ]
+  ],
+  "stats": {
+    "candidate_repos": 6,
+    "eligible_repos": 6,
+    "ineligible_repos": 0,
+    "candidate_divergences": 0,
+    "deduplicated_divergences": 0,
+    "new_divergences": 0,
+    "new_tools": "set()",
+    "new_environments": "set()",
+    "repo_diversity": {
+      "fluxcd/flux2": 4,
+      "kubernetes-sigs/kustomize": 2,
+      "stefanprodan/podinfo": 5,
+      "argoproj/argo-cd": 4,
+      "helm/charts": 5
+    }
+  }
+}

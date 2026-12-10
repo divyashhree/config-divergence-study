@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-10T04:48:50.535118",
+  "total_repos": 6,
+  "successful": 5,
+  "failed": 1,
+  "total_divergences": 14,
+  "results": [
+    {
+      "repo_id": "argoproj/argo-cd",
+      "url": "https://github.com/argoproj/argo-cd",
+      "stars": 24787,
+      "commit_sha": "b8e254411b07d1e15c5c455bbab03ccc40993e08",
+      "helm_values_count": 4,
+      "kustomize_overlays_count": 0,
+      "divergences_detected": 4,
+      "status": "success"
+    },
+    {
+      "repo_id": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "stars": 8775,
+      "commit_sha": "a5f89e58fdd6ee4e803ab1694c96f7e5b9983a9f",
+      "helm_values_count": 2,
+      "kustomize_overlays_count": 0,
+      "divergences_detected": 2,
+      "status": "success"
+    },
+    {
+      "repo_id": "stefanprodan/podinfo",
+      "url": "https://github.com/stefanprodan/podinfo",
+      "stars": 6058,
+      "commit_sha": "1846c91c241ceee4f026ebfd90120ceff269f287",
+      "helm_values_count": 1,
+      "kustomize_overlays_count": 3,
+      "divergences_detected": 4,
+      "status": "success"
+    },
+    {
+      "repo_id": "kubernetes-sigs/kustomize",
+      "url": "https://github.com/kubernetes-sigs/kustomize",
+      "stars": 12229,
+      "commit_sha": "046e4a1610746b2c8223985b1190463f56c9f2f7",
+      "helm_values_count": 0,
+      "kustomize_overlays_count": 2,
+      "divergences_detected": 2,
+      "status": "success"
+    },
+    {
+      "repo_id": "kptdev/kpt",
+      "url": "https://github.com/kptdev/kpt",
+      "stars": 1914,
+      "commit_sha": "be2bb9213af8de9c75f3b2fd76bd23a3d823a54c",
+      "helm_values_count": 0,
+      "kustomize_overlays_count": 2,
+      "divergences_detected": 2,
+      "status": "success"
+    }
+  ],
+  "errors": [
+    {
+      "repo_id": "helm/charts",
+      "error": "Clone timeout"
+    }
+  ]
+}

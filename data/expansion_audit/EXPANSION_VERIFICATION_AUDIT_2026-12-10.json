@@ -1,0 +1,39 @@
+{
+  "audit_date": "2026-12-10",
+  "audit_scope": "expansion_v1_candidates.csv",
+  "total_candidates": 12,
+  "verification_summary": {
+    "verified": 0,
+    "unverified": 0,
+    "simulated": 12,
+    "synthetic": 0
+  },
+  "findings": {
+    "verified_candidates": [],
+    "unverified_candidates": [],
+    "simulated_candidates": [
+      "k8s_001",
+      "k8s_002",
+      "prom_001",
+      "prom_002",
+      "istio_001",
+      "istio_002",
+      "kibana_001",
+      "kibana_002",
+      "certmgr_001",
+      "certmgr_002",
+      "tf_001",
+      "tf_002"
+    ],
+    "synthetic_candidates": []
+  },
+  "critical_findings": [
+    "BLOCKER: 12 candidates marked as 'expansion_v1_simulation' are simulated/unverified and should not be used as real research data",
+    "CRITICAL: No verified candidates. Dataset contains only unverified or simulated records."
+  ],
+  "recommendations": [
+    "REQUIRED: Remove simulated candidates from research dataset. Quarantine to test/fixtures with full audit trail preserved.",
+    "ACTION: Create clean CSV with only VERIFIED candidates for reviewer annotation.",
+    "ACTION: If no verified candidates exist, do not proceed to annotation. Acknowledge fabrication and return to honest collection or analysis of pilot data only."
+  ]
+}
